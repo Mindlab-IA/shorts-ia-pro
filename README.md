@@ -4,7 +4,7 @@
 
 Convierte un **guion de voz** (o un audio ya grabado) en un **short animado 9:16** sincronizado palabra por palabra, en tres formatos: **2D**, **2.5D** y **3D**. Lo hace Claude Code de principio a fin: voz, transcripción, diseño del mundo, escenas, storyboard, música y render.
 
-Es una **capa de mejora** sobre el motor [viral-claude-shorts](https://github.com/hans1801/viral-claude-shorts) (de hans1801). El motor no viene incluido aquí: el setup lo descarga y esta capa se instala encima, dentro de la carpeta `kit-pro/`.
+Es una **capa de mejora** sobre el motor [viral-claude-shorts](https://github.com/hans1801/viral-claude-shorts) (de hans1801). El motor no viene incluido aquí: el setup lo descarga desde [mi fork](https://github.com/Mindlab-IA/viral-claude-shorts) (una copia fija de la versión con la que se probaron los ejemplos, para que un cambio en el original no rompa la capa) y esta capa se instala encima, dentro de la carpeta `kit-pro/`.
 
 ## Qué mejora sobre el motor original
 
@@ -35,7 +35,7 @@ Claude descarga el motor, clona este repo dentro como `kit-pro/`, instala todo, 
 A mano, sería:
 
 ```powershell
-git clone https://github.com/hans1801/viral-claude-shorts.git
+git clone https://github.com/Mindlab-IA/viral-claude-shorts.git
 ```
 
 ```powershell
@@ -92,7 +92,7 @@ shorts-ia-pro/
 
 ## Créditos y licencias
 
-- **Motor:** [viral-claude-shorts](https://github.com/hans1801/viral-claude-shorts), de hans1801. No tiene licencia publicada, por eso **no se copia aquí**: este repo solo contiene archivos propios y lo descarga desde su fuente.
+- **Motor:** [viral-claude-shorts](https://github.com/hans1801/viral-claude-shorts), de hans1801. No tiene licencia publicada, por eso **no se copia aquí**: este repo solo contiene archivos propios. Los setups lo descargan de un fork de GitHub ([Mindlab-IA/viral-claude-shorts](https://github.com/Mindlab-IA/viral-claude-shorts)) que conserva el enlace y el crédito al original; todo el mérito del motor es de su autor.
 - **Aspecto cartoon 2.5D** del motor: MIT (mromidev), según el propio motor.
 - **Fuente Montserrat:** SIL Open Font License 1.1 (`kit/overlay/OFL.txt`).
 - **Este repo:** MIT (`LICENSE`).

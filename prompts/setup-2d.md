@@ -5,7 +5,7 @@ Abre Claude Code (app de escritorio, pestaña **Code**, o `claude` en una termin
 > El repo es `github.com/Mindlab-IA/shorts-ia-pro`. Si tu usuario de GitHub se escribe distinto, cámbialo aquí y en los otros setups. ¿Quieres los 3 formatos de una vez? Usa `setup-todo.md`.
 
 ```text
-Quiero instalar en mi computadora el formato 2D de mi proyecto de shorts: el motor https://github.com/hans1801/viral-claude-shorts (convierte el audio de un guion en un short animado) con mi capa mejorada https://github.com/Mindlab-IA/shorts-ia-pro encima. Soy principiante: hazlo todo tú y explícame cada paso en una línea simple, sin tecnicismos.
+Quiero instalar en mi computadora el formato 2D de mi proyecto de shorts: el motor https://github.com/Mindlab-IA/viral-claude-shorts (convierte el audio de un guion en un short animado; es mi copia fija del motor de hans1801) con mi capa mejorada https://github.com/Mindlab-IA/shorts-ia-pro encima. Soy principiante: hazlo todo tú y explícame cada paso en una línea simple, sin tecnicismos.
 
 1. Revisa qué sistema tengo (macOS, Windows o Linux).
 2. Revisa si tengo Git, Node.js 22.18 o más nuevo, ffmpeg y Python 3.10 a 3.14 (3.12 es lo más seguro). Instala lo que falte (o actualiza Node si es viejo):
@@ -14,7 +14,7 @@ Quiero instalar en mi computadora el formato 2D de mi proyecto de shorts: el mot
    - Linux: con el gestor de paquetes; si pide contraseña (sudo), dame el comando y espera.
    Después revisa las versiones otra vez. Si algo recién instalado no aparece, búscalo en su carpeta de instalación antes de pedirme reiniciar.
 3. Crea la carpeta del proyecto FUERA de OneDrive/iCloud/Dropbox (por ejemplo `C:\Users\<yo>\shorts\` o `~/shorts/`): esas carpetas se traban con miles de archivos. Ahí:
-   - si no existe, `git clone https://github.com/hans1801/viral-claude-shorts.git` y trabaja dentro de `viral-claude-shorts`;
+   - si no existe, `git clone https://github.com/Mindlab-IA/viral-claude-shorts.git` y trabaja dentro de `viral-claude-shorts`;
    - dentro, `git clone https://github.com/Mindlab-IA/shorts-ia-pro.git kit-pro`;
    - si ya lo tenía: `git checkout -- CLAUDE.md styles/flat2d/adapter.ts styles/3d/adapter.ts`, luego `git pull`, y `git pull` dentro de `kit-pro`;
    - conecta la capa: `node kit-pro/kit/install.ts` (repetirlo es seguro).
