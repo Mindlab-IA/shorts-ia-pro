@@ -1,0 +1,413 @@
+{
+ "style": "3d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Ejemplo 3D de shorts-ia-pro. Piel holograma científico: tanque de agua de noche, agua de líneas cian, acero naranja. Barco, bola, caja, balanza y columna hechos con código.",
+ "music": {
+  "bpm": 88,
+  "key": "E"
+ },
+ "look": {
+  "hl": "select",
+  "accent": "#4fd8ff"
+ },
+ "hud": {
+  "kind": "counter",
+  "label": "¿FLOTA?",
+  "icon": "🚢",
+  "start": "—",
+  "from": "hook",
+  "to": "end",
+  "color": "blue",
+  "changes": [
+   {
+    "at": "bola.hunde",
+    "value": "NO"
+   },
+   {
+    "at": "caja.flota",
+    "value": "SÍ"
+   },
+   {
+    "at": "hunde.entra",
+    "value": "NO"
+   }
+  ]
+ },
+ "cta": {
+  "text": "Envíaselo a quien cree que flotan por magia",
+  "at": "cta.envia"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "title": "¿Cómo flota un barco de acero?",
+   "highlight": "acero",
+   "visual": "a ras del agua junto a la proa del portacontenedores; la cámara sube a tres cuartos",
+   "keys": [
+    {
+     "id": "acero",
+     "at": 5,
+     "t": 1.58
+    },
+    {
+     "id": "toneladas",
+     "at": 10,
+     "sfx": "hit",
+     "t": 2.66
+    }
+   ],
+   "callouts": [
+    {
+     "text": "ACERO",
+     "sub": "miles de toneladas",
+     "x": 540,
+     "y": 1250,
+     "at": "acero",
+     "tone": "orange"
+    }
+   ],
+   "mood": "curious",
+   "t0": 0,
+   "t1": 3.73
+  },
+  {
+   "id": "bola",
+   "from": 11,
+   "type": "process",
+   "title": "Una bola de acero se hunde",
+   "highlight": "hunde",
+   "visual": "la bola cae al agua, salpica y se hunde hasta el fondo; la cámara la sigue",
+   "keys": [
+    {
+     "id": "tiras",
+     "at": 12,
+     "sfx": "whoosh",
+     "t": 4.46
+    },
+    {
+     "id": "agua",
+     "at": 18,
+     "sfx": "impact",
+     "t": 5.68
+    },
+    {
+     "id": "hunde",
+     "at": 20,
+     "t": 6.44
+    }
+   ],
+   "mood": "tense",
+   "t0": 3.73,
+   "t1": 7.91
+  },
+  {
+   "id": "ocho",
+   "from": 23,
+   "type": "stat",
+   "title": "Pesa casi ocho veces más",
+   "highlight": "ocho",
+   "stat": {
+    "value": "×8",
+    "label": "que el agua"
+   },
+   "visual": "balanza: un cubo de acero contra 8 cubos de agua que aparecen uno a uno hasta nivelar",
+   "keys": [
+    {
+     "id": "acero",
+     "at": 25,
+     "t": 9.04
+    },
+    {
+     "id": "ocho",
+     "at": 28,
+     "sfx": "pop",
+     "t": 9.78
+    }
+   ],
+   "num": {
+    "from": 1,
+    "to": 8,
+    "prefix": "×",
+    "at": "ocho",
+    "label": "lo que pesa el agua",
+    "y": 1330,
+    "tone": "orange"
+   },
+   "mood": "epic",
+   "t0": 7.91,
+   "t1": 11.69
+  },
+  {
+   "id": "caja",
+   "from": 34,
+   "type": "process",
+   "title": "Una caja hueca flota",
+   "highlight": "flota",
+   "emph": [
+    "mismo"
+   ],
+   "visual": "una chapa de acero se pliega en caja, baja al agua y flota",
+   "keys": [
+    {
+     "id": "haces",
+     "at": 40,
+     "sfx": "whoosh",
+     "t": 13.56
+    },
+    {
+     "id": "hueca",
+     "at": 43,
+     "t": 14.32
+    },
+    {
+     "id": "flota",
+     "at": 44,
+     "sfx": "pop",
+     "t": 15.06
+    }
+   ],
+   "chip": {
+    "text": "Mismo acero, otra forma",
+    "at": "haces",
+    "tone": "orange"
+   },
+   "mood": "wonder",
+   "t0": 11.69,
+   "t1": 16.11
+  },
+  {
+   "id": "arqui",
+   "from": 45,
+   "type": "object",
+   "title": "Lo descubrió Arquímedes",
+   "highlight": "Arquímedes",
+   "visual": "travelling a la columna griega holográfica",
+   "keys": [
+    {
+     "id": "arquimedes",
+     "at": 49,
+     "sfx": "shimmer",
+     "t": 17.6
+    },
+    {
+     "id": "dos",
+     "at": 53,
+     "t": 18.72
+    }
+   ],
+   "num": {
+    "from": 0,
+    "to": 2000,
+    "at": "dos",
+    "label": "años, como mínimo",
+    "y": 1330,
+    "tone": "blue"
+   },
+   "mood": "curious",
+   "t0": 16.11,
+   "t1": 19.73
+  },
+  {
+   "id": "aparta",
+   "from": 56,
+   "type": "process",
+   "title": "El agua empuja hacia arriba",
+   "highlight": "empuja",
+   "emph": [
+    "aparta"
+   ],
+   "visual": "a ras del agua: sale el bloque de agua apartada; flecha de empuje cian abajo y de peso naranja arriba",
+   "keys": [
+    {
+     "id": "aparta",
+     "at": 63,
+     "sfx": "whoosh",
+     "t": 21.18
+    },
+    {
+     "id": "empuja",
+     "at": 68,
+     "sfx": "pop",
+     "t": 22.66
+    },
+    {
+     "id": "fuerza",
+     "at": 73,
+     "t": 23.82
+    }
+   ],
+   "callouts": [
+    {
+     "text": "AGUA APARTADA",
+     "x": 760,
+     "y": 740,
+     "at": "aparta",
+     "tone": "blue"
+    },
+    {
+     "text": "EMPUJE",
+     "x": 600,
+     "y": 1260,
+     "at": "empuja",
+     "tone": "blue"
+    }
+   ],
+   "chip": {
+    "text": "Empuje = agua apartada",
+    "at": "fuerza",
+    "tone": "blue",
+    "y": 1530
+   },
+   "mood": "calm",
+   "t0": 19.73,
+   "t1": 25.45
+  },
+  {
+   "id": "hueco",
+   "from": 78,
+   "type": "object",
+   "title": "Un barco es casi todo aire",
+   "highlight": "aire",
+   "emph": [
+    "muchísima"
+   ],
+   "visual": "travelling al barco; el casco se vuelve translúcido y el aire brilla dentro",
+   "keys": [
+    {
+     "id": "aparta",
+     "at": 81,
+     "sfx": "whoosh",
+     "t": 26.78
+    },
+    {
+     "id": "interior",
+     "at": 88,
+     "t": 29.34
+    },
+    {
+     "id": "aire",
+     "at": 90,
+     "sfx": "shimmer",
+     "t": 29.84
+    }
+   ],
+   "callouts": [
+    {
+     "text": "AIRE",
+     "sub": "casi todo su interior",
+     "x": 540,
+     "y": 1250,
+     "at": "aire",
+     "tone": "white"
+    }
+   ],
+   "mood": "wonder",
+   "t0": 25.45,
+   "t1": 30.85
+  },
+  {
+   "id": "porta",
+   "from": 91,
+   "type": "stat",
+   "title": "Doscientas mil toneladas",
+   "highlight": "toneladas",
+   "stat": {
+    "value": "200.000 t",
+    "label": "y no se hunde"
+   },
+   "visual": "la cámara se aleja y sube: el barco entero, los contenedores aparecen por filas",
+   "keys": [
+    {
+     "id": "porta",
+     "at": 94,
+     "sfx": "pop",
+     "t": 31.64
+    },
+    {
+     "id": "doscientas",
+     "at": 98,
+     "sfx": "hit",
+     "t": 32.92
+    },
+    {
+     "id": "nohunde",
+     "at": 101,
+     "t": 34.06
+    }
+   ],
+   "num": {
+    "from": 0,
+    "to": 200000,
+    "suffix": " t",
+    "at": "doscientas",
+    "label": "y no se hunde",
+    "y": 1330,
+    "tone": "gold"
+   },
+   "mood": "epic",
+   "t0": 30.85,
+   "t1": 35.37
+  },
+  {
+   "id": "hunde",
+   "from": 104,
+   "type": "process",
+   "title": "Si le entra agua, se hunde",
+   "highlight": "agua",
+   "emph": [
+    "fondo"
+   ],
+   "visual": "el agua llena el casco, el aire se apaga y el barco baja al fondo con burbujas; la cámara lo sigue",
+   "keys": [
+    {
+     "id": "entra",
+     "at": 107,
+     "sfx": "whoosh",
+     "t": 36.18
+    },
+    {
+     "id": "desaparece",
+     "at": 111,
+     "t": 37.34
+    },
+    {
+     "id": "fondo",
+     "at": 116,
+     "sfx": "impact",
+     "t": 38.82
+    }
+   ],
+   "mood": "dark",
+   "t0": 35.37,
+   "t1": 40.01
+  },
+  {
+   "id": "cta",
+   "from": 117,
+   "type": "closing",
+   "title": "Envíaselo a quien cree en la magia",
+   "highlight": "magia",
+   "visual": "la cámara sube y se abre: la caja flota arriba, el barco quedó en el fondo",
+   "keys": [
+    {
+     "id": "envia",
+     "at": 117,
+     "t": 40.26
+    },
+    {
+     "id": "magia",
+     "at": 126,
+     "sfx": "shimmer",
+     "t": 42.4
+    }
+   ],
+   "mood": "triumphant",
+   "t0": 40.01,
+   "t1": 45.062
+  }
+ ],
+ "duration": 45.062
+}

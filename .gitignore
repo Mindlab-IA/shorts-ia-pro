@@ -1,0 +1,7 @@
+# videos y audios pesados (los fotogramas de referencias/ SÍ se suben)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+node_modules/

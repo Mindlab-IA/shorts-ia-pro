@@ -1,0 +1,322 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Video de prueba de shorts-ia-pro (2D). Noche cálida, cocina + dentro del cerebro. Personajes originales (Sofi y la taza).",
+ "music": {
+  "bpm": 96,
+  "key": "D"
+ },
+ "look": {
+  "hl": "select",
+  "accent": "#4da3ff"
+ },
+ "hud": {
+  "kind": "counter",
+  "label": "SUEÑO QUE NOTAS",
+  "icon": "😴",
+  "start": "0 %",
+  "from": "adeno",
+  "to": "mitad",
+  "color": "pink",
+  "changes": [
+   {
+    "at": "adeno.adeno",
+    "value": "30 %"
+   },
+   {
+    "at": "mas.mas",
+    "value": "60 %"
+   },
+   {
+    "at": "mas.sueno",
+    "value": "100 %"
+   },
+   {
+    "at": "bloquea.bloquea",
+    "value": "0 %"
+   }
+  ]
+ },
+ "cta": {
+  "text": "Envíaselo a quien toma café de noche",
+  "at": "cta.envia"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "title": "¿Por qué el café te quita el sueño?",
+   "highlight": "sueño",
+   "visual": "cocina de noche: Sofi con los ojos muy abiertos, la taza rebota al decir café; la cámara se mete en su cabeza",
+   "keys": [
+    {
+     "id": "mug",
+     "at": 3,
+     "sfx": "pop",
+     "t": 0.86
+    }
+   ],
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "t0": 0,
+   "t1": 2.65
+  },
+  {
+   "id": "adeno",
+   "from": 8,
+   "type": "process",
+   "title": "Tu cerebro junta adenosina",
+   "highlight": "adenosina",
+   "visual": "dentro del cerebro: aparecen bolas violeta (adenosina) y la primera entra en su receptor",
+   "callouts": [
+    {
+     "text": "ADENOSINA",
+     "sub": "se acumula mientras estás despierto",
+     "x": 540,
+     "y": 1080,
+     "at": "adeno",
+     "tone": "purple"
+    }
+   ],
+   "keys": [
+    {
+     "id": "adeno",
+     "at": 19,
+     "sfx": "pop",
+     "t": 7.4
+    }
+   ],
+   "mood": "wonder",
+   "t0": 2.65,
+   "t1": 8.47
+  },
+  {
+   "id": "mas",
+   "from": 20,
+   "type": "process",
+   "title": "Más adenosina, más sueño",
+   "highlight": "sueño",
+   "visual": "las demás adenosinas llenan los receptores; todo se oscurece y flotan las Z",
+   "chip": {
+    "text": "Más adenosina = más sueño",
+    "at": "sueno",
+    "tone": "purple",
+    "glow": true
+   },
+   "keys": [
+    {
+     "id": "mas",
+     "at": 22,
+     "t": 9.4
+    },
+    {
+     "id": "sueno",
+     "at": 25,
+     "sfx": "thump",
+     "t": 10.74
+    }
+   ],
+   "mood": "calm",
+   "t0": 8.47,
+   "t1": 12.23
+  },
+  {
+   "id": "bloquea",
+   "from": 27,
+   "type": "comparison",
+   "title": "La cafeína la bloquea",
+   "highlight": "bloquea",
+   "emph": [
+    "cafeína"
+   ],
+   "visual": "entran las bolas naranja (cafeína), echan a la adenosina y se sientan en los receptores, que se vuelven naranja",
+   "callouts": [
+    {
+     "text": "CAFEÍNA",
+     "sub": "casi la misma forma",
+     "x": 560,
+     "y": 860,
+     "at": "cafe",
+     "until": "sienta",
+     "tone": "gold"
+    }
+   ],
+   "chip": {
+    "text": "Ocupa su lugar",
+    "at": "sienta",
+    "tone": "gold"
+   },
+   "keys": [
+    {
+     "id": "cafe",
+     "at": 29,
+     "sfx": "whoosh",
+     "t": 12.84
+    },
+    {
+     "id": "forma",
+     "at": 33,
+     "t": 14
+    },
+    {
+     "id": "sienta",
+     "at": 38,
+     "sfx": "hit",
+     "t": 15.48
+    },
+    {
+     "id": "bloquea",
+     "at": 44,
+     "sfx": "impact",
+     "t": 16.56
+    }
+   ],
+   "mood": "playful",
+   "t0": 12.23,
+   "t1": 17.43
+  },
+  {
+   "id": "nota",
+   "from": 45,
+   "type": "object",
+   "title": "Tu cerebro no lo nota",
+   "highlight": "nota",
+   "emph": [
+    "cansancio"
+   ],
+   "visual": "la adenosina sigue flotando y brilla (el cansancio sigue ahí); el marcador ya dice 0 %",
+   "chip": {
+    "text": "No lo nota",
+    "at": "nota",
+    "tone": "red"
+   },
+   "keys": [
+    {
+     "id": "sigue",
+     "at": 49,
+     "t": 19.2
+    },
+    {
+     "id": "nota",
+     "at": 56,
+     "sfx": "scratch",
+     "t": 21.04
+    }
+   ],
+   "mood": "curious",
+   "t0": 17.43,
+   "t1": 21.91
+  },
+  {
+   "id": "mitad",
+   "from": 57,
+   "type": "stat",
+   "title": "La mitad sigue en tu cuerpo",
+   "highlight": "mitad",
+   "visual": "de vuelta en la cocina por la tarde: el reloj avanza 5 horas, la ventana anochece; 100 % -> 50 %",
+   "callouts": [
+    {
+     "text": "+5 horas",
+     "x": 830,
+     "y": 600,
+     "at": "cinco",
+     "until": "mitad",
+     "tone": "blue"
+    }
+   ],
+   "num": {
+    "from": 100,
+    "to": 50,
+    "suffix": " %",
+    "at": "mitad",
+    "label": "de la cafeína sigue en ti",
+    "y": 1390,
+    "tone": "gold"
+   },
+   "keys": [
+    {
+     "id": "cinco",
+     "at": 62,
+     "sfx": "whoosh",
+     "t": 23.76
+    },
+    {
+     "id": "mitad",
+     "at": 66,
+     "sfx": "hit",
+     "t": 25.24
+    }
+   ],
+   "mood": "epic",
+   "ambience": [
+    "room"
+   ],
+   "t0": 21.91,
+   "t1": 27.65
+  },
+  {
+   "id": "noche",
+   "from": 74,
+   "type": "comparison",
+   "title": "Café a las 5, despierta a las 10",
+   "highlight": "10",
+   "emph": [
+    "diez",
+    "cinco"
+   ],
+   "visual": "el reloj rebobina a las 5 de la tarde y vuelve a correr hasta las 10 de la noche; Sofi abre mucho los ojos",
+   "chip": {
+    "text": "Sigues despierto",
+    "at": "diez",
+    "tone": "gold",
+    "glow": true
+   },
+   "keys": [
+    {
+     "id": "tarde",
+     "at": 83,
+     "sfx": "scratch",
+     "t": 29.68
+    },
+    {
+     "id": "diez",
+     "at": 90,
+     "sfx": "tick",
+     "t": 31.66
+    }
+   ],
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "t0": 27.65,
+   "t1": 33.29
+  },
+  {
+   "id": "cta",
+   "from": 94,
+   "type": "closing",
+   "title": "Envíaselo a quien toma café",
+   "highlight": "Envíaselo",
+   "visual": "la cámara baja a la taza, que guiña un ojo",
+   "keys": [
+    {
+     "id": "envia",
+     "at": 94,
+     "t": 33.54
+    }
+   ],
+   "mood": "triumphant",
+   "ambience": [
+    "room"
+   ],
+   "t0": 33.29,
+   "t1": 37.706
+  }
+ ],
+ "duration": 37.706
+}

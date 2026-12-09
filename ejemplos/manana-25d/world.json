@@ -1,0 +1,8 @@
+{ "style": "2.5d_cartoon", "shots": [
+  { "id": "test-room", "title": "Cuarto de noche", "duration": 2, "snap": [0.3, 1.7] },
+  { "id": "test-leo-expr", "title": "Leo: 6 expresiones", "duration": 3, "snap": [0.25, 0.75, 1.25, 1.75, 2.25, 2.75] },
+  { "id": "test-leo-arms", "title": "Leo: 5 brazos", "duration": 2.5, "snap": [0.25, 0.75, 1.25, 1.75, 2.25] },
+  { "id": "test-future", "title": "Leo y su yo del futuro", "duration": 2, "snap": [0.5, 1.5] },
+  { "id": "test-props", "title": "Hoja, cerebro, sirena, cronómetro", "duration": 2, "snap": [0.25, 0.75, 1.25, 1.75] },
+  { "id": "test-stage", "title": "Escenario: 5 adultos y foco", "duration": 2, "snap": [0.2, 1.8] }
+] }

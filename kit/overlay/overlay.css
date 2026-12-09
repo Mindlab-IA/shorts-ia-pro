@@ -1,0 +1,97 @@
+/* =====================================================================
+   shorts-ia-pro — capa de gráficos (overlay) encima de cualquier estilo (2D, 2.5D, 3D).
+   Replica el lenguaje de los videos de referencia: subtítulos karaoke palabra por palabra,
+   palabra clave "seleccionada", etiquetas (callouts), marcador fijo (HUD), sellos, números que cuentan y cierre (CTA).
+   Los colores se cambian desde scenes.json -> "look" (accent, accentText, capTop...). Aquí solo van los valores por defecto.
+   ===================================================================== */
+@font-face { font-family: "KP Montserrat"; src: url("kp-montserrat.ttf") format("truetype"); font-weight: 100 900; }
+:root {
+  --kp-font: "KP Montserrat", "Montserrat", "Segoe UI", Arial, sans-serif;
+  --kp-ink: #ffffff;            /* palabra ya dicha */
+  --kp-dim: rgba(255,255,255,0.42); /* palabra que aún no se dice */
+  --kp-accent: #4da3ff;         /* borde de la selección / color de marca */
+  --kp-sel-fill: rgba(16, 38, 92, 0.92);
+  --kp-pill: #ffc83d; --kp-pill-text: #1b1f2e;
+  --kp-cap-top: 300px; --kp-cap-size: 64px;
+  --kp-card: rgba(14, 16, 24, 0.92);
+}
+/* el overlay sustituye etiqueta + título + tarjeta del motor (pero deja el HTML propio de cada escena) */
+#root.kp-on .titles > .label, #root.kp-on .titles > .title, #root.kp-on .titles > .card { display: none !important; }
+#kp { position: absolute; inset: 0; z-index: 1000; pointer-events: none; font-family: var(--kp-font); }
+#kp * { box-sizing: border-box; }
+.kp-beat { position: absolute; inset: 0; visibility: hidden; opacity: 0; mix-blend-mode: screen; }
+
+/* ---------- subtítulos karaoke ---------- */
+.kp-cap { position: absolute; left: 110px; width: 860px; top: var(--kp-cap-top); display: flex; flex-wrap: wrap; justify-content: center;
+  column-gap: 0.26em; row-gap: 0.04em; font-size: var(--kp-cap-size); font-weight: 700; line-height: 1.2; text-align: center;
+  color: var(--kp-ink); visibility: hidden; opacity: 0;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.6), 0 0 3px rgba(0,0,0,0.9), 0 0 14px rgba(0,0,0,0.45); }
+.kp-cap.light { text-shadow: none; --kp-ink: #14161f; --kp-dim: rgba(20,22,31,0.38); }
+.kp-w { position: relative; display: inline-block; isolation: isolate; color: var(--kp-dim); }
+.kp-w.said { color: var(--kp-ink); }
+.kp-w .kp-t { position: relative; }
+.kp-w .kp-sel { position: absolute; left: -0.16em; right: -0.16em; top: 0.02em; bottom: -0.02em; z-index: -1; opacity: 0; transform-origin: 50% 50%; }
+/* estilo "select": como texto seleccionado en un editor (videos 1, 2, 4, 5, 6, 8, 10) */
+.kp-hl-select .kp-sel { background: var(--kp-sel-fill); border: 3px solid var(--kp-accent); border-radius: 4px; }
+.kp-hl-select .kp-sel::before, .kp-hl-select .kp-sel::after { content: ""; position: absolute; width: 11px; height: 11px; border-radius: 50%; background: #fff; border: 3px solid var(--kp-accent); }
+.kp-hl-select .kp-sel::before { left: -8px; top: -8px; }
+.kp-hl-select .kp-sel::after { right: -8px; bottom: -8px; }
+/* estilo "pill": caja amarilla con texto oscuro (videos 3 y 9) */
+.kp-hl-pill .kp-sel { background: var(--kp-pill); border-radius: 10px; box-shadow: 0 5px 0 rgba(0,0,0,0.25); }
+.kp-hl-pill .kp-w.hl.said { color: var(--kp-pill-text); text-shadow: none; }
+/* estilo "box": solo contorno (video 7, minimalista) */
+.kp-hl-box .kp-sel { border: 3px solid #fff; border-radius: 6px; }
+
+/* ---------- etiqueta (callout): tarjeta oscura con barra de color y flecha ---------- */
+.kp-call { position: absolute; visibility: hidden; opacity: 0; }
+.kp-call .in { background: var(--kp-card); border: 3px solid var(--tone); border-left-width: 10px; border-radius: 14px; padding: 14px 26px 14px 22px;
+  color: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.45); white-space: nowrap; }
+.kp-call .ti { font-size: 42px; font-weight: 800; line-height: 1.1; }
+.kp-call .su { font-size: 26px; font-weight: 600; opacity: 0.82; margin-top: 4px; }
+.kp-call .ar { position: absolute; left: 50%; width: 0; height: 0; transform: translateX(-50%); border: 16px solid transparent; }
+.kp-call.down .ar { bottom: -30px; border-top-color: var(--tone); }
+
+.kp-call.up .ar { top: -30px; border-bottom-color: var(--tone); }
+.kp-call.none .ar { display: none; }
+
+/* ---------- sello / chip inferior (videos 3, 9) ---------- */
+.kp-chip { position: absolute; left: 540px; visibility: hidden; opacity: 0; white-space: nowrap;
+  font-size: 40px; font-weight: 900; letter-spacing: 1px; text-transform: uppercase; padding: 12px 30px; border-radius: 12px;
+  background: var(--bg); color: var(--fg); border: 4px solid rgba(0,0,0,0.75); box-shadow: 0 7px 0 rgba(0,0,0,0.35); }
+.kp-chip.glow { border-color: var(--fg); box-shadow: 0 0 24px var(--fg), inset 0 0 12px rgba(255,255,255,0.15); background: rgba(10,14,20,0.85); }
+
+/* ---------- número grande que cuenta ---------- */
+.kp-num { position: absolute; left: 540px; visibility: hidden; opacity: 0; white-space: nowrap; text-align: center;
+  font-size: 120px; font-weight: 900; color: var(--tone); line-height: 1; font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 30px color-mix(in srgb, var(--tone) 55%, transparent), 0 6px 0 rgba(0,0,0,0.35); }
+.kp-num .lb { display: block; font-size: 34px; font-weight: 700; color: #fff; opacity: 0.85; margin-top: 10px; text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+
+/* ---------- marcador fijo (HUD) ---------- */
+.kp-hud { position: absolute; visibility: hidden; opacity: 0; color: #fff; }
+.kp-hud.counter { left: 92px; top: 175px; display: flex; align-items: center; gap: 12px; background: rgba(12,14,22,0.9); border-radius: 12px;
+  padding: 10px 18px; font-size: 26px; font-weight: 800; letter-spacing: 1px; }
+.kp-hud.counter .v { position: relative; white-space: nowrap; color: var(--kp-hud, #ff4d8d); font-size: 30px; }
+.kp-hud.counter .v span { position: absolute; left: 0; top: 50%; transform: translateY(-50%); visibility: hidden; white-space: nowrap; }
+.kp-hud.timer { left: 540px; top: 1430px; display: flex; align-items: center; gap: 18px;
+  background: rgba(8,14,20,0.88); border: 2px solid rgba(255,255,255,0.28); border-radius: 16px; padding: 14px 26px; }
+.kp-hud.timer .ic { width: 44px; height: 44px; border: 5px solid currentColor; border-radius: 50%; position: relative; }
+.kp-hud.timer .ic::after { content: ""; position: absolute; left: 50%; top: 6px; width: 5px; height: 14px; background: currentColor; transform: translateX(-50%); }
+.kp-hud.timer .lb { font-size: 18px; font-weight: 700; letter-spacing: 3px; opacity: 0.8; }
+.kp-hud.timer .v { font-size: 58px; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: 2px; line-height: 1; }
+.kp-hud.checklist { left: 120px; width: 840px; top: 1250px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 22px; }
+.kp-hud.checklist .it { display: flex; align-items: center; gap: 14px; background: rgba(10,16,22,0.82); border: 3px solid rgba(255,255,255,0.22);
+  border-radius: 999px; padding: 10px 22px; font-size: 30px; font-weight: 800; letter-spacing: 2px; }
+.kp-hud.checklist .n { width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.25); display: grid; place-items: center; font-size: 22px; }
+.kp-hud.checklist .it.ok { border-color: #3ccf91; }
+.kp-hud.checklist .it.ok .n { background: #3ccf91; color: #08130d; }
+.kp-hud.checklist .it.now { border-color: #ffc83d; }
+.kp-hud.steps { left: 540px; display: flex; gap: 10px; background: rgba(10,10,18,0.85); border-radius: 999px; padding: 10px 16px; }
+.kp-hud.steps .it { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-size: 22px; font-weight: 800; color: rgba(255,255,255,0.55); }
+.kp-hud.steps .it.ok { background: #3ccf91; color: #08130d; box-shadow: 0 0 14px #3ccf91; }
+
+/* ---------- cierre (CTA) ---------- */
+.kp-cta { position: absolute; left: 540px; top: 1360px; visibility: hidden; opacity: 0; display: flex; align-items: center; gap: 18px;
+  background: #fff; color: #14161f; border-radius: 22px; padding: 20px 34px; box-shadow: 0 14px 40px rgba(0,0,0,0.45); white-space: nowrap;
+  font-size: 38px; font-weight: 800; }
+.kp-cta .ic { font-size: 44px; }
+.kp-cta b { color: var(--kp-cta-accent, #e5484d); }

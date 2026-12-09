@@ -1,0 +1,38 @@
+# Checklist antes de entregar
+
+Repásalo con el `storyboard.png` delante (y la vista previa) antes de dar un video por terminado.
+
+## Validaciones (deben salir limpias)
+
+- [ ] `node core/scenes.ts videos/<tema>` sin ERROR.
+- [ ] `node kit-pro/kit/check.ts videos/<tema>` sin ERROR (y los avisos atendidos o explicados).
+- [ ] `npm run typecheck` sin errores.
+- [ ] `report.md` del render sin FAIL (volumen -14 LUFS, duración, resolución).
+
+## Las 9 reglas del ADN
+
+- [ ] **Subtítulos karaoke** arriba, legibles en todos los paneles; la palabra clave de cada escena con su caja.
+- [ ] **Marcador fijo** (`hud`) que sigue el hilo y cambia cuando la historia avanza.
+- [ ] **Un dato por idea:** cada escena tiene etiqueta, cifra o píldora (o una buena razón para no tenerla).
+- [ ] **La cámara es la transición:** entre ideas la cámara viaja; no hay cortes secos sin motivo.
+- [ ] **Nada quieto:** en todos los paneles algo se mueve (cámara lenta, ambiente, partículas).
+- [ ] **Ancla:** el mismo personaje, objeto o lugar aparece casi todo el video.
+- [ ] **Luz dramática:** fondo oscuro, una fuente de luz clara, el sujeto bien separado del fondo.
+- [ ] **Gancho en el primer segundo:** el panel 1 ya muestra algo que intriga.
+- [ ] **Cierre:** el `cta` aparece en la última línea y no tapa nada.
+
+## Encuadre
+
+- [ ] Todo (personajes, objetos, texto) dentro de x 80–1000, y 160–1600.
+- [ ] Los subtítulos no tapan caras, cifras ni etiquetas; las etiquetas no se tapan entre sí.
+- [ ] El marcador fijo no choca con nada del mundo.
+- [ ] Ningún personaje, logotipo o marca real (ni "parecido").
+
+## Sonido
+
+- [ ] La partitura que imprime el render sigue la curva de `plan.md` (no todo en el mismo mood).
+- [ ] Como mucho uno o dos `sfx` por escena; nada tapa la voz.
+
+## Entrega
+
+- [ ] Ruta a `final.mp4`, enlace de la vista previa, `storyboard.png`, la idea en una línea, la curva de la música, los números del reporte, lo corregido y lo que no se pudo verificar.

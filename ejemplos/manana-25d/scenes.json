@@ -1,0 +1,434 @@
+{
+ "style": "2.5d_cartoon",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Ejemplo 2.5D de shorts-ia-pro. Cuarto de noche con Leo (original) en su escritorio; su yo del futuro; fila de 5 adultos en un escenario oscuro.",
+ "music": {
+  "bpm": 92,
+  "key": "A"
+ },
+ "look": {
+  "hl": "select",
+  "accent": "#4da3ff"
+ },
+ "hud": [
+  {
+   "kind": "counter",
+   "label": "PARA MAÑANA",
+   "icon": "📄",
+   "start": "0",
+   "from": "hook",
+   "to": "end",
+   "color": "orange",
+   "changes": [
+    {
+     "at": "hook.manana",
+     "value": "1"
+    },
+    {
+     "at": "celular.celular",
+     "value": "2"
+    },
+    {
+     "at": "deja.deja",
+     "value": "3"
+    },
+    {
+     "at": "zeig.empuja",
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "kind": "timer",
+   "label": "SOLO 2 MIN",
+   "start": 120,
+   "rate": -1,
+   "from": "truco.empieza",
+   "to": "end",
+   "y": 1530
+  }
+ ],
+ "cta": {
+  "text": "Envíaselo a quien dice «mañana lo hago»",
+  "at": "cta.envia"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "title": "¿Por qué dejas todo para mañana?",
+   "highlight": "mañana",
+   "visual": "cuarto de noche: la cámara se abre desde la hoja flotante hasta Leo en su escritorio; en mañana empuja la hoja a un lado",
+   "keys": [
+    {
+     "id": "manana",
+     "at": 6,
+     "sfx": "whoosh",
+     "t": 1.84
+    }
+   ],
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "t0": 0,
+   "t1": 2.93
+  },
+  {
+   "id": "flojera",
+   "from": 7,
+   "type": "object",
+   "title": "No es flojera, es protección",
+   "highlight": "flojera",
+   "emph": [
+    "cerebro"
+   ],
+   "visual": "empuje lento a la cara de Leo; en cerebro aparece el cerebro con escudo sobre su cabeza",
+   "keys": [
+    {
+     "id": "flojera",
+     "at": 10,
+     "t": 4.26
+    },
+    {
+     "id": "cerebro",
+     "at": 13,
+     "sfx": "pop",
+     "t": 5.26
+    }
+   ],
+   "chip": {
+    "text": "Te protege",
+    "at": "cerebro",
+    "tone": "blue",
+    "y": 1540
+   },
+   "mood": "wonder",
+   "ambience": [
+    "room"
+   ],
+   "t0": 2.93,
+   "t1": 6.97
+  },
+  {
+   "id": "alarma",
+   "from": 15,
+   "type": "process",
+   "title": "Se enciende tu alarma interna",
+   "highlight": "alarma",
+   "emph": [
+    "miedo"
+   ],
+   "visual": "la hoja crece y amenaza; Leo nervioso; en enciende sale la sirena roja y la cámara se sacude",
+   "keys": [
+    {
+     "id": "tarea",
+     "at": 17,
+     "t": 7.84
+    },
+    {
+     "id": "miedo",
+     "at": 20,
+     "t": 8.4
+    },
+    {
+     "id": "enciende",
+     "at": 24,
+     "sfx": "impact",
+     "t": 9.96
+    },
+    {
+     "id": "alarma",
+     "at": 26,
+     "t": 10.48
+    }
+   ],
+   "callouts": [
+    {
+     "text": "ALARMA INTERNA",
+     "sub": "miedo o aburrimiento",
+     "x": 540,
+     "y": 1180,
+     "at": "alarma",
+     "tone": "red"
+    }
+   ],
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "t0": 6.97,
+   "t1": 11.61
+  },
+  {
+   "id": "celular",
+   "from": 28,
+   "type": "object",
+   "title": "Buscas alivio: el celular",
+   "highlight": "celular",
+   "emph": [
+    "bien"
+   ],
+   "visual": "Leo mira el celular, la sirena se apaga, lo levanta y la pantalla le ilumina la cara",
+   "keys": [
+    {
+     "id": "apagarla",
+     "at": 30,
+     "t": 12.54
+    },
+    {
+     "id": "bien",
+     "at": 37,
+     "sfx": "tick",
+     "t": 14.7
+    },
+    {
+     "id": "celular",
+     "at": 40,
+     "sfx": "pop",
+     "t": 15.62
+    }
+   ],
+   "chip": {
+    "text": "Alivio inmediato",
+    "at": "bien",
+    "tone": "gold"
+   },
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "t0": 11.61,
+   "t1": 16.63
+  },
+  {
+   "id": "futuro",
+   "from": 41,
+   "type": "comparison",
+   "title": "Tu yo del futuro, un extraño",
+   "highlight": "futuro",
+   "emph": [
+    "extraño"
+   ],
+   "visual": "travelling a la derecha: aparece el Leo del futuro (azul, de pie) y luego un signo de interrogación",
+   "keys": [
+    {
+     "id": "curioso",
+     "at": 45,
+     "t": 17.82
+    },
+    {
+     "id": "futuro",
+     "at": 53,
+     "sfx": "whoosh",
+     "t": 19.64
+    },
+    {
+     "id": "extrano",
+     "at": 57,
+     "sfx": "tick",
+     "t": 20.58
+    }
+   ],
+   "callouts": [
+    {
+     "text": "TU YO DEL FUTURO",
+     "sub": "para tu cerebro, un extraño",
+     "x": 700,
+     "y": 1500,
+     "at": "futuro",
+     "tone": "blue"
+    }
+   ],
+   "mood": "curious",
+   "ambience": [
+    "room"
+   ],
+   "t0": 16.63,
+   "t1": 21.67
+  },
+  {
+   "id": "deja",
+   "from": 58,
+   "type": "process",
+   "title": "Le dejas el problema",
+   "highlight": "problema",
+   "emph": [
+    "culpa"
+   ],
+   "visual": "la hoja vuela de Leo al Leo del futuro, que la recibe asustado; Leo suspira aliviado",
+   "keys": [
+    {
+     "id": "deja",
+     "at": 61,
+     "sfx": "whoosh",
+     "t": 22.58
+    },
+    {
+     "id": "culpa",
+     "at": 67,
+     "t": 24.08
+    }
+   ],
+   "chip": {
+    "text": "Sin culpa",
+    "at": "culpa",
+    "tone": "purple"
+   },
+   "mood": "playful",
+   "ambience": [
+    "room"
+   ],
+   "t0": 21.67,
+   "t1": 25.15
+  },
+  {
+   "id": "cinco",
+   "from": 68,
+   "type": "stat",
+   "title": "Uno de cada cinco adultos",
+   "highlight": "cinco",
+   "emph": [
+    "uno"
+   ],
+   "stat": {
+    "value": "20 %",
+    "label": "de los adultos"
+   },
+   "visual": "barrido al escenario oscuro: 5 personas en arco, el foco cae sobre una y la cámara empuja hacia ella",
+   "keys": [
+    {
+     "id": "uno",
+     "at": 71,
+     "sfx": "impact",
+     "t": 26.04
+    },
+    {
+     "id": "cinco",
+     "at": 74,
+     "t": 26.5
+    }
+   ],
+   "num": {
+    "from": 0,
+    "to": 20,
+    "suffix": " %",
+    "at": "uno",
+    "label": "de los adultos, todo el tiempo",
+    "y": 1250,
+    "tone": "gold"
+   },
+   "mood": "epic",
+   "t0": 25.15,
+   "t1": 28.69
+  },
+  {
+   "id": "truco",
+   "from": 79,
+   "type": "process",
+   "title": "El truco: solo dos minutos",
+   "highlight": "minutos",
+   "emph": [
+    "truco"
+   ],
+   "visual": "barrido de vuelta al escritorio; aparece el cronómetro de 2 minutos y Leo agarra el lápiz",
+   "keys": [
+    {
+     "id": "truco",
+     "at": 80,
+     "sfx": "shimmer",
+     "t": 29.54
+    },
+    {
+     "id": "empieza",
+     "at": 81,
+     "t": 30.2
+    },
+    {
+     "id": "dos",
+     "at": 83,
+     "sfx": "pop",
+     "t": 30.88
+    }
+   ],
+   "mood": "calm",
+   "ambience": [
+    "room"
+   ],
+   "t0": 28.69,
+   "t1": 32.33
+  },
+  {
+   "id": "zeig",
+   "from": 85,
+   "type": "process",
+   "title": "Se queda dando vueltas",
+   "highlight": "vueltas",
+   "emph": [
+    "terminarla"
+   ],
+   "visual": "la hoja orbita la cabeza de Leo; en empuja se marcan las casillas y hay un estallido",
+   "keys": [
+    {
+     "id": "empezada",
+     "at": 87,
+     "t": 33.04
+    },
+    {
+     "id": "vueltas",
+     "at": 91,
+     "sfx": "whoosh",
+     "t": 34.18
+    },
+    {
+     "id": "empuja",
+     "at": 98,
+     "sfx": "hit",
+     "t": 36.08
+    }
+   ],
+   "chip": {
+    "text": "Efecto Zeigarnik",
+    "at": "vueltas",
+    "tone": "green",
+    "y": 1250
+   },
+   "mood": "wonder",
+   "ambience": [
+    "room"
+   ],
+   "t0": 32.33,
+   "t1": 37.81
+  },
+  {
+   "id": "cta",
+   "from": 101,
+   "type": "closing",
+   "title": "Envíaselo a quien dice mañana",
+   "highlight": "mañana",
+   "visual": "Leo celebra con los brazos arriba, la hoja con sello verde, la cámara se abre con luz cálida",
+   "keys": [
+    {
+     "id": "envia",
+     "at": 101,
+     "t": 38.06
+    },
+    {
+     "id": "manana2",
+     "at": 106,
+     "sfx": "pop",
+     "t": 39.96
+    }
+   ],
+   "mood": "triumphant",
+   "ambience": [
+    "room"
+   ],
+   "t0": 37.81,
+   "t1": 42.98
+  }
+ ],
+ "duration": 42.98
+}
