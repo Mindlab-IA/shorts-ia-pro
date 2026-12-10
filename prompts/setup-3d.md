@@ -2,7 +2,7 @@
 
 Abre Claude Code (app de escritorio, pestaña **Code**, o `claude` en una terminal) en cualquier carpeta (por ejemplo `Documentos`), copia el bloque de abajo y envíalo. Claude instala lo que falte, descarga el motor y tu capa pro, y te hace una animación de prueba.
 
-> El repo es `github.com/Mindlab-IA/shorts-ia-pro`. Si tu usuario de GitHub se escribe distinto, cámbialo aquí y en los otros setups. ¿Quieres los 3 formatos de una vez? Usa `setup-todo.md`.
+> El repo es `github.com/Mindlab-IA/shorts-ia-pro`. ¿Quieres los 3 formatos de una vez? Usa `setup-todo.md`.
 
 ```text
 Quiero instalar en mi computadora el formato 3D de mi proyecto de shorts: el motor https://github.com/Mindlab-IA/viral-claude-shorts (convierte el audio de un guion en un short animado; es mi copia fija del motor de hans1801) con mi capa mejorada https://github.com/Mindlab-IA/shorts-ia-pro encima. Soy principiante: hazlo todo tú y explícame cada paso en una línea simple, sin tecnicismos.

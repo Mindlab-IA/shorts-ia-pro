@@ -2,7 +2,7 @@
 
 Abre Claude Code (app de escritorio, pestaña **Code**, o `claude` en una terminal) en cualquier carpeta (por ejemplo `Documentos`), copia el bloque de abajo y envíalo. Claude instala lo que falte, descarga el motor y tu capa pro **una sola vez**, instala los 3 estilos y te hace una animación de prueba de cada uno.
 
-> Si solo quieres un formato, usa `setup-2d.md`, `setup-2.5d.md` o `setup-3d.md`. Si tu usuario de GitHub se escribe distinto de `Mindlab-IA`, cámbialo aquí y en los otros setups.
+> Si solo quieres un formato, usa `setup-2d.md`, `setup-2.5d.md` o `setup-3d.md`.
 
 ```text
 Quiero instalar en mi computadora LOS 3 FORMATOS (2D, 2.5D y 3D) de mi proyecto de shorts, en un solo proyecto: el motor https://github.com/Mindlab-IA/viral-claude-shorts (convierte el audio de un guion en un short animado; es mi copia fija del motor de hans1801) con mi capa mejorada https://github.com/Mindlab-IA/shorts-ia-pro encima. Soy principiante: hazlo todo tú y explícame cada paso en una línea simple, sin tecnicismos. Los pasos 1 a 4 se hacen UNA sola vez para los 3 formatos.
