@@ -44,5 +44,16 @@ Conclusión: **cortan poco** (la cámara viaja de una idea a la siguiente) y **s
 - 3D → `guias/estilo-3d.md`
 - La capa de subtítulos, etiquetas y marcadores (común a los tres) → `guias/kit-visual.md`
 
-## Reglas fijas de Mindlab IA
-Además de las 9 reglas: subtítulos revisados y con fondo; cada frase del guion con su propia imagen (nada de relleno); personajes que se mueven y reaccionan mientras la cámara viaja. Detalle en `checklist.md`.
+## Reglas fijas de Mindlab IA (para 2D, 2.5D y 3D)
+Salen de revisar videos hechos con este kit. Se suman a las 9 reglas y valen para los tres formatos.
+
+1. **Gancho en movimiento.** El primer fotograma ya se mueve: la cámara entra rápido (bajando, girando, atravesando algo) y el personaje está haciendo algo (dormido que despierta, corriendo, cayendo). Nada de abrir en un plano quieto ni en un objeto suelto. Los primeros 1-3 s deciden si la gente se queda.
+2. **Cada frase tiene su imagen.** Haz la tabla frase → imagen en `plan.md`: lo que dice la voz se ve en ese momento (si dice "envíaselo a ese amigo", sale el amigo). Nada de pared vacía, toma de relleno ni cámara viajando sin nada que contar.
+3. **Varios escenarios en acción.** No todo en un solo set. Cuando la frase cambia de mundo (el día vs. la noche, el trabajo, la escuela, la calle, la casa de otro), crea un set nuevo o escenitas (dioramas) y viaja entre ellos. Los escenarios "pasan cosas": papeles que se apilan, coches que frenan, humo, una ventana que amanece, un reloj que vuela.
+4. **Palabras grandes en lo que más pega.** Identifica los 6-12 momentos más fuertes (la revelación, las listas, el dato, la consecuencia, la orden final). Ahí NO va el subtítulo normal: van las palabras GRANDES, de color, **rectas** (sin inclinar), con un golpe de entrada (campo `big`, ver `kit-visual.md`). Una lista se dice palabra por palabra en grande ("EL TRABAJO" → "LOS ESTUDIOS" → …), cada una con su color y su imagen.
+5. **Nada tapa a los personajes ni a lo que se muestra.** Subtítulos y palabras grandes viven en la franja de arriba (y ≈ 250-560); el encuadre deja ese aire libre. Cabezas, caras y objetos clave van por debajo. Si un primer plano sube la cabeza hasta el texto, aleja la cámara.
+6. **Subtítulos revisados y legibles.** El texto de `words.json` = lo que dice la voz, bien escrito, con la puntuación normal (sin las comas de ritmo de la voz). El fondo va solo detrás de la palabra que se está diciendo y el resto lleva contorno oscuro, para leerse también sobre fondos claros (cielo, nieve, pared blanca).
+7. **Personajes y cámara en movimiento.** Los personajes respiran, parpadean, cambian de cara y de brazos y dan saltitos en las palabras clave; la cámara viaja con intención (empuje lento, latigazo de 0,3-0,6 s entre escenas, órbita) y nunca deja un plano quieto.
+8. **Vista previa antes del render.** Se revisa en la vista previa (instantánea) y se renderiza solo cuando la persona lo pide: renderizar tarda varios minutos.
+
+Detalle y casillas en `checklist.md`.

@@ -11,14 +11,15 @@
   if (!tl || typeof SCENES === 'undefined' || !SCENES.look) return;
   const P = SCENES, D = P.duration, S = P.scenes;
   const L = Object.assign({ captions: 'karaoke', hl: 'select', capTop: 300, capSize: 64, maxWords: 4, maxChars: 24,
-    ink: '#ffffff', dim: 'rgba(255,255,255,0.42)', accent: '#4da3ff', pill: '#ffc83d', pillText: '#1b1f2e', light: false, capBg: true }, P.look);
+    ink: '#ffffff', dim: 'rgba(255,255,255,0.42)', accent: '#4da3ff', pill: '#ffc83d', pillText: '#1b1f2e', light: false, capBg: 'word' }, P.look);
   if (L.light) { L.ink = P.look.ink || '#14161f'; L.dim = P.look.dim || 'rgba(20,22,31,0.38)'; }
-  if (L.capBg && !L.light && !(P.look || {}).dim) L.dim = 'rgba(255,255,255,0.55)';   // sobre la caja oscura, lo que falta por decir se lee mejor
+  if (L.capBg && !L.light && !(P.look || {}).dim) L.dim = L.capBg === 'word' ? 'rgba(255,255,255,0.72)' : 'rgba(255,255,255,0.55)';   // sobre la caja oscura, lo que falta por decir se lee mejor
   const root = document.getElementById('root');
   root.classList.add('kp-on');
   const css = root.style;
   css.setProperty('--kp-accent', L.accent); css.setProperty('--kp-pill', L.pill); css.setProperty('--kp-pill-text', L.pillText);
-  css.setProperty('--kp-cap-top', L.capTop + 'px'); if (typeof L.capBg === 'string') css.setProperty('--kp-cap-bg', L.capBg); css.setProperty('--kp-cap-size', L.capSize + 'px');
+  css.setProperty('--kp-cap-top', L.capTop + 'px'); if (typeof L.capBg === 'string' && L.capBg !== 'word') css.setProperty('--kp-cap-bg', L.capBg);
+  const wordBg = L.capBg === 'word', lineBg = !!L.capBg && !wordBg; css.setProperty('--kp-cap-size', L.capSize + 'px');
   const layer = document.createElement('div'); layer.id = 'kp'; root.appendChild(layer);
   const el = (cls, html, parent) => { const e = document.createElement('div'); e.className = cls; if (html != null) e.innerHTML = html; (parent || layer).appendChild(e); return e; };
   // ---- golpe de luz en cada cambio de idea (look.beat): la cámara no corta, pero el ojo nota que empieza algo nuevo.
@@ -56,10 +57,35 @@
   const hide = (e, t, d = 0.1) => tl.fromTo(e, { autoAlpha: 1 }, { autoAlpha: 0, duration: d, immediateRender: false }, t);
   const pop = (e, t, from = 0.6) => { show(e, t, 0.12); tl.fromTo(e, { scale: from }, { scale: 1, duration: 0.38, ease: 'back.out(2.2)', immediateRender: false }, t); };
 
+  // ================= 0. PALABRAS GRANDES (P.big) =================
+  // En las frases que más pegan, en vez del subtítulo normal salen las palabras GRANDES con golpe.
+  // big: [{ "w": [desde, hasta] (índices de palabra de words.json, incluidos), "text": "EL TRABAJO", "tone": "blue",
+  //         "y": 820, "size": 150, "group": "dia" }] (rectas; "tilt" solo si se pide). Las palabras de ese tramo no salen en el subtítulo.
+  // Los del mismo "group" se quedan y se apilan hasta que termina el grupo; si no, cada uno se va al acabar su tramo.
+  const WW = (typeof WORDS !== 'undefined' && WORDS.length) ? WORDS : [];
+  const BIG = [].concat(P.big || []).map((b) => { const r = [].concat(b.w); return Object.assign({}, b, { a: r[0], b: r[r.length - 1] }); }).filter((b) => WW[b.a] && WW[b.b]);
+  const bigHide = new Set(); BIG.forEach((b) => { for (let i = b.a; i <= b.b; i++) bigHide.add(i); });
+  BIG.forEach((b, i) => {
+    const t = Math.max(0, WW[b.a].t0 - 0.06);
+    const sameGroup = (o) => b.group && o.group === b.group;
+    const lastOfGroup = BIG.filter(sameGroup).reduce((m, o) => Math.max(m, WW[o.b].t1), WW[b.b].t1);
+    const next = BIG.slice(i + 1).find((o) => !sameGroup(o));
+    let until = typeof b.until === 'number' ? b.until : (b.group ? lastOfGroup : WW[b.b].t1) + 0.45;
+    if (next) until = Math.min(until, WW[next.a].t0 - 0.08);
+    until = Math.min(until, D);
+    const e = el('kp-big', esc(b.text).replace(/\n/g, '<br>'));
+    e.style.top = (b.y ?? 860) + 'px'; e.style.fontSize = (b.size ?? 140) + 'px'; e.style.setProperty('--tone', tone(b.tone, TONES.gold));
+    const tilt = b.tilt ?? 0;   // derechas, como en las referencias
+    tl.set(e, { xPercent: -50, yPercent: -50, x: 0, transformOrigin: '50% 50%' }, 0);
+    show(e, t, 0.05);
+    tl.fromTo(e, { scale: 1.6, rotation: tilt }, { scale: 1, rotation: tilt, duration: 0.28, ease: 'back.out(2)', immediateRender: false }, t);
+    if (until < D) tl.to(e, { scale: 0.6, autoAlpha: 0, duration: 0.14, ease: 'power2.in', immediateRender: false }, until - 0.14);
+  });
+
   // ================= 1. SUBTÍTULOS KARAOKE =================
   if (L.captions !== 'off') {
     // las palabras: las de la voz (WORDS) o, sin voz, el título de cada escena repartido en su tiempo
-    let W = (typeof WORDS !== 'undefined' && WORDS.length) ? WORDS.map((w) => ({ w: w.w, t0: w.t0, t1: w.t1 })) : [];
+    let W = (typeof WORDS !== 'undefined' && WORDS.length) ? WORDS.map((w, i) => ({ w: w.w, t0: w.t0, t1: w.t1, i })).filter((w) => !bigHide.has(w.i)) : [];
     if (!W.length) for (const s of S) {
       const ws = (s.say || s.title || '').split(/\s+/).filter(Boolean), span = Math.max(0.6, (s.t1 - s.t0) - 0.7), step = span / Math.max(1, ws.length);
       ws.forEach((w, i) => W.push({ w, t0: s.t0 + 0.15 + i * step, t1: s.t0 + 0.15 + (i + 0.85) * step }));
@@ -80,17 +106,24 @@
     if (cur.length) chunks.push(cur);
     chunks.forEach((c, i) => {
       const s = sceneAt(c[0].t0), em = emphOf(s), next = chunks[i + 1];
-      const t0 = Math.max(0, c[0].t0 - 0.1), tEnd = Math.min(next ? next[0].t0 - 0.1 : D, c[c.length - 1].t1 + 0.9);
-      const box = el('kp-cap kp-hl-' + L.hl + (L.light ? ' light' : '') + (L.capBg ? ' bg' : ''));
-      const line = L.capBg ? el('kp-capin', '', box) : box;   // la caja de fondo abraza solo el texto
+      const t0 = Math.max(0, c[0].t0 - 0.1), nb = BIG.find((b) => WW[b.a].t0 > c[c.length - 1].t0);
+      const tEnd = Math.min(next ? next[0].t0 - 0.1 : D, c[c.length - 1].t1 + 0.9, nb ? WW[nb.a].t0 - 0.08 : D);   // la palabra grande entra sola
+      const box = el('kp-cap kp-hl-' + L.hl + (L.light ? ' light' : '') + (lineBg ? ' bg' : '') + (wordBg ? ' wbg' : ''));
+      const line = lineBg ? el('kp-capin', '', box) : box;   // la caja de fondo abraza solo el texto
       show(box, t0, 0.1);
       tl.fromTo(box, { y: 16 }, { y: 0, duration: 0.18, ease: 'power3.out', immediateRender: false }, t0);
       if (next || tEnd < D) hide(box, Math.max(t0 + 0.12, tEnd - 0.06), 0.06);
-      c.forEach((w) => {
+      c.forEach((w, wi) => {
         const isHl = em.has(norm(w.w)) && norm(w.w).length > 1;
-        const sp = el('kp-w' + (isHl ? ' hl' : ''), (isHl ? '<span class="kp-sel"></span>' : '') + '<span class="kp-t">' + esc(w.w) + '</span>', line);
+        const sp = el('kp-w' + (isHl ? ' hl' : ''), (isHl ? '<span class="kp-sel"></span>' : (wordBg ? '<span class="kp-now"></span>' : '')) + '<span class="kp-t">' + esc(w.w) + '</span>', line);
         const to = isHl && L.hl === 'pill' ? L.pillText : L.ink;
         tl.fromTo(sp, { color: L.dim }, { color: to, duration: 0.07, immediateRender: false }, Math.max(t0, w.t0 - 0.03));
+        if (wordBg && !isHl) {   // fondo solo en la palabra que se está diciendo
+          const now = sp.querySelector('.kp-now'), nx = c[wi + 1];
+          const on = Math.max(t0, w.t0 - 0.03), off = nx ? Math.max(on + 0.08, nx.t0 - 0.03) : Math.max(on + 0.08, Math.min(w.t1 + 0.25, tEnd - 0.06));
+          tl.fromTo(now, { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.08, ease: 'back.out(2)', immediateRender: false }, on);
+          tl.to(now, { opacity: 0, duration: 0.06, immediateRender: false }, off);
+        }
         if (isHl) {
           const sel = sp.querySelector('.kp-sel');
           tl.fromTo(sel, { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.2, ease: 'back.out(2.5)', immediateRender: false }, Math.max(t0, w.t0 - 0.04));

@@ -48,3 +48,20 @@ Léelo junto con `styles/3d/USAGE.md` (la técnica: Three.js + HyperFrames), `st
 - Escenas con fondo celeste plano "de catálogo": siempre degradado, niebla o estrellas.
 - Más de 1 objeto con textura pesada por plano: render lentísimo.
 - Imágenes de internet con derechos (mapas, logos): solo dominio público o hechas por código.
+
+## Encuadre con aire arriba (que el texto no tape)
+`st.look` pone el objetivo en el centro del cuadro, justo debajo de los subtítulos. Para bajar todo el contenido sin cambiar cada toma, después de `st.look(...)` aplica un desplazamiento de vista:
+
+```ts
+st.look(pos, target, fov, roll);
+st.cam.setViewOffset(1080, 1920, 0, -230, 1080, 1920);   // el centro de interés baja ~230 px
+```
+
+Hazlo en tu función de cámara (`xxPlace`) para que valga en todo el video. Los primeros planos de cara: cámara a ≥ 2,3 m de la cabeza de un personaje de ~1,1 m; más cerca, la cabeza sube hasta el texto.
+
+## Escenarios en acción (ideas que funcionan)
+- **Varios sets en el mismo mundo**, separados 30 m en X (el cuarto, el día, la casa del amigo): la cámara "salta" con un latigazo de 0,4-0,6 s y un poco de giro (`roll`); el desenfoque del viaje esconde el salto.
+- **Dioramas** para listas: una plataforma por elemento, en fila; cada uno aparece con rebote cuando se nombra y la cámara pasa al siguiente en 0,35 s.
+- **Personaje que se acuesta/levanta**: rota todo el grupo del personaje en X (−90° = acostado boca arriba) desde la cadera y anima ese giro; una manta que se aplana al sentarse.
+- **Ventana que cambia del día a la noche**: un plano con el cielo de día delante del de noche y su opacidad animada; un reloj de pared cuyas manecillas giran rápido marca el paso del tiempo.
+- Luces locales (`PointLight`) para cada set: las direccionales afectan a todo el mundo.

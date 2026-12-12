@@ -71,3 +71,11 @@ En `scenes.json` (detalle en `guias/kit-visual.md`):
 - Glow en todo: se pierde la jerarquía. Brilla solo el sujeto y el dato.
 - Texto dentro del dibujo que repite el subtítulo: los letreros llevan iconos o 1-2 palabras.
 - Monedas o partículas con `Math.random()`: usa posiciones con una semilla (`(i * 197) % 1080`).
+
+## Encuadre con aire arriba (que el texto no tape)
+Los subtítulos y las palabras grandes ocupan y ≈ 250-560 del lienzo 1080×1920. Coloca personajes, tarjetas y cifras por debajo de y ≈ 600 (o arriba de 1600 nada). Si una escena necesita un dato arriba, usa `big` o `num` en vez de dibujarlo debajo del subtítulo.
+
+## Escenarios en acción
+- Cambia de fondo/escenario cuando la frase cambia de lugar o de momento (día/noche, casa/oficina), con un barrido o un zoom de 0,3-0,6 s.
+- Las listas, una por una en palabras grandes (`big`), cada elemento con su icono que entra con rebote.
+- El primer segundo ya se mueve: algo cae, gira, entra o se despierta.

@@ -54,7 +54,9 @@ if (E.cta) when((E.cta as any).at, null, 'cta');
 if (E.look) {
   if (!huds.length) warn.push('sin "hud": los videos de referencia mantienen un marcador fijo (contador, timer, checklist o pasos). ¿Hay algo que se pueda contar?');
   if (!E.cta) warn.push('sin "cta": los videos de referencia cierran con "Envíaselo a…" o "Comenta…"');
-  const withCallout = S.filter((s) => (s.callouts || []).length || s.chip || s.num).length;
+  const W = (() => { try { const j = JSON.parse(fs.readFileSync(path.join(dir, 'words.json'), 'utf8')); return j.words || j; } catch { return [] as { t0: number }[]; } })();
+  const bigAt = [].concat((E as any).big || []).map((b: any) => W[[].concat(b.w)[0]]?.t0).filter((t: any) => t != null) as number[];
+  const withCallout = S.filter((s) => (s.callouts || []).length || s.chip || s.num || bigAt.some((t) => t >= s.t0 && t < s.t1)).length;
   if (withCallout < Math.ceil(S.length / 3)) warn.push(`solo ${withCallout} de ${S.length} escenas tienen etiqueta, sello o número: los de referencia ponen un dato en pantalla casi en cada idea`);
 }
 for (const w of warn) console.log('  aviso ', w);

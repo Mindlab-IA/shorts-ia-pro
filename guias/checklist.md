@@ -15,6 +15,10 @@ Repásalo con el `storyboard.png` delante (y la vista previa) antes de dar un vi
 - [ ] **Cada frase tiene su imagen:** nada "por hacer". Si la voz nombra algo (un amigo, una batería, un reloj, un método), sale en pantalla en ese momento. Ningún tramo de pared vacía, toma de relleno o cámara viajando sin nada que contar mientras se habla.
 - [ ] **Personajes y cámara en movimiento:** los personajes respiran, gesticulan y reaccionan (saltitos, cambios de cara y brazos en las palabras clave) mientras la cámara se mueve suave y con intención; la cámara nunca corta a un personaje ni lo deja en el borde al llegar a su toma.
 
+- [ ] **Palabras grandes en lo que más pega:** listas ("el trabajo, los estudios…"), la revelación, el dato y la orden final van con `big` (letras GRANDES de color, rectas, con golpe) en lugar del subtítulo.
+- [ ] **Gancho en movimiento:** el primer fotograma ya se mueve (cámara entrando, personaje en acción). Mira el panel 1 del storyboard y una captura en t = 0: si está quieto, rehazlo.
+- [ ] **Varios escenarios en acción:** no todo en un solo cuarto; si la frase lo pide, una escena nueva (p. ej. dormido que despierta, el mundo del día).
+
 ## Las 9 reglas del ADN
 
 - [ ] **Subtítulos karaoke** arriba, legibles en todos los paneles; la palabra clave de cada escena con su caja.
@@ -30,7 +34,9 @@ Repásalo con el `storyboard.png` delante (y la vista previa) antes de dar un vi
 ## Encuadre
 
 - [ ] Todo (personajes, objetos, texto) dentro de x 80–1000, y 160–1600.
-- [ ] Los subtítulos no tapan caras, cifras ni etiquetas; las etiquetas no se tapan entre sí.
+- [ ] Los subtítulos y las palabras grandes no tapan caras, personajes, cifras, etiquetas ni el objeto que se está mostrando; las etiquetas no se tapan entre sí.
+- [ ] Aire arriba: en cada plano la franja y ≈ 250-560 queda libre para el texto (en primeros planos, aleja la cámara antes que subir el texto).
+- [ ] Revisa capturas cada 2-3 s de la vista previa (no solo el storyboard): ahí se ven los choques de texto con personajes y los textos que se cortan por los lados.
 - [ ] El marcador fijo no choca con nada del mundo.
 - [ ] Ningún personaje, logotipo o marca real (ni "parecido").
 

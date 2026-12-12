@@ -74,3 +74,11 @@ Sigue `styles/2.5d_cartoon/CAMERA.md`: una sola función `cam(t)` para todo el v
 - Cámara alta mirando hacia abajo a los personajes: se aplastan. Lente a la altura del pecho.
 - Personajes que se parecen a los de una serie o marca: diseña los tuyos (colores, peinado, ropa propios).
 - Texto escrito en carteles: usa iconos; el texto lo pone la capa pro.
+
+## Encuadre con aire arriba (que el texto no tape)
+Los subtítulos y las palabras grandes ocupan y ≈ 250-560. Encuadra para que las cabezas queden por debajo de y ≈ 600: apunta la cámara un poco más arriba del sujeto (el sujeto baja en el cuadro) o aléjala en los primeros planos. Revisa capturas de la vista previa en varios tiempos, no solo el storyboard.
+
+## Escenarios en acción
+- Más de un set: si la frase habla de otro lugar (el amigo, el trabajo, la calle), constrúyelo a unos metros del principal y viaja con un latigazo de cámara.
+- Personajes haciendo algo: dormido que despierta (`asleep` → `shock` + saltito), señalar, enviar, abrazar algo; cambia cara y brazos en las palabras clave.
+- El tiempo que pasa: reloj con manecillas que giran rápido, ventana que amanece, batería que se vacía.

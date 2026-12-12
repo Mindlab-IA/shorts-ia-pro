@@ -31,6 +31,10 @@
 .kp-capin { display: inline-flex; flex-wrap: wrap; justify-content: center; column-gap: 0.26em; row-gap: 0.04em; max-width: 860px;
   padding: 0.12em 0.42em 0.2em; border-radius: 0.34em; background: var(--kp-cap-bg);
   box-shadow: 0 8px 26px rgba(0,0,0,0.45), inset 0 0 0 2px rgba(255,255,255,0.10); }
+/* look.capBg = 'word' (por defecto): fondo solo detrás de la palabra que se está diciendo */
+.kp-w .kp-now { position: absolute; left: -0.14em; right: -0.14em; top: 0.03em; bottom: -0.03em; z-index: -1; opacity: 0; border-radius: 0.2em;
+  background: var(--kp-now-bg, rgba(8,10,22,0.85)); box-shadow: 0 4px 14px rgba(0,0,0,0.4); }
+.kp-cap.light .kp-now { background: var(--kp-now-bg, rgba(255,255,255,0.9)); }
 .kp-cap.bg { --kp-dim: rgba(255,255,255,0.55); }
 .kp-cap.bg.light .kp-capin { background: rgba(255,255,255,0.88); }
 .kp-cap.bg.light { --kp-dim: rgba(20,22,31,0.45); }
@@ -102,3 +106,10 @@
   font-size: 38px; font-weight: 800; }
 .kp-cta .ic { font-size: 44px; }
 .kp-cta b { color: var(--kp-cta-accent, #e5484d); }
+
+/* palabras grandes (P.big): en lo que más pega, en vez del subtítulo */
+.kp-big { position: absolute; left: 540px; width: 1000px; text-align: center; visibility: hidden; opacity: 0; font-weight: 900; line-height: 0.95; letter-spacing: -0.01em;
+  text-transform: uppercase; color: var(--tone); -webkit-text-stroke: 0.09em #12101f; paint-order: stroke fill;
+  text-shadow: 0 0.07em 0 #12101f, 0 0.16em 0.3em rgba(0,0,0,0.55); }
+/* con fondo por palabra, el resto de la frase lleva contorno oscuro: se lee también sobre fondos claros */
+.kp-cap.wbg .kp-t { -webkit-text-stroke: 0.11em rgba(12,10,28,0.85); paint-order: stroke fill; }

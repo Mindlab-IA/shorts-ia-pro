@@ -29,7 +29,7 @@ Las teclas apuntan a palabras de la voz (`"at": 19` = la palabra #19 de `analyze
 | `capTop`, `capSize` | altura (px desde arriba, de 1920) y tamaño de letra | 300 / 64 |
 | `maxWords`, `maxChars` | tamaño máximo de cada bloque de subtítulo | 4 / 24 |
 | `light` | `true` en fondos claros: letra oscura | false |
-| `capBg` | caja de fondo detrás del subtítulo para que se lea siempre; `false` la quita, o un color (`"rgba(0,0,0,0.8)"`) | encendido |
+| `capBg` | `"word"`: fondo oscuro solo detrás de la palabra que se está diciendo y contorno oscuro en el resto (se lee sobre cualquier fondo); `true`: caja detrás de toda la frase; `false`: sin fondo | `"word"` |
 | `emph` | palabras que se marcan en TODO el video | — |
 | `beat` | destello de luz en cada cambio de escena (la cámara no corta, pero el ojo nota la idea nueva; también lo pide el revisor). `false` lo apaga; `{ "color": "255,244,220", "power": 0.32, "skip": ["id"] }` lo ajusta | encendido |
 
@@ -90,3 +90,16 @@ Lista de palabras extra a marcar en esa escena: `"emph": ["cafeína"]`.
 
 ## Cómo funciona por dentro (para Claude)
 `kit/install.ts` añade una línea a `styles/flat2d/adapter.ts` y `styles/3d/adapter.ts` (2.5D usa el de 3D): después de escribir `project/index.html` llama a `kitInject(PROJ)`, que copia `overlay.js`, `overlay.css` y la fuente Montserrat al proyecto y los enlaza. `overlay.js` corre después de que el motor registró `window.__timelines.main` y le añade sus animaciones al MISMO timeline de GSAP (tiempos absolutos), así que HyperFrames lo captura fotograma a fotograma igual que el resto. Oculta `.label`, `.title` y `.card` del motor, pero deja el HTML propio de cada escena (`w.titles`). Para cambiar el diseño: `kit/overlay/overlay.css`.
+
+## Palabras grandes (`big`)
+En `scenes.json`, al nivel de `look` y `hud`:
+
+```json
+"big": [
+  { "w": [23, 24], "text": "EL TRABAJO", "tone": "blue", "size": 150, "y": 470 },
+  { "w": [11, 13], "text": "NO ES INSOMNIO", "tone": "white", "y": 1180, "group": "rev" },
+  { "w": [14, 15], "text": "ES VENGANZA", "tone": "red", "y": 1330, "group": "rev" }
+]
+```
+
+`w` son los índices de palabra de `words.json` (desde, hasta): esas palabras NO salen en el subtítulo, salen GRANDES con golpe. Los del mismo `group` se quedan juntos (apilados) hasta que termina el grupo. Ponlas donde no tapen caras (`y`).
