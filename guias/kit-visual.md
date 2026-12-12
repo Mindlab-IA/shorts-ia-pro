@@ -29,6 +29,7 @@ Las teclas apuntan a palabras de la voz (`"at": 19` = la palabra #19 de `analyze
 | `capTop`, `capSize` | altura (px desde arriba, de 1920) y tamaño de letra | 300 / 64 |
 | `maxWords`, `maxChars` | tamaño máximo de cada bloque de subtítulo | 4 / 24 |
 | `light` | `true` en fondos claros: letra oscura | false |
+| `capBg` | caja de fondo detrás del subtítulo para que se lea siempre; `false` la quita, o un color (`"rgba(0,0,0,0.8)"`) | encendido |
 | `emph` | palabras que se marcan en TODO el video | — |
 | `beat` | destello de luz en cada cambio de escena (la cámara no corta, pero el ojo nota la idea nueva; también lo pide el revisor). `false` lo apaga; `{ "color": "255,244,220", "power": 0.32, "skip": ["id"] }` lo ajusta | encendido |
 

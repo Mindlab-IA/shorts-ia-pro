@@ -43,3 +43,6 @@ Conclusión: **cortan poco** (la cámara viaja de una idea a la siguiente) y **s
 - 2.5D → `guias/estilo-2.5d.md`
 - 3D → `guias/estilo-3d.md`
 - La capa de subtítulos, etiquetas y marcadores (común a los tres) → `guias/kit-visual.md`
+
+## Reglas fijas de Mindlab IA
+Además de las 9 reglas: subtítulos revisados y con fondo; cada frase del guion con su propia imagen (nada de relleno); personajes que se mueven y reaccionan mientras la cámara viaja. Detalle en `checklist.md`.

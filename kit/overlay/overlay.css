@@ -12,7 +12,7 @@
   --kp-accent: #4da3ff;         /* borde de la selección / color de marca */
   --kp-sel-fill: rgba(16, 38, 92, 0.92);
   --kp-pill: #ffc83d; --kp-pill-text: #1b1f2e;
-  --kp-cap-top: 300px; --kp-cap-size: 64px;
+  --kp-cap-top: 300px; --kp-cap-size: 64px; --kp-cap-bg: rgba(8,10,22,0.78);
   --kp-card: rgba(14, 16, 24, 0.92);
 }
 /* el overlay sustituye etiqueta + título + tarjeta del motor (pero deja el HTML propio de cada escena) */
@@ -27,6 +27,13 @@
   color: var(--kp-ink); visibility: hidden; opacity: 0;
   text-shadow: 0 3px 10px rgba(0,0,0,0.6), 0 0 3px rgba(0,0,0,0.9), 0 0 14px rgba(0,0,0,0.45); }
 .kp-cap.light { text-shadow: none; --kp-ink: #14161f; --kp-dim: rgba(20,22,31,0.38); }
+/* fondo detrás del subtítulo (look.capBg, encendido por defecto): una caja oscura redondeada que abraza el texto */
+.kp-capin { display: inline-flex; flex-wrap: wrap; justify-content: center; column-gap: 0.26em; row-gap: 0.04em; max-width: 860px;
+  padding: 0.12em 0.42em 0.2em; border-radius: 0.34em; background: var(--kp-cap-bg);
+  box-shadow: 0 8px 26px rgba(0,0,0,0.45), inset 0 0 0 2px rgba(255,255,255,0.10); }
+.kp-cap.bg { --kp-dim: rgba(255,255,255,0.55); }
+.kp-cap.bg.light .kp-capin { background: rgba(255,255,255,0.88); }
+.kp-cap.bg.light { --kp-dim: rgba(20,22,31,0.45); }
 .kp-w { position: relative; display: inline-block; isolation: isolate; color: var(--kp-dim); }
 .kp-w.said { color: var(--kp-ink); }
 .kp-w .kp-t { position: relative; }

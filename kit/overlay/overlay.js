@@ -11,13 +11,14 @@
   if (!tl || typeof SCENES === 'undefined' || !SCENES.look) return;
   const P = SCENES, D = P.duration, S = P.scenes;
   const L = Object.assign({ captions: 'karaoke', hl: 'select', capTop: 300, capSize: 64, maxWords: 4, maxChars: 24,
-    ink: '#ffffff', dim: 'rgba(255,255,255,0.42)', accent: '#4da3ff', pill: '#ffc83d', pillText: '#1b1f2e', light: false }, P.look);
+    ink: '#ffffff', dim: 'rgba(255,255,255,0.42)', accent: '#4da3ff', pill: '#ffc83d', pillText: '#1b1f2e', light: false, capBg: true }, P.look);
   if (L.light) { L.ink = P.look.ink || '#14161f'; L.dim = P.look.dim || 'rgba(20,22,31,0.38)'; }
+  if (L.capBg && !L.light && !(P.look || {}).dim) L.dim = 'rgba(255,255,255,0.55)';   // sobre la caja oscura, lo que falta por decir se lee mejor
   const root = document.getElementById('root');
   root.classList.add('kp-on');
   const css = root.style;
   css.setProperty('--kp-accent', L.accent); css.setProperty('--kp-pill', L.pill); css.setProperty('--kp-pill-text', L.pillText);
-  css.setProperty('--kp-cap-top', L.capTop + 'px'); css.setProperty('--kp-cap-size', L.capSize + 'px');
+  css.setProperty('--kp-cap-top', L.capTop + 'px'); if (typeof L.capBg === 'string') css.setProperty('--kp-cap-bg', L.capBg); css.setProperty('--kp-cap-size', L.capSize + 'px');
   const layer = document.createElement('div'); layer.id = 'kp'; root.appendChild(layer);
   const el = (cls, html, parent) => { const e = document.createElement('div'); e.className = cls; if (html != null) e.innerHTML = html; (parent || layer).appendChild(e); return e; };
   // ---- golpe de luz en cada cambio de idea (look.beat): la cámara no corta, pero el ojo nota que empieza algo nuevo.
@@ -80,13 +81,14 @@
     chunks.forEach((c, i) => {
       const s = sceneAt(c[0].t0), em = emphOf(s), next = chunks[i + 1];
       const t0 = Math.max(0, c[0].t0 - 0.1), tEnd = Math.min(next ? next[0].t0 - 0.1 : D, c[c.length - 1].t1 + 0.9);
-      const box = el('kp-cap kp-hl-' + L.hl + (L.light ? ' light' : ''));
+      const box = el('kp-cap kp-hl-' + L.hl + (L.light ? ' light' : '') + (L.capBg ? ' bg' : ''));
+      const line = L.capBg ? el('kp-capin', '', box) : box;   // la caja de fondo abraza solo el texto
       show(box, t0, 0.1);
       tl.fromTo(box, { y: 16 }, { y: 0, duration: 0.18, ease: 'power3.out', immediateRender: false }, t0);
       if (next || tEnd < D) hide(box, Math.max(t0 + 0.12, tEnd - 0.06), 0.06);
       c.forEach((w) => {
         const isHl = em.has(norm(w.w)) && norm(w.w).length > 1;
-        const sp = el('kp-w' + (isHl ? ' hl' : ''), (isHl ? '<span class="kp-sel"></span>' : '') + '<span class="kp-t">' + esc(w.w) + '</span>', box);
+        const sp = el('kp-w' + (isHl ? ' hl' : ''), (isHl ? '<span class="kp-sel"></span>' : '') + '<span class="kp-t">' + esc(w.w) + '</span>', line);
         const to = isHl && L.hl === 'pill' ? L.pillText : L.ink;
         tl.fromTo(sp, { color: L.dim }, { color: to, duration: 0.07, immediateRender: false }, Math.max(t0, w.t0 - 0.03));
         if (isHl) {

@@ -9,6 +9,12 @@ Repásalo con el `storyboard.png` delante (y la vista previa) antes de dar un vi
 - [ ] `npm run typecheck` sin errores.
 - [ ] `report.md` del render sin FAIL (volumen -14 LUFS, duración, resolución).
 
+## Las 3 reglas fijas de Mindlab IA (siempre)
+
+- [ ] **Subtítulos revisados:** `words.json` dice exactamente lo que dice la voz (ortografía, acentos, signos y números bien escritos) y cada palabra se ilumina cuando se oye. Las comas o puntos suspensivos que se pusieron solo para el ritmo de la voz (ElevenLabs) NO van en el subtítulo: `guion.txt` lleva la puntuación normal. Los subtítulos llevan **fondo** (caja oscura, `look.capBg`, encendido por defecto).
+- [ ] **Cada frase tiene su imagen:** nada "por hacer". Si la voz nombra algo (un amigo, una batería, un reloj, un método), sale en pantalla en ese momento. Ningún tramo de pared vacía, toma de relleno o cámara viajando sin nada que contar mientras se habla.
+- [ ] **Personajes y cámara en movimiento:** los personajes respiran, gesticulan y reaccionan (saltitos, cambios de cara y brazos en las palabras clave) mientras la cámara se mueve suave y con intención; la cámara nunca corta a un personaje ni lo deja en el borde al llegar a su toma.
+
 ## Las 9 reglas del ADN
 
 - [ ] **Subtítulos karaoke** arriba, legibles en todos los paneles; la palabra clave de cada escena con su caja.
