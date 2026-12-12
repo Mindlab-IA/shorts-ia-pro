@@ -16,7 +16,7 @@ Hazlo de una vez: diseña y prueba el mundo del video primero (`plan.md`, el arc
 ## Antes de diseñar, lee siempre
 
 1. `kit-pro/guias/00-adn-viral.md` — lo que tienen en común los videos de referencia (las 9 reglas).
-2. La guía del formato: `kit-pro/guias/estilo-2d.md`, `estilo-2.5d.md` o `estilo-3d.md`.
+2. La guía del formato: `kit-pro/guias/estilo-2d.md`, `estilo-2.5d.md` o `estilo-3d.md`. Si el video explica o enseña algo (pasos, tutorial, cómo funciona), además `kit-pro/guias/estilo-explicativo.md`.
 3. `kit-pro/guias/kit-visual.md` — los campos de la capa pro en `scenes.json`.
 4. La técnica del motor: `styles/<estilo>/USAGE.md` (y `styles/2.5d_cartoon/CAMERA.md` para la cámara, en 2.5D y en 3D).
 5. Si existen, los fotogramas de referencia en `kit-pro/referencias/` (contact sheets, uno por video): míralos para clavar el acabado.

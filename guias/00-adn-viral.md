@@ -42,6 +42,7 @@ Conclusión: **cortan poco** (la cámara viaja de una idea a la siguiente) y **s
 - 2D → `guias/estilo-2d.md`
 - 2.5D → `guias/estilo-2.5d.md`
 - 3D → `guias/estilo-3d.md`
+- Videos que explican o enseñan (pasos, tutoriales, cómo funciona), en cualquier formato → `guias/estilo-explicativo.md`: fondo claro neutro, interfaces dibujadas, títulos de paso numerados
 - La capa de subtítulos, etiquetas y marcadores (común a los tres) → `guias/kit-visual.md`
 
 ## Reglas fijas de Mindlab IA (para 2D, 2.5D y 3D)
@@ -54,6 +55,7 @@ Salen de revisar videos hechos con este kit. Se suman a las 9 reglas y valen par
 5. **Nada tapa a los personajes ni a lo que se muestra.** Subtítulos y palabras grandes viven en la franja de arriba (y ≈ 250-560); el encuadre deja ese aire libre. Cabezas, caras y objetos clave van por debajo. Si un primer plano sube la cabeza hasta el texto, aleja la cámara.
 6. **Subtítulos revisados y legibles.** El texto de `words.json` = lo que dice la voz, bien escrito, con la puntuación normal (sin las comas de ritmo de la voz). El fondo va solo detrás de la palabra que se está diciendo y el resto lleva contorno oscuro, para leerse también sobre fondos claros (cielo, nieve, pared blanca).
 7. **Personajes y cámara en movimiento.** Los personajes respiran, parpadean, cambian de cara y de brazos y dan saltitos en las palabras clave; la cámara viaja con intención (empuje lento, latigazo de 0,3-0,6 s entre escenas, órbita) y nunca deja un plano quieto.
-8. **Vista previa antes del render.** Se revisa en la vista previa (instantánea) y se renderiza solo cuando la persona lo pide: renderizar tarda varios minutos.
+8. **Explicar ≠ contar.** Si el video enseña algo (pasos, tutorial, cómo funciona), usa el modo explicativo (`guias/estilo-explicativo.md`): fondo claro neutro, presentador que señala, interfaces que se usan y títulos de paso numerados. Si cuenta una historia, fondo oscuro y luz dramática.
+9. **Vista previa antes del render.** Se revisa en la vista previa (instantánea) y se renderiza solo cuando la persona lo pide: renderizar tarda varios minutos.
 
 Detalle y casillas en `checklist.md`.

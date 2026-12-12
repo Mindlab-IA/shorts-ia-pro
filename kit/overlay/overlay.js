@@ -10,12 +10,15 @@
   const tl = window.__timelines && window.__timelines.main;
   if (!tl || typeof SCENES === 'undefined' || !SCENES.look) return;
   const P = SCENES, D = P.duration, S = P.scenes;
+  // look.mode = 'explica': videos que enseñan algo (pasos, tutoriales). Fondo claro neutro, letra oscura, acento rojo,
+  // subtítulo alineado a la izquierda con la palabra clave en cursiva de color, títulos grandes con número de paso.
+  const EXPLICA = (P.look || {}).mode === 'explica';
   const L = Object.assign({ captions: 'karaoke', hl: 'select', capTop: 300, capSize: 64, maxWords: 4, maxChars: 24,
-    ink: '#ffffff', dim: 'rgba(255,255,255,0.42)', accent: '#4da3ff', pill: '#ffc83d', pillText: '#1b1f2e', light: false, capBg: 'word' }, P.look);
+    ink: '#ffffff', dim: 'rgba(255,255,255,0.42)', accent: '#4da3ff', pill: '#ffc83d', pillText: '#1b1f2e', light: false, capBg: 'word' }, EXPLICA ? { light: true, hl: 'serif', accent: '#e0322f', capBg: false, capAlign: 'left', capSize: 58, capTop: 300, maxWords: 6, maxChars: 30, beat: false } : {}, P.look);
   if (L.light) { L.ink = P.look.ink || '#14161f'; L.dim = P.look.dim || 'rgba(20,22,31,0.38)'; }
   if (L.capBg && !L.light && !(P.look || {}).dim) L.dim = L.capBg === 'word' ? 'rgba(255,255,255,0.72)' : 'rgba(255,255,255,0.55)';   // sobre la caja oscura, lo que falta por decir se lee mejor
   const root = document.getElementById('root');
-  root.classList.add('kp-on');
+  root.classList.add('kp-on'); if (EXPLICA) root.classList.add('kp-explica');
   const css = root.style;
   css.setProperty('--kp-accent', L.accent); css.setProperty('--kp-pill', L.pill); css.setProperty('--kp-pill-text', L.pillText);
   css.setProperty('--kp-cap-top', L.capTop + 'px'); if (typeof L.capBg === 'string' && L.capBg !== 'word') css.setProperty('--kp-cap-bg', L.capBg);
@@ -73,10 +76,13 @@
     let until = typeof b.until === 'number' ? b.until : (b.group ? lastOfGroup : WW[b.b].t1) + 0.45;
     if (next) until = Math.min(until, WW[next.a].t0 - 0.08);
     until = Math.min(until, D);
-    const e = el('kp-big', esc(b.text).replace(/\n/g, '<br>'));
+    const isTitle = (b.style || (EXPLICA ? 'title' : 'big')) === 'title';
+    const txt = esc(b.text).replace(/\n/g, '<br>').replace(/\*([^*]+)\*/g, '<span class="ac">$1</span>');
+    const e = el('kp-big' + (isTitle ? ' title' : ''), (isTitle && b.kicker ? '<div class="kk">// ' + esc(b.kicker) + '</div>' : '') + '<div class="row"><div class="tx">' + txt + '</div>' + (isTitle && b.badge != null ? '<div class="bd">' + esc(b.badge) + '</div>' : '') + '</div>');
     e.style.top = (b.y ?? 860) + 'px'; e.style.fontSize = (b.size ?? 140) + 'px'; e.style.setProperty('--tone', tone(b.tone, TONES.gold));
     const tilt = b.tilt ?? 0;   // derechas, como en las referencias
-    tl.set(e, { xPercent: -50, yPercent: -50, x: 0, transformOrigin: '50% 50%' }, 0);
+    if (isTitle) { const row = e.querySelector('.row'); let fz = parseFloat(getComputedStyle(e).fontSize) || 100; while (row && row.scrollWidth > 960 && fz > 40) { fz -= 4; e.style.fontSize = fz + 'px'; } }   // el título de paso cabe en una línea
+    tl.set(e, isTitle ? { xPercent: 0, yPercent: -50, x: 0, transformOrigin: '0% 50%' } : { xPercent: -50, yPercent: -50, x: 0, transformOrigin: '50% 50%' }, 0);
     show(e, t, 0.05);
     tl.fromTo(e, { scale: 1.6, rotation: tilt }, { scale: 1, rotation: tilt, duration: 0.28, ease: 'back.out(2)', immediateRender: false }, t);
     if (until < D) tl.to(e, { scale: 0.6, autoAlpha: 0, duration: 0.14, ease: 'power2.in', immediateRender: false }, until - 0.14);
@@ -108,7 +114,7 @@
       const s = sceneAt(c[0].t0), em = emphOf(s), next = chunks[i + 1];
       const t0 = Math.max(0, c[0].t0 - 0.1), nb = BIG.find((b) => WW[b.a].t0 > c[c.length - 1].t0);
       const tEnd = Math.min(next ? next[0].t0 - 0.1 : D, c[c.length - 1].t1 + 0.9, nb ? WW[nb.a].t0 - 0.08 : D);   // la palabra grande entra sola
-      const box = el('kp-cap kp-hl-' + L.hl + (L.light ? ' light' : '') + (lineBg ? ' bg' : '') + (wordBg ? ' wbg' : ''));
+      const box = el('kp-cap kp-hl-' + L.hl + (L.capAlign === 'left' ? ' left' : '') + (L.light ? ' light' : '') + (lineBg ? ' bg' : '') + (wordBg ? ' wbg' : ''));
       const line = lineBg ? el('kp-capin', '', box) : box;   // la caja de fondo abraza solo el texto
       show(box, t0, 0.1);
       tl.fromTo(box, { y: 16 }, { y: 0, duration: 0.18, ease: 'power3.out', immediateRender: false }, t0);
@@ -132,6 +138,9 @@
       });
     });
   }
+
+  // ================= 1b. KICKER por escena (modo explicativo): "// paso 2 · la carpeta" encima del subtítulo =================
+  for (const s of S) if (s.kicker) { const e = el('kp-kicker' + (L.light ? ' light' : ''), '// ' + esc(s.kicker)); e.style.top = (L.capTop - 62) + 'px'; show(e, s.t0, 0.12); if (s.t1 < D) hide(e, s.t1 - 0.06, 0.06); }
 
   // ================= 2. POR ESCENA: etiquetas, sello, número =================
   // el cierre (cta) ocupa la franja de abajo: la píldora que siga visible se va justo antes

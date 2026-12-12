@@ -113,3 +113,17 @@
   text-shadow: 0 0.07em 0 #12101f, 0 0.16em 0.3em rgba(0,0,0,0.55); }
 /* con fondo por palabra, el resto de la frase lleva contorno oscuro: se lee también sobre fondos claros */
 .kp-cap.wbg .kp-t { -webkit-text-stroke: 0.11em rgba(12,10,28,0.85); paint-order: stroke fill; }
+
+/* ---------- modo explicativo (look.mode = "explica") ---------- */
+.kp-cap.left { left: 70px; width: 940px; justify-content: flex-start; text-align: left; }
+.kp-hl-serif .kp-w.hl .kp-t { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 400; color: var(--kp-accent) !important; }
+.kp-kicker { position: absolute; left: 72px; font-family: Consolas, "Courier New", monospace; font-size: 30px; color: rgba(20,22,31,0.55); visibility: hidden; opacity: 0; }
+.kp-kicker:not(.light) { color: rgba(255,255,255,0.6); }
+.kp-big.title { left: 60px; width: auto; max-width: 960px; text-align: left; color: #14161f; -webkit-text-stroke: 0; text-shadow: none;
+  display: flex; flex-direction: column; align-items: flex-start; }
+.kp-big.title .tx { display: inline-block; letter-spacing: -0.02em; white-space: nowrap; }
+.kp-big.title .ac { color: var(--kp-accent); }
+.kp-big.title .kk { font-family: Consolas, "Courier New", monospace; font-size: 30px; font-weight: 400; text-transform: none; color: rgba(20,22,31,0.55); margin-bottom: 4px; }
+.kp-big.title .row { display: flex; align-items: center; gap: 0.32em; }
+.kp-big.title .bd { flex: none; width: 0.78em; height: 0.86em; border-radius: 0.13em; background: #14161f; color: #fff; font-size: 0.82em;
+  display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 14px rgba(0,0,0,0.25); }
