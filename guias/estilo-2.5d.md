@@ -78,6 +78,9 @@ Sigue `styles/2.5d_cartoon/CAMERA.md`: una sola función `cam(t)` para todo el v
 ## Encuadre con aire arriba (que el texto no tape)
 Los subtítulos y las palabras grandes ocupan y ≈ 250-560. Encuadra para que las cabezas queden por debajo de y ≈ 600: apunta la cámara un poco más arriba del sujeto (el sujeto baja en el cuadro) o aléjala en los primeros planos. Revisa capturas de la vista previa en varios tiempos, no solo el storyboard.
 
+## El 9:16 es estrecho
+En vertical la cámara ve a lo ancho poco más de la mitad de lo que ve a lo alto: con `fov` 40 a 8 m de distancia caben unos ±1,7 m a cada lado. Junta las piezas de un set (dos carriles, cuatro puertas, una cocina) en unos 3,5 m de ancho y aléjate o súbete, en vez de repartirlas como en un plano horizontal. Si una pieza no sale en la prueba del mundo, casi siempre es eso.
+
 ## Escenarios en acción
 - Más de un set: si la frase habla de otro lugar (el amigo, el trabajo, la calle), constrúyelo a unos metros del principal y viaja con un latigazo de cámara.
 - Personajes haciendo algo: dormido que despierta (`asleep` → `shock` + saltito), señalar, enviar, abrazar algo; cambia cara y brazos en las palabras clave.

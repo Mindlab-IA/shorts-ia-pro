@@ -34,6 +34,7 @@ Repásalo con el `storyboard.png` delante (y la vista previa) antes de dar un vi
 ## Encuadre
 
 - [ ] Todo (personajes, objetos, texto) dentro de x 80–1000, y 160–1600.
+- [ ] Los globos de diálogo apuntan con su colita a quien habla (nunca a una puerta, un objeto o el aire). Si el texto ya sale en el subtítulo, el globo puede ir con un icono en vez de texto.
 - [ ] Los subtítulos y las palabras grandes no tapan caras, personajes, cifras, etiquetas ni el objeto que se está mostrando; las etiquetas no se tapan entre sí.
 - [ ] Aire arriba: en cada plano la franja y ≈ 250-560 queda libre para el texto (en primeros planos, aleja la cámara antes que subir el texto).
 - [ ] Revisa capturas cada 2-3 s de la vista previa (no solo el storyboard): ahí se ven los choques de texto con personajes y los textos que se cortan por los lados.

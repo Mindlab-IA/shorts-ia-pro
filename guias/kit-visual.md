@@ -102,7 +102,7 @@ En `scenes.json`, al nivel de `look` y `hud`:
 ]
 ```
 
-`w` son los índices de palabra de `words.json` (desde, hasta): esas palabras NO salen en el subtítulo, salen GRANDES con golpe. Los del mismo `group` se quedan juntos (apilados) hasta que termina el grupo. Ponlas donde no tapen caras (`y`).
+`w` son los índices de palabra de `words.json` (desde, hasta): esas palabras NO salen en el subtítulo, salen GRANDES con golpe. Los del mismo `group` se quedan juntos (apilados) hasta que termina el grupo. Ponlas donde no tapen caras (`y`). Se van solas cuando vuelve el subtítulo normal, y el subtítulo espera a que se vayan: nunca se enciman.
 
 ## Modo explicativo (`look.mode: "explica"`)
 Para videos que enseñan (pasos, tutoriales). Cambia los valores por defecto a fondo claro: letra oscura, acento rojo, subtítulo alineado a la izquierda sin caja y palabra clave en cursiva roja. Añade `kicker` por escena (la línea `// paso 2 · la carpeta` encima del subtítulo) y convierte cada `big` en **título de paso**: `"text": "CREA UNA *CARPETA*"` (lo de entre asteriscos va en rojo), `"badge": 2` (número en cajita negra), `"kicker"` (línea pequeña encima); se encoge solo para caber en una línea. `"style": "big"` vuelve al golpe de color centrado. Guía completa: `estilo-explicativo.md`.

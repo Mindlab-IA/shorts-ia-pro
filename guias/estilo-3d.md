@@ -59,6 +59,9 @@ st.cam.setViewOffset(1080, 1920, 0, -230, 1080, 1920);   // el centro de interé
 
 Hazlo en tu función de cámara (`xxPlace`) para que valga en todo el video. Los primeros planos de cara: cámara a ≥ 2,3 m de la cabeza de un personaje de ~1,1 m; más cerca, la cabeza sube hasta el texto.
 
+## El 9:16 es estrecho
+En vertical se ve a lo ancho poco más de la mitad que a lo alto: con `fov` 42 a 8 m caben unos ±1,8 m a cada lado. Junta las piezas de cada set en unos 3,5 m de ancho y sube o aleja la cámara.
+
 ## Escenarios en acción (ideas que funcionan)
 - **Varios sets en el mismo mundo**, separados 30 m en X (el cuarto, el día, la casa del amigo): la cámara "salta" con un latigazo de 0,4-0,6 s y un poco de giro (`roll`); el desenfoque del viaje esconde el salto.
 - **Dioramas** para listas: una plataforma por elemento, en fila; cada uno aparece con rebote cuando se nombra y la cámara pasa al siguiente en 0,35 s.

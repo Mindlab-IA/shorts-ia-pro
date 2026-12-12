@@ -75,7 +75,11 @@
     const next = BIG.slice(i + 1).find((o) => !sameGroup(o));
     let until = typeof b.until === 'number' ? b.until : (b.group ? lastOfGroup : WW[b.b].t1) + 0.45;
     if (next) until = Math.min(until, WW[next.a].t0 - 0.08);
-    until = Math.min(until, D);
+    // y se va cuando vuelve el subtítulo normal (la siguiente palabra que no es grande), para no encimarse con él
+    const lastIdx = BIG.filter(sameGroup).reduce((m, o) => Math.max(m, o.b), b.b);
+    let nw = lastIdx + 1; while (nw < WW.length && bigHide.has(nw)) nw++;
+    if (nw < WW.length && !(next && next.a === nw)) until = Math.min(until, Math.max(WW[nw].t0 - 0.12, lastOfGroup + 0.15));
+    until = Math.min(until, D); b._until = until;
     const isTitle = (b.style || (EXPLICA ? 'title' : 'big')) === 'title';
     const txt = esc(b.text).replace(/\n/g, '<br>').replace(/\*([^*]+)\*/g, '<span class="ac">$1</span>');
     const e = el('kp-big' + (isTitle ? ' title' : ''), (isTitle && b.kicker ? '<div class="kk">// ' + esc(b.kicker) + '</div>' : '') + '<div class="row"><div class="tx">' + txt + '</div>' + (isTitle && b.badge != null ? '<div class="bd">' + esc(b.badge) + '</div>' : '') + '</div>');
@@ -112,7 +116,8 @@
     if (cur.length) chunks.push(cur);
     chunks.forEach((c, i) => {
       const s = sceneAt(c[0].t0), em = emphOf(s), next = chunks[i + 1];
-      const t0 = Math.max(0, c[0].t0 - 0.1), nb = BIG.find((b) => WW[b.a].t0 > c[c.length - 1].t0);
+      const pb = BIG.filter((b) => WW[b.a].t0 < c[0].t0).pop();   // si acaba de salir una palabra grande, el subtítulo espera a que se vaya
+      const t0 = Math.max(0, c[0].t0 - 0.1, pb && pb._until < c[c.length - 1].t1 ? pb._until : 0), nb = BIG.find((b) => WW[b.a].t0 > c[c.length - 1].t0);
       const tEnd = Math.min(next ? next[0].t0 - 0.1 : D, c[c.length - 1].t1 + 0.9, nb ? WW[nb.a].t0 - 0.08 : D);   // la palabra grande entra sola
       const box = el('kp-cap kp-hl-' + L.hl + (L.capAlign === 'left' ? ' left' : '') + (L.light ? ' light' : '') + (lineBg ? ' bg' : '') + (wordBg ? ' wbg' : ''));
       const line = lineBg ? el('kp-capin', '', box) : box;   // la caja de fondo abraza solo el texto
