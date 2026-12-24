@@ -19,6 +19,7 @@ Claude lee esto ANTES de diseñar cualquier video, sea 2D, 2.5D o 3D. Sale de an
 | 11 pierna de Santa Anna | 2D | 57 s | escena nueva cada 3-4 s | muchos personajes distintos, un color por escena, un objeto que se repite |
 | 12 brazo que sube solo | 2.5D | 61 s | **0** | reto para quien mira, cuenta regresiva de 30 s, un solo lugar y la cámara que se acerca y se aleja |
 | 13 siete técnicas | 2.5D | 123 s | escena nueva cada 3-4 s | siete objetos numerados en un camino, un mundo de color por punto y repaso final |
+| 14 casa y banco | 3D | 89 s | 5 | una maqueta de día, pilas que crecen y bajan, cifras con etiqueta, sin personajes |
 
 Conclusión de los primeros 10: **cortan poco** (la cámara viaja de una idea a la siguiente) y **siempre hay un marcador fijo** que da una razón para seguir mirando.
 
@@ -65,6 +66,17 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Quitar el color para negar:** cuando la voz desmiente algo, la imagen se vuelve gris y se rompe (13).
 - **Medidor que se llena** con la acción hasta el punto exacto que dice la voz (13).
 - **Repaso con premio:** al final cada punto regresa con un icono y 1 a 3 palabras que dicen para qué sirve; la última toma enseña todo el camino desde arriba (13).
+- **3D de día:** cielo azul, colores vivos y sombras suaves; el 3D no tiene que ser oscuro (14).
+- **Una maqueta completa:** un solo lugar en 3D donde vive toda la historia; la cámara vuela por él, de arriba a la calle y de la calle a un objeto (14).
+- **El objeto cuenta el dato:** la cantidad se ve en el tamaño de una pila, en el letrero o en la parte del objeto que se pinta, no solo en un número (14).
+- **Quitar y poner a la vista:** cuando la voz resta, las piezas salen volando una por una y cada una deja su renglón en la lista (14).
+- **Cifra con su etiqueta:** número grande que cuenta hasta su valor y abajo 2 a 4 palabras que dicen qué es; un color fijo para cada parte (lo tuyo, lo de otro, lo que se debe) (14).
+- **Entrar por la puerta:** la cámara avanza hacia un edificio y al cruzar ya está adentro, con otra luz y otros colores (14).
+- **Primer plano con fondo desenfocado:** el objeto importante queda nítido adelante y el lugar se reconoce atrás (14).
+- **Símbolos físicos:** una cúpula que protege, un sello que cae, un bloque pesado que desaparece (14).
+- **El tiempo se ve:** la luz baja, sale el año y al volver el lugar ya cambió (14).
+- **Terminar como empezó, pero más grande:** la toma del inicio regresa y ahora uno son muchos (14).
+- **Sin personajes también funciona:** los objetos actúan la historia (14).
 
 ## Lo que NO se copia
 

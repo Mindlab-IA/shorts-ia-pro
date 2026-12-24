@@ -11,6 +11,7 @@ Claude los mira antes de diseñar cada video (lo pide `CLAUDE.md`) para clavar e
 | `Ejemplo11_sheet1.jpg` y `Ejemplo11_cambios.jpg` (6 cambios de escena, un fotograma cada 0,1 s) | 2D | Personajes muy distintos entre sí, un color por escena, letras gordas y datos dentro del dibujo |
 | `Ejemplo12_sheet1.jpg` y `Ejemplo12_movimientos.jpg` (6 movimientos de cámara, un fotograma cada 0,25 s) | 2.5D | Una sola toma: la cámara se acerca y se aleja, cuenta regresiva, ver por dentro y un personaje simple sobre un lugar rico |
 | `Ejemplo13_sheet1.jpg` y `Ejemplo13_cambios.jpg` (6 cambios de escena, un fotograma cada 0,12 s) | 2.5D | Lista larga que no cansa: un mundo por punto, el mismo protagonista, latigazos de cámara y repaso final. Se recortó el lado derecho para quitar botones |
+| `Ejemplo14_sheet1.jpg` y `Ejemplo14_movimientos.jpg` (6 movimientos de cámara, un fotograma cada 0,37 s) | 3D | 3D luminoso de día, cámara que vuela por una maqueta y datos que se ven como objetos |
 
 Son referencias **solo de estilo**: nunca copies su historia, personajes, escenas ni frases. Sirven para aprender a animar **cualquier tema**, no solo el del ejemplo. Lo aprendido está en `guias/00-adn-viral.md`, «Datos de animación de los ejemplos añadidos».
 
@@ -19,7 +20,7 @@ Son referencias **solo de estilo**: nunca copies su historia, personajes, escena
 Pon el video en esta carpeta (los `.mp4` no se suben, solo su hoja) y crea su hoja con ffmpeg: 4×4 fotogramas, uno cada 2 segundos.
 
 ```powershell
-ffmpeg -i Ejemplo14.mp4 -vf "fps=1/2,scale=270:-1,tile=4x4" -frames:v 1 Ejemplo14_sheet1.jpg
+ffmpeg -i Ejemplo15.mp4 -vf "fps=1/2,scale=270:-1,tile=4x4" -frames:v 1 Ejemplo15_sheet1.jpg
 ```
 
 O pídeselo a Claude: "añade este video a mis referencias".
