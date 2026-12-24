@@ -9,7 +9,7 @@ Claude los mira antes de diseñar cada video (lo pide `CLAUDE.md`) para clavar e
 | Hoja | Formato | En qué fijarse |
 |---|---|---|
 | `Ejemplo11_sheet1.jpg` y `Ejemplo11_cambios.jpg` (6 cambios de escena, un fotograma cada 0,1 s) | 2D | Personajes muy distintos entre sí, un color por escena, letras gordas y datos dentro del dibujo |
-| Ejemplo 12 (sin fotogramas aquí: lleva la marca de otra cuenta) | 2.5D | Solo lo aprendido, en `guias/00-adn-viral.md` |
+| `Ejemplo12_sheet1.jpg` y `Ejemplo12_movimientos.jpg` (6 movimientos de cámara, un fotograma cada 0,25 s) | 2.5D | Una sola toma: la cámara se acerca y se aleja, cuenta regresiva, ver por dentro y un personaje simple sobre un lugar rico |
 
 Son referencias **solo de estilo**: nunca copies su historia, personajes, escenas ni frases. Sirven para aprender a animar **cualquier tema**, no solo el del ejemplo. Lo aprendido está en `guias/00-adn-viral.md`, «Datos de animación de los ejemplos añadidos».
 
