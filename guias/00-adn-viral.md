@@ -21,6 +21,7 @@ Claude lee esto ANTES de diseñar cualquier video, sea 2D, 2.5D o 3D. Sale de an
 | 13 siete técnicas | 2.5D | 123 s | escena nueva cada 3-4 s | siete objetos numerados en un camino, un mundo de color por punto y repaso final |
 | 14 casa y banco | 3D | 89 s | 5 | una maqueta de día, pilas que crecen y bajan, cifras con etiqueta, sin personajes |
 | 15 ojo y reloj | 2D con volumen | 49 s | 6 | un detalle enorme, pocos objetos que regresan cambiados y final que cierra el círculo |
+| 16 la paloma | 2.5D | 85 s | 10 | un animal actúa lo humano, tamaños exagerados y comparación con la misma escena |
 
 Conclusión de los primeros 10: **cortan poco** (la cámara viaja de una idea a la siguiente) y **siempre hay un marcador fijo** que da una razón para seguir mirando.
 
@@ -88,6 +89,16 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **El fondo cambia con la hora:** azul de noche, claro al amanecer, rojo cuando algo está por acabarse (15).
 - **Pocos objetos que regresan:** tres o cuatro bien hechos bastan para un minuto si cada vez que vuelven ha cambiado algo (15).
 - **Cerrar el círculo:** la primera imagen regresa al final y termina la acción que empezó (15).
+- **El protagonista puede no ser una persona:** un animal o una cosa actúa lo que nos pasa a nosotros; se escoge por una palabra o una idea del guion (16).
+- **Actuar sin cara humana:** mirada, párpado, inclinar la cabeza, agacharse o dar la espalda bastan para que se entienda la emoción (16).
+- **Primer segundo con multitud:** muchos llenan la pantalla, se abren y dejan ver lo importante (16).
+- **Dibujar cómo se siente, no cómo es:** algo diminuto crece hasta llenar la escena con rayos y brillo, y luego vuelve a su tamaño real (16).
+- **Tamaños que no son reales:** un objeto de todos los días se vuelve tan grande como el escenario y el personaje vive junto a él (16).
+- **Fila de aciertos y fallos:** circulitos que se llenan o quedan vacíos en cada intento enseñan un patrón sin explicarlo (16).
+- **Mismo cuarto, otra luz:** para comparar dos casos se repite la escena y solo cambian el color y el resultado (16).
+- **Lo que se pone encima se puede caer:** cada cosa que nombra la voz se apila; cuando habla de perder, la torre se tambalea (16).
+- **La pantalla cambia de ánimo:** la misma ventana pasa de cálida y llena a oscura y vacía (16).
+- **Terminar con una decisión abierta:** la pregunta final se queda con el personaje dando la espalda a lo que quería, sin decir qué hará (16).
 
 ## Lo que NO se copia
 
