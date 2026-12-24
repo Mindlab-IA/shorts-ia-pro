@@ -20,6 +20,7 @@ Claude lee esto ANTES de diseñar cualquier video, sea 2D, 2.5D o 3D. Sale de an
 | 12 brazo que sube solo | 2.5D | 61 s | **0** | reto para quien mira, cuenta regresiva de 30 s, un solo lugar y la cámara que se acerca y se aleja |
 | 13 siete técnicas | 2.5D | 123 s | escena nueva cada 3-4 s | siete objetos numerados en un camino, un mundo de color por punto y repaso final |
 | 14 casa y banco | 3D | 89 s | 5 | una maqueta de día, pilas que crecen y bajan, cifras con etiqueta, sin personajes |
+| 15 ojo y reloj | 2D con volumen | 49 s | 6 | un detalle enorme, pocos objetos que regresan cambiados y final que cierra el círculo |
 
 Conclusión de los primeros 10: **cortan poco** (la cámara viaja de una idea a la siguiente) y **siempre hay un marcador fijo** que da una razón para seguir mirando.
 
@@ -77,6 +78,16 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **El tiempo se ve:** la luz baja, sale el año y al volver el lugar ya cambió (14).
 - **Terminar como empezó, pero más grande:** la toma del inicio regresa y ahora uno son muchos (14).
 - **Sin personajes también funciona:** los objetos actúan la historia (14).
+- **Abrir con un detalle enorme:** una sola parte del cuerpo o de un objeto llena la pantalla y actúa la primera frase; no hace falta enseñar al personaje completo (15).
+- **La historia dentro de un reflejo:** algo pequeño se mueve en un ojo, un vidrio o una pantalla y cuenta la causa sin decirla (15).
+- **2D con volumen:** dibujo plano con textura, brillo y sombra en metal, vidrio y piel; se ve rico sin ser 3D (15).
+- **Un objeto conocido es la gráfica:** algo de todos los días se parte en rebanadas de color y cada una aparece con su palabra (15).
+- **La parte importante crece y sale:** la cámara se acerca a ella, empuja a las demás y al final se despega y brilla mientras el resto se apaga (15).
+- **Regresar en el tiempo para explicar:** el nivel y la hora vuelven atrás, se ve cómo se gastó y se regresa al presente (15).
+- **Dos datos que se mueven juntos:** un nivel y una hora cambian al mismo tiempo, y así se entiende la causa (15).
+- **El fondo cambia con la hora:** azul de noche, claro al amanecer, rojo cuando algo está por acabarse (15).
+- **Pocos objetos que regresan:** tres o cuatro bien hechos bastan para un minuto si cada vez que vuelven ha cambiado algo (15).
+- **Cerrar el círculo:** la primera imagen regresa al final y termina la acción que empezó (15).
 
 ## Lo que NO se copia
 
