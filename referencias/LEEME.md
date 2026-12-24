@@ -9,6 +9,7 @@ Claude los mira antes de diseñar cada video (lo pide `CLAUDE.md`) para clavar e
 | Hoja | Formato | En qué fijarse |
 |---|---|---|
 | `Ejemplo11_sheet1.jpg` y `Ejemplo11_cambios.jpg` (6 cambios de escena, un fotograma cada 0,1 s) | 2D | Personajes muy distintos entre sí, un color por escena, letras gordas y datos dentro del dibujo |
+| Ejemplo 12 (sin fotogramas aquí: lleva la marca de otra cuenta) | 2.5D | Solo lo aprendido, en `guias/00-adn-viral.md` |
 
 Son referencias **solo de estilo**: nunca copies su historia, personajes, escenas ni frases. Sirven para aprender a animar **cualquier tema**, no solo el del ejemplo. Lo aprendido está en `guias/00-adn-viral.md`, «Datos de animación de los ejemplos añadidos».
 
@@ -17,7 +18,7 @@ Son referencias **solo de estilo**: nunca copies su historia, personajes, escena
 Pon el video en esta carpeta (los `.mp4` no se suben, solo su hoja) y crea su hoja con ffmpeg: 4×4 fotogramas, uno cada 2 segundos.
 
 ```powershell
-ffmpeg -i Ejemplo12.mp4 -vf "fps=1/2,scale=270:-1,tile=4x4" -frames:v 1 Ejemplo12_sheet1.jpg
+ffmpeg -i Ejemplo13.mp4 -vf "fps=1/2,scale=270:-1,tile=4x4" -frames:v 1 Ejemplo13_sheet1.jpg
 ```
 
 O pídeselo a Claude: "añade este video a mis referencias".

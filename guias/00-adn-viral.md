@@ -17,6 +17,7 @@ Claude lee esto ANTES de diseñar cualquier video, sea 2D, 2.5D o 3D. Sale de an
 | 9 dividendos | 2D | 68 s | **0** | una sola calle que avanza, tarjeta "MI CUENTA $300" fija, fila de meses |
 | 10 coche al agua | 2D | 76 s | **0** | cronómetro "0:58" fijo, checklist 1-2-3-4 que se va marcando |
 | 11 pierna de Santa Anna | 2D | 57 s | escena nueva cada 3-4 s | muchos personajes distintos, un color por escena, un objeto que se repite |
+| 12 brazo que sube solo | 2.5D | 61 s | **0** | reto para quien mira, cuenta regresiva de 30 s, un solo lugar y la cámara que se acerca y se aleja |
 
 Conclusión de los primeros 10: **cortan poco** (la cámara viaja de una idea a la siguiente) y **siempre hay un marcador fijo** que da una razón para seguir mirando.
 
@@ -45,6 +46,14 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Cambios de escena mezclados:** barrido lateral rápido, corte directo, acercamiento dentro de la escena y destello blanco para saltar en el tiempo; escena nueva cada 3 o 4 segundos (11).
 - **Un objeto que se repite** y une toda la historia (11).
 - **Humor en el fondo:** detalles chistosos que se descubren al volver a verlo (11).
+- **Que participe quien mira:** el video le pide hacer algo real mientras lo ve, y le dice cuándo empezar, seguir y parar (12).
+- **Cuenta regresiva real:** un círculo que se vacía segundo a segundo mientras la voz sigue contando; cambia de verde a amarillo cerca del final y termina en «¡YA!» (12).
+- **Una sola toma con mucha vida:** la cámara se acerca para enseñar un detalle, se aleja para revelar que hay más, y sube o baja para mostrar algo que entra (12).
+- **Alejarse para multiplicar:** el mismo lugar se repite a los lados y de uno pasan a ser muchos («a mil personas») (12).
+- **Ver por dentro:** la cabeza u objeto se vuelve transparente, enseña lo que pasa adentro y regresa a la normalidad (12).
+- **Fantasma de la acción:** una silueta de luz hace antes el movimiento que sigue, para que se entienda qué hacer (12).
+- **Luz en lo que importa:** solo brilla la parte de la que se habla; flechas y gotas de sudor refuerzan el esfuerzo (12).
+- **Personaje simple, lugar rico:** un cuerpo sencillo resalta sobre un fondo pintado con profundidad y dos colores que contrastan (12).
 
 ## Lo que NO se copia
 
