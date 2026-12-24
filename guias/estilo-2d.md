@@ -15,7 +15,7 @@ Léelo junto con `styles/flat2d/USAGE.md` (la técnica del motor: SVG + GSAP) y 
 La regla técnica del motor sigue igual (todo en el timeline, sin `Math.random`, sin relojes, zona segura x 80–1000 / y 160–1600). Lo que cambia es la dirección de arte. **En este repo los degradados, los filtros de brillo (`feGaussianBlur`) y los contornos SÍ están permitidos**: son la firma del estilo.
 
 ## Paleta y luz
-Son **ejemplos** de dos videos, no una lista para escoger: cada video inventa las suyas (regla 7 del ADN). Más ideas en `looks.md`.
+Son **ejemplos** de dos videos, no una lista para escoger: cada video inventa las suyas (regla 7 del ADN).
 
 
 Dos familias (elige una por video y escríbela en `plan.md`):

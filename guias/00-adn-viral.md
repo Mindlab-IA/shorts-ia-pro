@@ -16,8 +16,9 @@ Claude lee esto ANTES de diseñar cualquier video, sea 2D, 2.5D o 3D. Sale de an
 | 8 GPS | 3D | 95 s | 14 | coche low-poly en carretera nocturna, pantalla del GPS, letras de neón rojas |
 | 9 dividendos | 2D | 68 s | **0** | una sola calle que avanza, tarjeta "MI CUENTA $300" fija, fila de meses |
 | 10 coche al agua | 2D | 76 s | **0** | cronómetro "0:58" fijo, checklist 1-2-3-4 que se va marcando |
+| 11 pierna de Santa Anna | 2D | 57 s | escena nueva cada 3-4 s | muchos personajes distintos, un color por escena, un objeto que se repite |
 
-Conclusión: **cortan poco** (la cámara viaja de una idea a la siguiente) y **siempre hay un marcador fijo** que da una razón para seguir mirando.
+Conclusión de los primeros 10: **cortan poco** (la cámara viaja de una idea a la siguiente) y **siempre hay un marcador fijo** que da una razón para seguir mirando.
 
 ## Las 9 reglas
 
@@ -31,6 +32,20 @@ Conclusión: **cortan poco** (la cámara viaja de una idea a la siguiente) y **s
 8. **Gancho en el primer segundo.** La primera frase es una pregunta o una afirmación chocante, y la imagen ya la está mostrando (nada de títulos de introducción).
 9. **Cierre con acción.** Los últimos 2-3 s: "Envíaselo a quien…", "Comenta IA y…", "Vota: ¿recalculas o te rindes?". Va en el campo `cta` y en la voz.
 
+## Datos de animación de los ejemplos añadidos
+
+Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cualquier tema** en 2D, 2.5D y 3D. Ningún ejemplo queda ligado a un tema, y su personaje no se usa. Toma los recursos que le sirvan a la historia, mézclalos entre ejemplos e inventa lo demás.
+
+- **Reparto variado:** muchos personajes en un video, cada uno reconocible por silueta, ropa, edad, tamaño y actitud, con la misma mano de dibujo (11).
+- **Caras que actúan:** la expresión cambia con cada frase: presumido, furioso, dormido, asustado (11).
+- **Color por escena:** cada lugar tiene su paleta y su hora del día (11).
+- **Fondos completos:** lugares con detalles y algo pasando atrás; rayos de luz en los momentos fuertes (11).
+- **Datos dentro del dibujo:** una cuenta que crece, un calendario, un letrero, en vez de un marcador encima (11).
+- **Subtítulo distinto:** letra gruesa con contorno y sin caja, a tres cuartos de la altura; la palabra que se dice cambia de color (11). Es otra opción además del subtítulo de arriba.
+- **Cambios de escena mezclados:** barrido lateral rápido, corte directo, acercamiento dentro de la escena y destello blanco para saltar en el tiempo; escena nueva cada 3 o 4 segundos (11).
+- **Un objeto que se repite** y une toda la historia (11).
+- **Humor en el fondo:** detalles chistosos que se descubren al volver a verlo (11).
+
 ## Lo que NO se copia
 
 - Personajes, logotipos, juegos, marcas o series reales: se diseñan **originales del mismo género** (el video 1 habla de un juego: el narrador puede nombrarlo, pero lo que se dibuja es propio). Ver paso 3 de `prompts/produccion.md`.
@@ -39,7 +54,6 @@ Conclusión: **cortan poco** (la cámara viaja de una idea a la siguiente) y **s
 
 ## Cómo se ve cada estilo
 
-- Looks para variar entre un video y otro (en 2D, 2.5D y 3D) → `guias/looks.md`
 - 2D → `guias/estilo-2d.md`
 - 2.5D → `guias/estilo-2.5d.md`
 - 3D → `guias/estilo-3d.md`
