@@ -1,6 +1,6 @@
 # El ADN de los videos de referencia
 
-Claude lee esto ANTES de diseñar cualquier video, sea 2D, 2.5D o 3D. Sale de analizar fotograma a fotograma los 10 videos de referencia (un fotograma cada 2 s, más detección de cortes). Lo que aquí se pide es lo que separa esos videos de los ejemplos del motor original: el motor pone **un título estático por escena**; los de referencia **escriben lo que se dice, palabra por palabra, y siempre hay algo moviéndose, contándose o marcándose**.
+Claude lee esto ANTES de diseñar cualquier video, sea 2D, 2.5D o 3D. Sale de analizar fotograma a fotograma los videos de referencia (un fotograma cada 2 s, más detección de cortes). Lo que aquí se pide es lo que separa esos videos de los ejemplos del motor original: el motor pone **un título estático por escena**; los de referencia **escriben lo que se dice, palabra por palabra, y siempre hay algo moviéndose, contándose o marcándose**.
 
 ## Las medidas
 
@@ -27,7 +27,7 @@ Conclusión: **cortan poco** (la cámara viaja de una idea a la siguiente) y **s
 4. **La cámara es la transición.** Una escena nueva es una idea nueva, no un plano nuevo. Viajes de 0,6-1,3 s con easing (acercar, alejar para revelar, seguir al objeto, pasar a través de algo). Corte duro solo en saltos grandes (otro lugar/época) o en un golpe. Meta: ≤ 1 corte cada 6 s; los mejores tienen 0.
 5. **Nada quieto.** Todo plano "respira": empuje lento de cámara, partículas, brillos que laten, luces de ambiente. Más de 1 s quieto se lee como congelado.
 6. **Un ancla.** El mismo personaje, objeto o lugar está presente casi todo el video (la familia en el sofá, el coche, la calle, el globo). Cambian los datos a su alrededor.
-7. **Luz dramática y fondo oscuro con viñeta.** Fondos profundos (azul noche, morado, marrón cálido, negro), focos tipo teatro, brillos (glow) en lo importante, partículas o estrellas. Los colores saturados se reservan para el sujeto y los datos.
+7. **Color libre y luz con intención.** No hay colores fijos y ninguno está prohibido: la paleta y la luz salen de la historia (lugar, hora, clima, época, emoción) y cambian con cada lugar. La noche, el fondo oscuro y el foco de teatro, solo si la historia los pide. El sujeto siempre se separa del fondo y el texto se lee.
 8. **Gancho en el primer segundo.** La primera frase es una pregunta o una afirmación chocante, y la imagen ya la está mostrando (nada de títulos de introducción).
 9. **Cierre con acción.** Los últimos 2-3 s: "Envíaselo a quien…", "Comenta IA y…", "Vota: ¿recalculas o te rindes?". Va en el campo `cta` y en la voz.
 
@@ -35,10 +35,11 @@ Conclusión: **cortan poco** (la cámara viaja de una idea a la siguiente) y **s
 
 - Personajes, logotipos, juegos, marcas o series reales: se diseñan **originales del mismo género** (el video 1 habla de un juego: el narrador puede nombrarlo, pero lo que se dibuja es propio). Ver paso 3 de `prompts/produccion.md`.
 - Las marcas de agua o nombres de cuentas que aparecen en los videos de referencia.
-- Los fotogramas de los 10 videos (propios) están en `referencias/`: míralos antes de diseñar, pero no copies sus escenas tal cual; cada video nuevo tiene su propio mundo.
+- Los fotogramas de los videos de referencia están en `referencias/`: míralos antes de diseñar, pero no copies sus escenas tal cual; cada video nuevo tiene su propio mundo.
 
 ## Cómo se ve cada estilo
 
+- Looks para variar entre un video y otro (en 2D, 2.5D y 3D) → `guias/looks.md`
 - 2D → `guias/estilo-2d.md`
 - 2.5D → `guias/estilo-2.5d.md`
 - 3D → `guias/estilo-3d.md`
@@ -55,7 +56,9 @@ Salen de revisar videos hechos con este kit. Se suman a las 9 reglas y valen par
 5. **Nada tapa a los personajes ni a lo que se muestra.** Subtítulos y palabras grandes viven en la franja de arriba (y ≈ 250-560); el encuadre deja ese aire libre. Cabezas, caras y objetos clave van por debajo. Si un primer plano sube la cabeza hasta el texto, aleja la cámara.
 6. **Subtítulos revisados y legibles.** El texto de `words.json` = lo que dice la voz, bien escrito, con la puntuación normal (sin las comas de ritmo de la voz). El fondo va solo detrás de la palabra que se está diciendo y el resto lleva contorno oscuro, para leerse también sobre fondos claros (cielo, nieve, pared blanca).
 7. **Personajes y cámara en movimiento.** Los personajes respiran, parpadean, cambian de cara y de brazos y dan saltitos en las palabras clave; la cámara viaja con intención (empuje lento, latigazo de 0,3-0,6 s entre escenas, órbita) y nunca deja un plano quieto.
-8. **Explicar ≠ contar.** Si el video enseña algo (pasos, tutorial, cómo funciona), usa el modo explicativo (`guias/estilo-explicativo.md`): fondo claro neutro, presentador que señala, interfaces que se usan y títulos de paso numerados. Si cuenta una historia, fondo oscuro y luz dramática.
+8. **Explicar ≠ contar.** Si el video enseña algo (pasos, tutorial, cómo funciona), usa el modo explicativo (`guias/estilo-explicativo.md`): fondo claro neutro, presentador que señala, interfaces que se usan y títulos de paso numerados. Si cuenta una historia, usa el estilo normal con color libre (regla 7).
 9. **Vista previa antes del render.** Se revisa en la vista previa (instantánea) y se renderiza solo cuando la persona lo pide: renderizar tarda varios minutos.
+10. **Personajes nuevos en cada video.** Se diseñan desde cero a partir del guion, sin abrir ni copiar los videos anteriores (los ejemplos sirven solo para la técnica). En `plan.md`: quién es, edad, cuerpo, silueta, ropa de su oficio, época o lugar, tono de piel, cara y actitud. Se distinguen hasta en sombra; cambiar solo el pelo o la playera no cuenta. Se repite un personaje solo si la persona lo pide.
+11. **Que no parezca el mismo video.** Puedes repetir colores, pero no la misma combinación, luz y lugar por costumbre.
 
 Detalle y casillas en `checklist.md`.

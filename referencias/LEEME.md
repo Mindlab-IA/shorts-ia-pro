@@ -4,12 +4,20 @@ Fotogramas (contact sheets) de los 10 videos de referencia, creados por Mindlab 
 
 Claude los mira antes de diseñar cada video (lo pide `CLAUDE.md`) para clavar el acabado: tamaño y posición de los subtítulos, qué tan oscuro es el fondo, el brillo de los colores, cómo se ven las etiquetas y el marcador fijo. Lo que se aprendió de ellos está escrito en `guias/00-adn-viral.md` y en las guías de estilo.
 
+## Referencias añadidas después
+
+| Hoja | Formato | En qué fijarse |
+|---|---|---|
+| `Ejemplo11_sheet1.jpg` y `Ejemplo11_cambios.jpg` (6 cambios de escena, un fotograma cada 0,1 s) | 2D | Look «Caricatura de historia»: personajes muy distintos entre sí, un color por escena, letras gordas y datos dentro del dibujo |
+
+Son referencias **solo de estilo**: nunca copies su historia, personajes, escenas ni frases. Cada una tiene su look explicado en `guias/looks.md`.
+
 ## Añadir más referencias
 
 Pon el video en esta carpeta (los `.mp4` no se suben, solo su hoja) y crea su hoja con ffmpeg: 4×4 fotogramas, uno cada 2 segundos.
 
 ```powershell
-ffmpeg -i Ejemplo11.mp4 -vf "fps=1/2,scale=270:-1,tile=4x4" -frames:v 1 Ejemplo11_sheet1.jpg
+ffmpeg -i Ejemplo12.mp4 -vf "fps=1/2,scale=270:-1,tile=4x4" -frames:v 1 Ejemplo12_sheet1.jpg
 ```
 
 O pídeselo a Claude: "añade este video a mis referencias".

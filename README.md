@@ -17,7 +17,7 @@ Las mejoras salen de estudiar 10 videos de referencia propios, fotograma a fotog
 | Datos solo en escenas `stat` | **Etiquetas rojas** con flecha, **cifras que cuentan** y **píldoras**: un dato por idea |
 | Cierre sin llamada | **CTA** final ("Envíaselo a…") |
 | Cortes entre escenas | **La cámara es la transición**: viaja entre ideas |
-| Acabado del ejemplo | Dirección de arte de las referencias: luz dramática, un **ancla** presente todo el video, personajes ilustrados con brillo (2.5D), pieles holograma / minimal / low-poly (3D) |
+| Acabado del ejemplo | Dirección de arte de las referencias: color libre según la historia, un **ancla** presente todo el video, personajes ilustrados con brillo (2.5D), pieles holograma / minimal / low-poly (3D) |
 | Necesitas el audio | **Voz desde texto** en Windows (`kit/voz-windows.ps1`) y **corrección de la transcripción** con el guion real (`kit/corrige.ts`) |
 | Setup para Mac/Linux | Setup probado en **Windows** (herramientas portátiles si no hay instalador) |
 
@@ -87,7 +87,7 @@ shorts-ia-pro/
 │   ├── cafe-2d/           video completo de ejemplo 2D (guion, plan, mundo, escenas, storyboard)
 │   ├── manana-25d/        video completo de ejemplo 2.5D (personaje ilustrado, yo del futuro, escenario)
 │   └── barco-3d/          video completo de ejemplo 3D (piel holograma: tanque de agua, barco, balanza)
-└── referencias/           fotogramas de los 10 videos de referencia (Claude los mira antes de diseñar)
+└── referencias/           fotogramas de los videos de referencia (Claude los mira antes de diseñar)
 ```
 
 ## Créditos y licencias

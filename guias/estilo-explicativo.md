@@ -2,7 +2,7 @@
 
 Para videos que **explican o enseñan**: tutoriales, pasos ("cómo hacer X en 7 pasos"), cómo funciona algo, consejos prácticos. Se combina con cualquier formato (2D, 2.5D o 3D): el formato pone el personaje y el movimiento; el modo explicativo cambia el fondo, los textos y añade interfaces.
 
-Si el video cuenta una **historia** (personajes, emoción, drama), no uses este modo: usa el estilo normal del formato, con fondo oscuro y luz dramática.
+Si el video cuenta una **historia** (personajes, emoción, drama), no uses este modo: usa el estilo normal del formato, con color libre (regla 7 del ADN).
 
 ## Cómo se ve
 

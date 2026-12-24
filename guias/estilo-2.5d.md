@@ -12,7 +12,7 @@ Léelo junto con `styles/2.5d_cartoon/USAGE.md`, `styles/2.5d_cartoon/CAMERA.md`
 | personajes "palito" (cabeza de frijol, brazos de alambre, contorno grueso) | **personajes ilustrados con volumen**: cabeza grande y redonda, ojos grandes con brillo, mejillas rosadas, ropa con degradado y sombra suave (video 2); o estilo cómic limpio con contorno fino (video 3) |
 | calle europea pintada de día / atardecer | **interiores y escenarios de "teatro"**: sala con sofá y ventana nocturna, oficina, plató; focos cenitales que barren, polvo en el aire, chispas |
 | un título por escena | subtítulo karaoke, **etiquetas que señalan a los personajes** ("David Jones · y sus compañeros"), calendarios, anillos de %, carta que se firma |
-| la luz es "día" o "golden" | **luz dramática**: fondo oscuro (morado, azul noche, marrón cálido), foco sobre quien habla, brillo dorado en lo que importa, lluvia/nubes grises para lo triste |
+| la luz es "día" o "golden" | **luz con intención**: la paleta y la hora salen de la historia y cambian con cada lugar (regla 7 del ADN); foco sobre quien habla si es de noche, lluvia/nubes grises para lo triste |
 
 ## Ejemplo completo
 `ejemplos/manana-25d/` ("¿Por qué siempre dejas todo para mañana?", 43 s): Leo, un personaje ilustrado propio (`mnPerson` en `world-cartoon.ts`: 6 expresiones, 5 gestos de brazos, sentado o de pie, paletas para otros personajes); el cuarto de noche con lámpara cálida; el cielo del motor apagado para la noche; un tinte rojo pegado a la lente para la alarma; y UNA cámara continua (`mnFrame`) que recorre las 10 escenas, con barridos rápidos al escenario y de vuelta.

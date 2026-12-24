@@ -15,6 +15,8 @@ Léelo junto con `styles/flat2d/USAGE.md` (la técnica del motor: SVG + GSAP) y 
 La regla técnica del motor sigue igual (todo en el timeline, sin `Math.random`, sin relojes, zona segura x 80–1000 / y 160–1600). Lo que cambia es la dirección de arte. **En este repo los degradados, los filtros de brillo (`feGaussianBlur`) y los contornos SÍ están permitidos**: son la firma del estilo.
 
 ## Paleta y luz
+Son **ejemplos** de dos videos, no una lista para escoger: cada video inventa las suyas (regla 7 del ADN). Más ideas en `looks.md`.
+
 
 Dos familias (elige una por video y escríbela en `plan.md`):
 - **Noche cálida** (video 9): cielo `#0e1030 → #3a2a5e → #f0a35a` (degradado vertical, horizonte naranja), luna `#ffe9a8` con halo, neón verde `#3cff9a` para el dinero/lo bueno, rojo `#ff4d6d` para lo malo, dorado `#ffc83d` para monedas. Suelo arena `#e8b36a` y asfalto `#2a2438`.

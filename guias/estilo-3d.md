@@ -7,7 +7,7 @@ Léelo junto con `styles/3d/USAGE.md` (la técnica: Three.js + HyperFrames), `st
 
 | motor original (`videos/aviones`) | tus referencias |
 |---|---|
-| cielo celeste, pasto verde, luz de mediodía | **noche y contraste**: fondos azul marino/negro, luz de borde, brillo emisivo, niebla |
+| cielo celeste, pasto verde, luz de mediodía | **luz y contraste propios de la historia** (regla 7 del ADN): hora, clima y colores pensados para cada lugar, luz de borde, brillo emisivo, niebla |
 | un mundo nuevo por escena (corte en cada escena) | **un set compartido** (`p3Stage` + `p3Shots`) y una cámara que viaja: 2 cortes en 60-100 s |
 | objetos sueltos en el centro | **un "mundo-dato"**: globo terráqueo con ruta, cama de líneas con calor, carretera infinita con carteles, relojes flotando sobre la Tierra |
 | título + tarjeta | subtítulo karaoke, etiquetas tipo holograma, barras comparativas, contador que sube |
