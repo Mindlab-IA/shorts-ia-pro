@@ -14,6 +14,7 @@ Claude los mira antes de diseñar cada video (lo pide `CLAUDE.md`) para clavar e
 | `Ejemplo14_sheet1.jpg` y `Ejemplo14_movimientos.jpg` (6 movimientos de cámara, un fotograma cada 0,37 s) | 3D | 3D luminoso de día, cámara que vuela por una maqueta y datos que se ven como objetos |
 | `Ejemplo15_sheet1.jpg` y `Ejemplo15_movimientos.jpg` (6 momentos de cerca) | 2D con volumen | Abrir con un detalle enorme, objetos conocidos que sirven de gráfica y regreso a la primera imagen. Se recortó el lado derecho para quitar botones |
 | `Ejemplo16_sheet1.jpg` y `Ejemplo16_movimientos.jpg` (6 momentos de cerca) | 2.5D | Un animal como protagonista, tamaños que dicen cómo se siente algo y la misma escena repetida para comparar |
+| `Ejemplo6_movimientos.jpg` (6 momentos de cerca del ejemplo 6) | 3D | Lo invisible se vuelve visible, la cámara persigue al sujeto y se mete en otra escala sin corte |
 
 Son referencias **solo de estilo**: nunca copies su historia, personajes, escenas ni frases. Sirven para aprender a animar **cualquier tema**, no solo el del ejemplo. Lo aprendido está en `guias/00-adn-viral.md`, «Datos de animación de los ejemplos añadidos».
 

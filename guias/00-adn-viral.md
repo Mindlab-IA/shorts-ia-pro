@@ -99,6 +99,12 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Lo que se pone encima se puede caer:** cada cosa que nombra la voz se apila; cuando habla de perder, la torre se tambalea (16).
 - **La pantalla cambia de ánimo:** la misma ventana pasa de cálida y llena a oscura y vacía (16).
 - **Terminar con una decisión abierta:** la pregunta final se queda con el personaje dando la espalda a lo que quería, sin decir qué hará (16).
+- **Hacer visible lo invisible:** un olor, el aire, el calor o un sonido se dibujan como humo, partículas o luz que sale de su origen (6).
+- **Perseguir al que avanza:** la cámara va detrás del sujeto y un número de distancia baja hasta que llega (6).
+- **Meterse sin corte:** la cámara se acerca tanto a una superficie que entra en ella y aparece otro mundo a otra escala (6).
+- **Escáner que revela:** un aro de luz recorre el objeto y al pasar enseña qué es (6).
+- **Un color por lado:** en una comparación cada parte tiene su color desde el principio y lo conserva en todas las escenas (6).
+- **Volumen con puras líneas:** las cosas se forman con líneas de luz sobre fondo oscuro; es una opción entre muchas, no el 3D de siempre (6).
 
 ## Lo que NO se copia
 
