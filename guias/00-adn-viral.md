@@ -24,6 +24,7 @@ Claude lee esto ANTES de diseñar cualquier video, sea 2D, 2.5D o 3D. Sale de an
 | 16 la paloma | 2.5D | 85 s | 10 | un animal actúa lo humano, tamaños exagerados y comparación con la misma escena |
 | 17 fábula del pozo | 3D | 105 s | toma nueva cada 2-4 s | una fábula y luego su versión real, multitudes, luz de noche y sombra que se transforma |
 | 18 diez errores | 2D | 97 s | escena nueva cada 4-5 s | gancho que adelanta el punto 6, número fijo en la esquina, un chiste visual y un color por punto |
+| 19 test de celos | 2D | 141 s | escena nueva cada 6-8 s | test para jugar, criatura que crece, reloj de 3 s y resultados que se actúan |
 
 Conclusión de los primeros 10: **cortan poco** (la cámara viaja de una idea a la siguiente) y **siempre hay un marcador fijo** que da una razón para seguir mirando.
 
@@ -131,6 +132,17 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **La luz se queda con uno:** dos focos iluminan a los dos y se apaga el de quien se equivocó (18).
 - **Un fondo de color vivo por punto:** morado, turquesa, verde, vino, azul, naranja; el cambio de color avisa que empezó otro (18).
 - **Después de los errores, lo que sí funciona:** la última escena es la más cálida y da la respuesta en una frase (18).
+- **Video que se juega:** un test donde quien mira se da puntos; primero la regla en una frase, luego situaciones cortas y al final qué significa su total (19).
+- **Pausa para contestar:** tras cada situación el fondo se desenfoca y se oscurece, salen las opciones y un reloj de 3 segundos; el sonido o un gesto cierra la pausa (19).
+- **Un sentimiento es un personaje:** la emoción del tema se vuelve una criatura con hambre, humor y carácter propio (19).
+- **La criatura crece con el video:** en cada ronda está más grande, cambia de color y de cara; sin leer nada se nota que la cosa va subiendo (19).
+- **Acompañante en la esquina:** el personaje se asoma abajo, mira la escena y reacciona mientras otros actúan (19).
+- **Transición con la forma del personaje:** los dientes, la mano o la silueta del protagonista cierran una escena y abren la siguiente (19).
+- **Meterse en alguien:** se abre una puertita en el pecho, la cámara entra y ahí está lo que siente (19).
+- **Etiqueta de quién es quién:** «TÚ» y otra palabra corta sobre cada personaje; así pueden cambiar las personas de una escena a otra y se sigue entendiendo (19).
+- **Barra de avance:** puntitos que se llenan de verde a rojo y una línea fina arriba dicen cuánto falta (19).
+- **Resultados que se actúan:** cada rango de puntos tiene su color, un nombre corto y una escena chistosa, de lo tranquilo a lo grave; el último se guarda la sorpresa (19).
+- **Cerrar con cuidado y con tarea:** una frase seria aclara lo que sí está bien y lo que no, y luego se pide comentar el número y mandarlo a alguien (19).
 
 ## Lo que NO se copia
 
