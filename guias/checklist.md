@@ -28,7 +28,7 @@ Repásalo con el `storyboard.png` delante (y la vista previa) antes de dar un vi
 - [ ] **Nada quieto:** en todos los paneles algo se mueve (cámara lenta, ambiente, partículas).
 - [ ] **Ancla:** el mismo personaje, objeto o lugar aparece casi todo el video.
 - [ ] **Color y luz:** salen de la historia y cambian al cambiar de lugar; el sujeto está bien separado del fondo.
-- [ ] **Personajes nuevos:** se reconocen por su silueta, no por el color; ninguno es el de otro video con otro pelo o ropa.
+- [ ] **Personajes nuevos:** ninguno es el de otro video con otro pelo o ropa. Dentro del mismo video pueden parecerse, si se entiende quién es quién.
 - [ ] **Gancho en el primer segundo:** el panel 1 ya muestra algo que intriga.
 - [ ] **Cierre:** el `cta` aparece en la última línea y no tapa nada.
 

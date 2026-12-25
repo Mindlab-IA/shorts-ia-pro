@@ -42,7 +42,7 @@ Conclusión de los primeros 10: **cortan poco** (la cámara viaja de una idea a 
 
 Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cualquier tema** en 2D, 2.5D y 3D. Ningún ejemplo queda ligado a un tema, y su personaje no se usa. Toma los recursos que le sirvan a la historia, mézclalos entre ejemplos e inventa lo demás.
 
-- **Reparto variado:** muchos personajes en un video, cada uno reconocible por silueta, ropa, edad, tamaño y actitud, con la misma mano de dibujo (11).
+- **Reparto variado (opcional):** si la historia tiene muchos personajes con nombre u oficio, cada uno se reconoce por silueta, ropa, edad, tamaño y actitud, con la misma mano de dibujo (11).
 - **Caras que actúan:** la expresión cambia con cada frase: presumido, furioso, dormido, asustado (11).
 - **Color por escena:** cada lugar tiene su paleta y su hora del día (11).
 - **Fondos completos:** lugares con detalles y algo pasando atrás; rayos de luz en los momentos fuertes (11).
@@ -114,6 +114,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Multitud que actúa:** decenas o cientos se mueven juntos, rodean, se apartan o se dividen; el grupo también es un personaje (17).
 - **Del grupo a uno solo:** después de muchos, la cámara se queda con uno, de cerca y en silencio, para que se sienta (17).
 - **Una línea divide:** una grieta o una reja aparece y separa a los que estaban juntos (17).
+- **Secundarios simples:** los que no son el principal van sin cara o casi iguales, y así la mirada se va al que importa (17).
 - **La sombra dice la verdad:** la sombra de alguien se transforma en lo que de verdad es (17).
 - **Alejarse para dar el nombre:** cuando la voz explica el concepto, la cámara sale del lugar y lo enseña entero (17).
 - **Final que pega con el inicio:** la última toma es casi la primera, así el video puede volver a empezar sin que se note (17).
@@ -144,7 +145,7 @@ Salen de revisar videos hechos con este kit. Se suman a las 9 reglas y valen par
 7. **Personajes y cámara en movimiento.** Los personajes respiran, parpadean, cambian de cara y de brazos y dan saltitos en las palabras clave; la cámara viaja con intención (empuje lento, latigazo de 0,3-0,6 s entre escenas, órbita) y nunca deja un plano quieto.
 8. **Explicar ≠ contar.** Si el video enseña algo (pasos, tutorial, cómo funciona), usa el modo explicativo (`guias/estilo-explicativo.md`): fondo claro neutro, presentador que señala, interfaces que se usan y títulos de paso numerados. Si cuenta una historia, usa el estilo normal con color libre (regla 7).
 9. **Vista previa antes del render.** Se revisa en la vista previa (instantánea) y se renderiza solo cuando la persona lo pide: renderizar tarda varios minutos.
-10. **Personajes nuevos en cada video.** Se diseñan desde cero a partir del guion, sin abrir ni copiar los videos anteriores (los ejemplos sirven solo para la técnica). En `plan.md`: quién es, edad, cuerpo, silueta, ropa de su oficio, época o lugar, tono de piel, cara y actitud. Se distinguen hasta en sombra; cambiar solo el pelo o la playera no cuenta. Se repite un personaje solo si la persona lo pide.
+10. **Personajes nuevos en cada video.** Se diseñan desde cero a partir del guion, sin abrir ni copiar los videos anteriores (los ejemplos sirven solo para la técnica). En `plan.md`: quién es, edad, cuerpo, silueta, ropa de su oficio, época o lugar, tono de piel, cara y actitud. Cambiar solo el pelo o la playera de uno anterior no cuenta. **La variedad es de un video a otro.** Dentro del mismo video los personajes pueden parecerse, y los secundarios o la multitud pueden ir simples, iguales o sin cara para que destaque el principal. Solo cuida que se entienda quién es quién. Se repite un personaje solo si la persona lo pide.
 11. **Que no parezca el mismo video.** Puedes repetir colores, pero no la misma combinación, luz y lugar por costumbre.
 
 Detalle y casillas en `checklist.md`.
