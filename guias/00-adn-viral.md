@@ -22,6 +22,7 @@ Claude lee esto ANTES de diseñar cualquier video, sea 2D, 2.5D o 3D. Sale de an
 | 14 casa y banco | 3D | 89 s | 5 | una maqueta de día, pilas que crecen y bajan, cifras con etiqueta, sin personajes |
 | 15 ojo y reloj | 2D con volumen | 49 s | 6 | un detalle enorme, pocos objetos que regresan cambiados y final que cierra el círculo |
 | 16 la paloma | 2.5D | 85 s | 10 | un animal actúa lo humano, tamaños exagerados y comparación con la misma escena |
+| 17 fábula del pozo | 3D | 105 s | toma nueva cada 2-4 s | una fábula y luego su versión real, multitudes, luz de noche y sombra que se transforma |
 
 Conclusión de los primeros 10: **cortan poco** (la cámara viaja de una idea a la siguiente) y **siempre hay un marcador fijo** que da una razón para seguir mirando.
 
@@ -105,6 +106,17 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Escáner que revela:** un aro de luz recorre el objeto y al pasar enseña qué es (6).
 - **Un color por lado:** en una comparación cada parte tiene su color desde el principio y lo conserva en todas las escenas (6).
 - **Volumen con puras líneas:** las cosas se forman con líneas de luz sobre fondo oscuro; es una opción entre muchas, no el 3D de siempre (6).
+- **Primero la fábula, luego la vida real:** la primera mitad cuenta un cuento y la segunda repite lo mismo con personas; el color y una forma del cuento pasan al mundo real para que se entienda la relación (17).
+- **3D de cine:** una sola luz de noche, sombras largas y un color que solo lleva el personaje importante (17).
+- **La cámara dice quién manda:** desde abajo se ve poderoso, desde muy arriba se ve pequeño o rodeado (17).
+- **Muchos ángulos del mismo lugar:** un solo escenario se ve distinto en cada toma: al ras del piso, por detrás de alguien, desde arriba y de cerca (17).
+- **Lo que podría pasar, sin color:** lo imaginado se ve en gris y al volver a la realidad regresa el color (17).
+- **Multitud que actúa:** decenas o cientos se mueven juntos, rodean, se apartan o se dividen; el grupo también es un personaje (17).
+- **Del grupo a uno solo:** después de muchos, la cámara se queda con uno, de cerca y en silencio, para que se sienta (17).
+- **Una línea divide:** una grieta o una reja aparece y separa a los que estaban juntos (17).
+- **La sombra dice la verdad:** la sombra de alguien se transforma en lo que de verdad es (17).
+- **Alejarse para dar el nombre:** cuando la voz explica el concepto, la cámara sale del lugar y lo enseña entero (17).
+- **Final que pega con el inicio:** la última toma es casi la primera, así el video puede volver a empezar sin que se note (17).
 
 ## Lo que NO se copia
 
