@@ -23,6 +23,7 @@ Claude lee esto ANTES de diseñar cualquier video, sea 2D, 2.5D o 3D. Sale de an
 | 15 ojo y reloj | 2D con volumen | 49 s | 6 | un detalle enorme, pocos objetos que regresan cambiados y final que cierra el círculo |
 | 16 la paloma | 2.5D | 85 s | 10 | un animal actúa lo humano, tamaños exagerados y comparación con la misma escena |
 | 17 fábula del pozo | 3D | 105 s | toma nueva cada 2-4 s | una fábula y luego su versión real, multitudes, luz de noche y sombra que se transforma |
+| 18 diez errores | 2D | 97 s | escena nueva cada 4-5 s | gancho que adelanta el punto 6, número fijo en la esquina, un chiste visual y un color por punto |
 
 Conclusión de los primeros 10: **cortan poco** (la cámara viaja de una idea a la siguiente) y **siempre hay un marcador fijo** que da una razón para seguir mirando.
 
@@ -118,6 +119,18 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **La sombra dice la verdad:** la sombra de alguien se transforma en lo que de verdad es (17).
 - **Alejarse para dar el nombre:** cuando la voz explica el concepto, la cámara sale del lugar y lo enseña entero (17).
 - **Final que pega con el inicio:** la última toma es casi la primera, así el video puede volver a empezar sin que se note (17).
+- **Empezar por un punto de en medio:** el gancho adelanta un número de la lista sin decir cuál es, y la gente se queda a esperarlo; al llegar, ese punto entra con fiesta (18).
+- **Un objeto con cara abre el video:** en dos segundos pasa de feliz a asustado y se rompe; se entiende hasta sin sonido (18).
+- **Número siempre a la vista:** una ficha redonda en la esquina dice en qué punto va y cambia con cada uno (18).
+- **Cada punto tiene su chiste visual:** un objeto exagerado actúa la frase, con humor, y le pasa algo antes de irse (18).
+- **Las palabras son cosas:** letras gordas que salen de la boca, tapan, se amontonan y se caen al piso (18).
+- **La palabra clave es el escenario:** lo que sostiene a los personajes lleva la palabra escrita, y cuando la voz dice que se pierde, se rompe (18).
+- **Cambio de ropa con un giro:** el personaje gira de lado como una carta y vuelve con otra ropa, sin cortar (18).
+- **Las estaciones pasan detrás:** los personajes se quedan quietos y cambian árbol, cielo y calendario (18).
+- **Actuar entre dos:** mientras uno habla, el otro reacciona con cara, brazos y postura; la reacción cuenta la mitad de la historia (18).
+- **La luz se queda con uno:** dos focos iluminan a los dos y se apaga el de quien se equivocó (18).
+- **Un fondo de color vivo por punto:** morado, turquesa, verde, vino, azul, naranja; el cambio de color avisa que empezó otro (18).
+- **Después de los errores, lo que sí funciona:** la última escena es la más cálida y da la respuesta en una frase (18).
 
 ## Lo que NO se copia
 
