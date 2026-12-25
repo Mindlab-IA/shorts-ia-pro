@@ -44,105 +44,142 @@ Conclusión de los primeros 10: **cortan poco** (la cámara viaja de una idea a 
 
 Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cualquier tema** en 2D, 2.5D y 3D. Ningún ejemplo queda ligado a un tema, y su personaje no se usa. Toma los recursos que le sirvan a la historia, mézclalos entre ejemplos e inventa lo demás.
 
-- **Reparto variado (opcional):** si la historia tiene muchos personajes con nombre u oficio, cada uno se reconoce por silueta, ropa, edad, tamaño y actitud, con la misma mano de dibujo (11).
-- **Caras que actúan:** la expresión cambia con cada frase: presumido, furioso, dormido, asustado (11).
-- **Color por escena:** cada lugar tiene su paleta y su hora del día (11).
-- **Fondos completos:** lugares con detalles y algo pasando atrás; rayos de luz en los momentos fuertes (11).
-- **Datos dentro del dibujo:** una cuenta que crece, un calendario, un letrero, en vez de un marcador encima (11).
-- **Subtítulo distinto:** letra gruesa con contorno y sin caja, a tres cuartos de la altura; la palabra que se dice cambia de color (11). Es otra opción además del subtítulo de arriba.
-- **Cambios de escena mezclados:** barrido lateral rápido, corte directo, acercamiento dentro de la escena y destello blanco para saltar en el tiempo; escena nueva cada 3 o 4 segundos (11).
-- **Un objeto que se repite** y une toda la historia (11).
-- **Humor en el fondo:** detalles chistosos que se descubren al volver a verlo (11).
-- **Que participe quien mira:** el video le pide hacer algo real mientras lo ve, y le dice cuándo empezar, seguir y parar (12).
-- **Cuenta regresiva real:** un círculo que se vacía segundo a segundo mientras la voz sigue contando; cambia de verde a amarillo cerca del final y termina en «¡YA!» (12).
+**Cómo se usan:** escoge de 3 a 5, de grupos distintos, que le queden a la historia. Mira `equipo/recursos-usados.md` (si existe) para no escoger siempre los mismos: **ninguno está prohibido** y se pueden repetir; solo se evita la costumbre.
+
+### Ganchos: el primer segundo
+- **Abrir con un detalle enorme:** una sola parte del cuerpo o de un objeto llena la pantalla y actúa la primera frase; no hace falta enseñar al personaje completo (15).
+- **Primer segundo con multitud:** muchos llenan la pantalla, se abren y dejan ver lo importante (16).
+- **Empezar por un punto de en medio:** el gancho adelanta un número de la lista sin decir cuál es, y la gente se queda a esperarlo; al llegar, ese punto entra con fiesta (18).
+- **Un objeto con cara abre el video:** en dos segundos pasa de feliz a asustado y se rompe; se entiende hasta sin sonido (18).
+
+### Cámara
 - **Una sola toma con mucha vida:** la cámara se acerca para enseñar un detalle, se aleja para revelar que hay más, y sube o baja para mostrar algo que entra (12).
 - **Alejarse para multiplicar:** el mismo lugar se repite a los lados y de uno pasan a ser muchos («a mil personas») (12).
-- **Ver por dentro:** la cabeza u objeto se vuelve transparente, enseña lo que pasa adentro y regresa a la normalidad (12).
-- **Fantasma de la acción:** una silueta de luz hace antes el movimiento que sigue, para que se entienda qué hacer (12).
-- **Luz en lo que importa:** solo brilla la parte de la que se habla; flechas y gotas de sudor refuerzan el esfuerzo (12).
-- **Personaje simple, lugar rico:** un cuerpo sencillo resalta sobre un fondo pintado con profundidad y dos colores que contrastan (12).
-- **Un lugar que guía la lista:** los puntos viven como objetos numerados en un mismo camino; el video empieza ahí, sale a un mundo distinto por punto y regresa al final (13).
-- **La misma señal en cada punto:** un objeto con el número entra colgando y anuncia el siguiente, así siempre se sabe en cuál va (13).
-- **Un mundo por idea con el mismo protagonista:** cambian el lugar, el color, la luz y lo que trae puesto o carga; él se reconoce siempre (13).
+- **La cámara dice quién manda:** desde abajo se ve poderoso, desde muy arriba se ve pequeño o rodeado (17).
+- **Muchos ángulos del mismo lugar:** un solo escenario se ve distinto en cada toma: al ras del piso, por detrás de alguien, desde arriba y de cerca (17).
+- **Perseguir al que avanza:** la cámara va detrás del sujeto y un número de distancia baja hasta que llega (6).
+- **Primer plano con fondo desenfocado:** el objeto importante queda nítido adelante y el lugar se reconoce atrás (14).
+- **Del grupo a uno solo:** después de muchos, la cámara se queda con uno, de cerca y en silencio, para que se sienta (17).
+- **Alejarse para dar el nombre:** cuando la voz explica el concepto, la cámara sale del lugar y lo enseña entero (17).
+- **Una maqueta completa:** un solo lugar en 3D donde vive toda la historia; la cámara vuela por él, de arriba a la calle y de la calle a un objeto (14).
+
+### Cambios de escena
+- **Cambios de escena mezclados:** barrido lateral rápido, corte directo, acercamiento dentro de la escena y destello blanco para saltar en el tiempo; escena nueva cada 3 o 4 segundos (11).
 - **Latigazo con líneas de velocidad:** la cámara gira de golpe hacia lo siguiente y frena justo en la palabra (13).
 - **Entrar inclinado y enderezarse:** la escena nueva llega torcida y se acomoda, y eso da energía (13).
-- **Metáforas que se actúan:** escalones para avanzar poco a poco, un muro para lo que asusta, un ring para no rendirse (13).
-- **Detalle por foto:** una lista rápida sale en fotos clavadas una por una; luego la cámara se aleja, se ven todas juntas y algo les pasa (13).
+- **Entrar por la puerta:** la cámara avanza hacia un edificio y al cruzar ya está adentro, con otra luz y otros colores (14).
+- **Meterse sin corte:** la cámara se acerca tanto a una superficie que entra en ella y aparece otro mundo a otra escala (6).
+- **Meterse en alguien:** se abre una puertita en el pecho, la cámara entra y ahí está lo que siente (19).
+- **Transición con la forma del personaje:** los dientes, la mano o la silueta del protagonista cierran una escena y abren la siguiente (19).
+- **Cambio de ropa con un giro:** el personaje gira de lado como una carta y vuelve con otra ropa, sin cortar (18).
+
+### Personajes y actuación
+- **Reparto variado (opcional):** si la historia tiene muchos personajes con nombre u oficio, cada uno se reconoce por silueta, ropa, edad, tamaño y actitud, con la misma mano de dibujo (11).
+- **Caras que actúan:** la expresión cambia con cada frase: presumido, furioso, dormido, asustado (11).
+- **Personaje simple, lugar rico:** un cuerpo sencillo resalta sobre un fondo pintado con profundidad y dos colores que contrastan (12).
+- **Un mundo por idea con el mismo protagonista:** cambian el lugar, el color, la luz y lo que trae puesto o carga; él se reconoce siempre (13).
+- **El protagonista puede no ser una persona:** un animal o una cosa actúa lo que nos pasa a nosotros; se escoge por una palabra o una idea del guion (16).
+- **Actuar sin cara humana:** mirada, párpado, inclinar la cabeza, agacharse o dar la espalda bastan para que se entienda la emoción (16).
+- **Un sentimiento es un personaje:** la emoción del tema se vuelve una criatura con hambre, humor y carácter propio (19).
+- **La criatura crece con el video:** en cada ronda está más grande, cambia de color y de cara; sin leer nada se nota que la cosa va subiendo (19).
+- **Acompañante en la esquina:** el personaje se asoma abajo, mira la escena y reacciona mientras otros actúan (19).
+- **Actuar entre dos:** mientras uno habla, el otro reacciona con cara, brazos y postura; la reacción cuenta la mitad de la historia (18).
+- **Multitud que actúa:** decenas o cientos se mueven juntos, rodean, se apartan o se dividen; el grupo también es un personaje (17).
+- **Personas simples en una historia de animales:** solo si los principales son animales y el tema trata sobre todo de ellos, las personas salen sin cara, y así la mirada se queda en los animales (17).
+- **Sin personajes también funciona:** los objetos actúan la historia (14).
+- **Etiqueta de quién es quién:** «TÚ» y otra palabra corta sobre cada personaje; así pueden cambiar las personas de una escena a otra y se sigue entendiendo (19).
+
+### Color, luz y acabado
+- **Color por escena:** cada lugar tiene su paleta y su hora del día (11).
+- **Fondos completos:** lugares con detalles y algo pasando atrás; rayos de luz en los momentos fuertes (11).
+- **Luz en lo que importa:** solo brilla la parte de la que se habla; flechas y gotas de sudor refuerzan el esfuerzo (12).
 - **Quitar el color para negar:** cuando la voz desmiente algo, la imagen se vuelve gris y se rompe (13).
-- **Medidor que se llena** con la acción hasta el punto exacto que dice la voz (13).
-- **Repaso con premio:** al final cada punto regresa con un icono y 1 a 3 palabras que dicen para qué sirve; la última toma enseña todo el camino desde arriba (13).
+- **Lo que podría pasar, sin color:** lo imaginado se ve en gris y al volver a la realidad regresa el color (17).
 - **3D de día:** cielo azul, colores vivos y sombras suaves; el 3D no tiene que ser oscuro (14).
-- **Una maqueta completa:** un solo lugar en 3D donde vive toda la historia; la cámara vuela por él, de arriba a la calle y de la calle a un objeto (14).
+- **3D de cine:** una sola luz de noche, sombras largas y un color que solo lleva el personaje importante (17).
+- **2D con volumen:** dibujo plano con textura, brillo y sombra en metal, vidrio y piel; se ve rico sin ser 3D (15).
+- **Volumen con puras líneas:** las cosas se forman con líneas de luz sobre fondo oscuro; es una opción entre muchas, no el 3D de siempre (6).
+- **El fondo cambia con la hora:** azul de noche, claro al amanecer, rojo cuando algo está por acabarse (15).
+- **Mismo cuarto, otra luz:** para comparar dos casos se repite la escena y solo cambian el color y el resultado (16).
+- **La pantalla cambia de ánimo:** la misma ventana pasa de cálida y llena a oscura y vacía (16).
+- **Un color por lado:** en una comparación cada parte tiene su color desde el principio y lo conserva en todas las escenas (6).
+- **La luz se queda con uno:** dos focos iluminan a los dos y se apaga el de quien se equivocó (18).
+- **Un fondo de color vivo por punto:** morado, turquesa, verde, vino, azul, naranja; el cambio de color avisa que empezó otro (18).
+
+### Metáforas y cosas que actúan
+- **Primero la fábula, luego la vida real:** la primera mitad cuenta un cuento y la segunda repite lo mismo con personas; el color y una forma del cuento pasan al mundo real para que se entienda la relación (17).
+- **Un objeto que se repite** y une toda la historia (11).
+- **Metáforas que se actúan:** escalones para avanzar poco a poco, un muro para lo que asusta, un ring para no rendirse (13).
+- **Símbolos físicos:** una cúpula que protege, un sello que cae, un bloque pesado que desaparece (14).
+- **La historia dentro de un reflejo:** algo pequeño se mueve en un ojo, un vidrio o una pantalla y cuenta la causa sin decirla (15).
+- **Dibujar cómo se siente, no cómo es:** algo diminuto crece hasta llenar la escena con rayos y brillo, y luego vuelve a su tamaño real (16).
+- **Tamaños que no son reales:** un objeto de todos los días se vuelve tan grande como el escenario y el personaje vive junto a él (16).
+- **Lo que se pone encima se puede caer:** cada cosa que nombra la voz se apila; cuando habla de perder, la torre se tambalea (16).
+- **Hacer visible lo invisible:** un olor, el aire, el calor o un sonido se dibujan como humo, partículas o luz que sale de su origen (6).
+- **Ver por dentro:** la cabeza u objeto se vuelve transparente, enseña lo que pasa adentro y regresa a la normalidad (12).
+- **Una línea divide:** una grieta o una reja aparece y separa a los que estaban juntos (17).
+- **La sombra dice la verdad:** la sombra de alguien se transforma en lo que de verdad es (17).
+- **La palabra clave es el escenario:** lo que sostiene a los personajes lleva la palabra escrita, y cuando la voz dice que se pierde, se rompe (18).
+- **Pocos objetos que regresan:** tres o cuatro bien hechos bastan para un minuto si cada vez que vuelven ha cambiado algo (15).
+- **Humor en el fondo:** detalles chistosos que se descubren al volver a verlo (11).
+- **Cada punto tiene su chiste visual:** un objeto exagerado actúa la frase, con humor, y le pasa algo antes de irse (18).
+
+### Datos, números y tiempo
+- **Datos dentro del dibujo:** una cuenta que crece, un calendario, un letrero, en vez de un marcador encima (11).
+- **Medidor que se llena** con la acción hasta el punto exacto que dice la voz (13).
 - **El objeto cuenta el dato:** la cantidad se ve en el tamaño de una pila, en el letrero o en la parte del objeto que se pinta, no solo en un número (14).
 - **Quitar y poner a la vista:** cuando la voz resta, las piezas salen volando una por una y cada una deja su renglón en la lista (14).
 - **Cifra con su etiqueta:** número grande que cuenta hasta su valor y abajo 2 a 4 palabras que dicen qué es; un color fijo para cada parte (lo tuyo, lo de otro, lo que se debe) (14).
-- **Entrar por la puerta:** la cámara avanza hacia un edificio y al cruzar ya está adentro, con otra luz y otros colores (14).
-- **Primer plano con fondo desenfocado:** el objeto importante queda nítido adelante y el lugar se reconoce atrás (14).
-- **Símbolos físicos:** una cúpula que protege, un sello que cae, un bloque pesado que desaparece (14).
-- **El tiempo se ve:** la luz baja, sale el año y al volver el lugar ya cambió (14).
-- **Terminar como empezó, pero más grande:** la toma del inicio regresa y ahora uno son muchos (14).
-- **Sin personajes también funciona:** los objetos actúan la historia (14).
-- **Abrir con un detalle enorme:** una sola parte del cuerpo o de un objeto llena la pantalla y actúa la primera frase; no hace falta enseñar al personaje completo (15).
-- **La historia dentro de un reflejo:** algo pequeño se mueve en un ojo, un vidrio o una pantalla y cuenta la causa sin decirla (15).
-- **2D con volumen:** dibujo plano con textura, brillo y sombra en metal, vidrio y piel; se ve rico sin ser 3D (15).
 - **Un objeto conocido es la gráfica:** algo de todos los días se parte en rebanadas de color y cada una aparece con su palabra (15).
 - **La parte importante crece y sale:** la cámara se acerca a ella, empuja a las demás y al final se despega y brilla mientras el resto se apaga (15).
 - **Regresar en el tiempo para explicar:** el nivel y la hora vuelven atrás, se ve cómo se gastó y se regresa al presente (15).
 - **Dos datos que se mueven juntos:** un nivel y una hora cambian al mismo tiempo, y así se entiende la causa (15).
-- **El fondo cambia con la hora:** azul de noche, claro al amanecer, rojo cuando algo está por acabarse (15).
-- **Pocos objetos que regresan:** tres o cuatro bien hechos bastan para un minuto si cada vez que vuelven ha cambiado algo (15).
-- **Cerrar el círculo:** la primera imagen regresa al final y termina la acción que empezó (15).
-- **El protagonista puede no ser una persona:** un animal o una cosa actúa lo que nos pasa a nosotros; se escoge por una palabra o una idea del guion (16).
-- **Actuar sin cara humana:** mirada, párpado, inclinar la cabeza, agacharse o dar la espalda bastan para que se entienda la emoción (16).
-- **Primer segundo con multitud:** muchos llenan la pantalla, se abren y dejan ver lo importante (16).
-- **Dibujar cómo se siente, no cómo es:** algo diminuto crece hasta llenar la escena con rayos y brillo, y luego vuelve a su tamaño real (16).
-- **Tamaños que no son reales:** un objeto de todos los días se vuelve tan grande como el escenario y el personaje vive junto a él (16).
-- **Fila de aciertos y fallos:** circulitos que se llenan o quedan vacíos en cada intento enseñan un patrón sin explicarlo (16).
-- **Mismo cuarto, otra luz:** para comparar dos casos se repite la escena y solo cambian el color y el resultado (16).
-- **Lo que se pone encima se puede caer:** cada cosa que nombra la voz se apila; cuando habla de perder, la torre se tambalea (16).
-- **La pantalla cambia de ánimo:** la misma ventana pasa de cálida y llena a oscura y vacía (16).
-- **Terminar con una decisión abierta:** la pregunta final se queda con el personaje dando la espalda a lo que quería, sin decir qué hará (16).
-- **Hacer visible lo invisible:** un olor, el aire, el calor o un sonido se dibujan como humo, partículas o luz que sale de su origen (6).
-- **Perseguir al que avanza:** la cámara va detrás del sujeto y un número de distancia baja hasta que llega (6).
-- **Meterse sin corte:** la cámara se acerca tanto a una superficie que entra en ella y aparece otro mundo a otra escala (6).
-- **Escáner que revela:** un aro de luz recorre el objeto y al pasar enseña qué es (6).
-- **Un color por lado:** en una comparación cada parte tiene su color desde el principio y lo conserva en todas las escenas (6).
-- **Volumen con puras líneas:** las cosas se forman con líneas de luz sobre fondo oscuro; es una opción entre muchas, no el 3D de siempre (6).
-- **Primero la fábula, luego la vida real:** la primera mitad cuenta un cuento y la segunda repite lo mismo con personas; el color y una forma del cuento pasan al mundo real para que se entienda la relación (17).
-- **3D de cine:** una sola luz de noche, sombras largas y un color que solo lleva el personaje importante (17).
-- **La cámara dice quién manda:** desde abajo se ve poderoso, desde muy arriba se ve pequeño o rodeado (17).
-- **Muchos ángulos del mismo lugar:** un solo escenario se ve distinto en cada toma: al ras del piso, por detrás de alguien, desde arriba y de cerca (17).
-- **Lo que podría pasar, sin color:** lo imaginado se ve en gris y al volver a la realidad regresa el color (17).
-- **Multitud que actúa:** decenas o cientos se mueven juntos, rodean, se apartan o se dividen; el grupo también es un personaje (17).
-- **Del grupo a uno solo:** después de muchos, la cámara se queda con uno, de cerca y en silencio, para que se sienta (17).
-- **Una línea divide:** una grieta o una reja aparece y separa a los que estaban juntos (17).
-- **Personas simples en una historia de animales:** solo si los principales son animales y el tema trata sobre todo de ellos, las personas salen sin cara, y así la mirada se queda en los animales (17).
-- **La sombra dice la verdad:** la sombra de alguien se transforma en lo que de verdad es (17).
-- **Alejarse para dar el nombre:** cuando la voz explica el concepto, la cámara sale del lugar y lo enseña entero (17).
-- **Final que pega con el inicio:** la última toma es casi la primera, así el video puede volver a empezar sin que se note (17).
-- **Empezar por un punto de en medio:** el gancho adelanta un número de la lista sin decir cuál es, y la gente se queda a esperarlo; al llegar, ese punto entra con fiesta (18).
-- **Un objeto con cara abre el video:** en dos segundos pasa de feliz a asustado y se rompe; se entiende hasta sin sonido (18).
-- **Número siempre a la vista:** una ficha redonda en la esquina dice en qué punto va y cambia con cada uno (18).
-- **Cada punto tiene su chiste visual:** un objeto exagerado actúa la frase, con humor, y le pasa algo antes de irse (18).
-- **Las palabras son cosas:** letras gordas que salen de la boca, tapan, se amontonan y se caen al piso (18).
-- **La palabra clave es el escenario:** lo que sostiene a los personajes lleva la palabra escrita, y cuando la voz dice que se pierde, se rompe (18).
-- **Cambio de ropa con un giro:** el personaje gira de lado como una carta y vuelve con otra ropa, sin cortar (18).
+- **El tiempo se ve:** la luz baja, sale el año y al volver el lugar ya cambió (14).
 - **Las estaciones pasan detrás:** los personajes se quedan quietos y cambian árbol, cielo y calendario (18).
-- **Actuar entre dos:** mientras uno habla, el otro reacciona con cara, brazos y postura; la reacción cuenta la mitad de la historia (18).
-- **La luz se queda con uno:** dos focos iluminan a los dos y se apaga el de quien se equivocó (18).
-- **Un fondo de color vivo por punto:** morado, turquesa, verde, vino, azul, naranja; el cambio de color avisa que empezó otro (18).
-- **Después de los errores, lo que sí funciona:** la última escena es la más cálida y da la respuesta en una frase (18).
+- **Fila de aciertos y fallos:** circulitos que se llenan o quedan vacíos en cada intento enseñan un patrón sin explicarlo (16).
+- **Escáner que revela:** un aro de luz recorre el objeto y al pasar enseña qué es (6).
+- **Detalle por foto:** una lista rápida sale en fotos clavadas una por una; luego la cámara se aleja, se ven todas juntas y algo les pasa (13).
+
+### Letras y guías en pantalla
+- **Subtítulo distinto:** letra gruesa con contorno y sin caja, a tres cuartos de la altura; la palabra que se dice cambia de color (11). Es otra opción además del subtítulo de arriba.
+- **Las palabras son cosas:** letras gordas que salen de la boca, tapan, se amontonan y se caen al piso (18).
+- **La misma señal en cada punto:** un objeto con el número entra colgando y anuncia el siguiente, así siempre se sabe en cuál va (13).
+- **Número siempre a la vista:** una ficha redonda en la esquina dice en qué punto va y cambia con cada uno (18).
+- **Barra de avance:** puntitos que se llenan de verde a rojo y una línea fina arriba dicen cuánto falta (19).
+- **Un lugar que guía la lista:** los puntos viven como objetos numerados en un mismo camino; el video empieza ahí, sale a un mundo distinto por punto y regresa al final (13).
+
+### Que la gente participe
+- **Que participe quien mira:** el video le pide hacer algo real mientras lo ve, y le dice cuándo empezar, seguir y parar (12).
+- **Cuenta regresiva real:** un círculo que se vacía segundo a segundo mientras la voz sigue contando; cambia de verde a amarillo cerca del final y termina en «¡YA!» (12).
+- **Fantasma de la acción:** una silueta de luz hace antes el movimiento que sigue, para que se entienda qué hacer (12).
 - **Video que se juega:** un test donde quien mira se da puntos; primero la regla en una frase, luego situaciones cortas y al final qué significa su total (19).
 - **Pausa para contestar:** tras cada situación el fondo se desenfoca y se oscurece, salen las opciones y un reloj de 3 segundos; el sonido o un gesto cierra la pausa (19).
-- **Un sentimiento es un personaje:** la emoción del tema se vuelve una criatura con hambre, humor y carácter propio (19).
-- **La criatura crece con el video:** en cada ronda está más grande, cambia de color y de cara; sin leer nada se nota que la cosa va subiendo (19).
-- **Acompañante en la esquina:** el personaje se asoma abajo, mira la escena y reacciona mientras otros actúan (19).
-- **Transición con la forma del personaje:** los dientes, la mano o la silueta del protagonista cierran una escena y abren la siguiente (19).
-- **Meterse en alguien:** se abre una puertita en el pecho, la cámara entra y ahí está lo que siente (19).
-- **Etiqueta de quién es quién:** «TÚ» y otra palabra corta sobre cada personaje; así pueden cambiar las personas de una escena a otra y se sigue entendiendo (19).
-- **Barra de avance:** puntitos que se llenan de verde a rojo y una línea fina arriba dicen cuánto falta (19).
 - **Resultados que se actúan:** cada rango de puntos tiene su color, un nombre corto y una escena chistosa, de lo tranquilo a lo grave; el último se guarda la sorpresa (19).
+
+### Finales
+- **Repaso con premio:** al final cada punto regresa con un icono y 1 a 3 palabras que dicen para qué sirve; la última toma enseña todo el camino desde arriba (13).
+- **Terminar como empezó, pero más grande:** la toma del inicio regresa y ahora uno son muchos (14).
+- **Cerrar el círculo:** la primera imagen regresa al final y termina la acción que empezó (15).
+- **Terminar con una decisión abierta:** la pregunta final se queda con el personaje dando la espalda a lo que quería, sin decir qué hará (16).
+- **Final que pega con el inicio:** la última toma es casi la primera, así el video puede volver a empezar sin que se note (17).
+- **Después de los errores, lo que sí funciona:** la última escena es la más cálida y da la respuesta en una frase (18).
 - **Cerrar con cuidado y con tarea:** una frase seria aclara lo que sí está bien y lo que no, y luego se pide comentar el número y mandarlo a alguien (19).
+
+### Formas de contar
+Lo que más cambia un video es cómo se cuenta, no solo cómo se ve. Escoge la forma que mejor le quede al tema y varía de un video a otro. Si el usuario pide una, gana esa.
+
+| Forma | Cómo va | Le queda a |
+|---|---|---|
+| **Explicación** | pregunta, causa, ejemplo y remate | por qué pasa algo |
+| **Fábula** | un cuento con animales o cosas y luego la vida real | conducta, poder, dinero |
+| **Test** | situaciones, puntos y resultados | cómo eres tú |
+| **Reto** | quien mira hace algo mientras lo ve | cuerpo, memoria, ilusiones |
+| **Lista con humor** | un chiste visual por punto y al final lo que sí funciona | errores, consejos, técnicas |
+| **Historia real** | un personaje, una época y qué pasó | historia, inventos, casos raros |
+| **Un objeto que actúa** | una cosa o un animal vive lo que nos pasa | emociones, hábitos |
+| **Experimento** | qué probaron, qué pasó y qué significa | ciencia, psicología |
+| **Comparación** | dos lados, un color para cada uno, y quién gana | mitos, decisiones, antes y después |
+| **Paso a paso con datos** | un caso con cifras que crecen o bajan | dinero, tiempo, tamaños |
 
 ## Lo que NO se copia
 
