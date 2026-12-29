@@ -11,29 +11,6 @@
   "hl": "select",
   "accent": "#4fd8ff"
  },
- "hud": {
-  "kind": "counter",
-  "label": "¿FLOTA?",
-  "icon": "🚢",
-  "start": "—",
-  "from": "hook",
-  "to": "end",
-  "color": "blue",
-  "changes": [
-   {
-    "at": "bola.hunde",
-    "value": "NO"
-   },
-   {
-    "at": "caja.flota",
-    "value": "SÍ"
-   },
-   {
-    "at": "hunde.entra",
-    "value": "NO"
-   }
-  ]
- },
  "cta": {
   "text": "Envíaselo a quien cree que flotan por magia",
   "at": "cta.envia"

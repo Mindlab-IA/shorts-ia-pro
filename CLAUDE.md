@@ -1,6 +1,6 @@
 # shorts-ia-pro (sobre viral-claude-shorts)
 
-Este proyecto convierte el audio de un guion (una narración grabada o generada) en un short animado 9:16 sincronizado con lo que dice, en tres formatos: **2D**, **2.5D** y **3D**. Encima del motor original va la capa `kit-pro/` (subtítulos karaoke, etiquetas, marcador fijo, contadores y cierre) y la dirección de arte de los videos de referencia. La persona puede ser principiante: explica cada paso en una línea simple, en su idioma (español), sin tecnicismos.
+Este proyecto convierte el audio de un guion (una narración grabada o generada) en un short animado 9:16 sincronizado con lo que dice, en tres formatos: **2D**, **2.5D** y **3D**. Encima del motor original va la capa `kit-pro/` (subtítulos karaoke, etiquetas, cifras que cuentan y cierre) y la dirección de arte de los videos de referencia. La persona puede ser principiante: explica cada paso en una línea simple, en su idioma (español), sin tecnicismos.
 
 ## Cuando te dan un audio (o un guion)
 
@@ -11,7 +11,7 @@ Basta un mensaje corto: "anima este audio en 2.5D", "hazme el video de este guio
 - **Idea:** lo que quiere transmitir. Si no lo dijo, dedúcelo de la transcripción y díselo en una línea.
 - **Recursos y notas:** solo si los dio.
 
-Hazlo de una vez: diseña y prueba el mundo del video primero (`plan.md`, el archivo del mundo y `core/world.ts`), luego corta el audio en escenas, añade la capa pro (`look`, `hud`, `callouts`, `cta`…) y valida con `node core/scenes.ts` y `node kit-pro/kit/check.ts`. El storyboard y la prueba del mundo son tus herramientas: revísalos tú, arregla lo que esté mal y no pares a pedir aprobación. Nunca dibujes personajes, logotipos ni marcas de series, películas, juegos o empresas reales, ni versiones "parecidas": diseña originales del mismo género. Al final abre (o reutiliza) la vista previa con `node core/preview.ts videos/<tema>` y entrega `final.mp4`, el enlace de la vista previa y el storyboard; la persona pide cambios por número de panel.
+Hazlo de una vez: diseña y prueba el mundo del video primero (`plan.md`, el archivo del mundo y `core/world.ts`), luego corta el audio en escenas, añade la capa pro (`look`, `callouts`, `cta`…) y valida con `node core/scenes.ts` y `node kit-pro/kit/check.ts`. El storyboard y la prueba del mundo son tus herramientas: revísalos tú, arregla lo que esté mal y no pares a pedir aprobación. Nunca dibujes personajes, logotipos ni marcas de series, películas, juegos o empresas reales, ni versiones "parecidas": diseña originales del mismo género. Al final abre (o reutiliza) la vista previa con `node core/preview.ts videos/<tema>` y entrega `final.mp4`, el enlace de la vista previa y el storyboard; la persona pide cambios por número de panel.
 
 ## Antes de diseñar, lee siempre
 

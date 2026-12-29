@@ -4,7 +4,7 @@
 //    <script src="overlay.js">                     <- esto: añade sus animaciones al MISMO timeline
 //  Se activa solo si scenes.json trae "look" (así los ejemplos originales no cambian).
 //  Todo vive en el timeline (tiempos absolutos del video): nada de relojes ni Math.random, igual que el motor.
-//  Formato completo de "look", "hud", "cta" y de "callouts" / "chip" / "num" / "emph" por escena: guias/kit-visual.md
+//  Formato completo de "look", "cta" y de "callouts" / "chip" / "num" / "emph" por escena: guias/kit-visual.md
 // =====================================================================
 (function () {
   const tl = window.__timelines && window.__timelines.main;
@@ -189,57 +189,7 @@
     }
   }
 
-  // ================= 3. MARCADOR FIJO (HUD): counter | timer | checklist | steps =================
-  for (const h of [].concat(P.hud || [])) {
-    const t0 = when(h.from, null, 0.2);
-    let t1 = when(h.to, null, D);
-    // timer y checklist viven en la franja de abajo, la misma del cierre: se retiran cuando entra el cta
-    if ((h.kind === "timer" || h.kind === "checklist") && (h.y == null || h.y > 1100) && ctaT > t0 && ctaT < t1) t1 = ctaT - 0.05;
-    if (h.kind === 'counter') {
-      const vals = [{ t: t0, v: h.start ?? '0' }, ...(h.changes || []).map((c) => ({ t: when(c.at, null, t0), v: c.value }))].sort((a, b) => a.t - b.t);
-      const e = el('kp-hud counter', (h.icon ? '<span>' + esc(h.icon) + '</span>' : '') + '<span>' + esc(h.label || '') + '</span><span class="v">' + vals.map((x) => '<span>' + esc(x.v) + '</span>').join('') + '</span>');
-      if (h.color) e.style.setProperty('--kp-hud', tone(h.color));
-      if (h.x != null) e.style.left = h.x + 'px'; if (h.y != null) e.style.top = h.y + 'px';
-      const spans = e.querySelectorAll('.v span'), vbox = e.querySelector('.v');
-      vbox.style.minWidth = (Math.max(...vals.map((x) => String(x.v).length)) * 0.68 + 0.2) + 'em';   // reserva el ancho del valor más largo
-      vals.forEach((x, i) => {
-        tl.set(spans[i], { autoAlpha: 1 }, x.t);
-        if (i) { tl.set(spans[i - 1], { autoAlpha: 0 }, x.t); tl.fromTo(vbox, { scale: 1.6 }, { scale: 1, duration: 0.3, ease: 'back.out(2)', immediateRender: false }, x.t); }
-      });
-      show(e, t0, 0.2); if (t1 < D) hide(e, t1, 0.15);
-    } else if (h.kind === 'timer') {
-      // cuenta atrás (o adelante con rate>0): value = start + rate * (t - t0)
-      const e = el('kp-hud timer', '<div class="ic"></div><div><div class="lb">' + esc(h.label || 'TIEMPO') + '</div><div class="v"></div></div>');
-      if (h.y != null) e.style.top = h.y + 'px';
-      tl.set(e, { xPercent: -50, x: 0 }, 0);
-      const v = e.querySelector('.v'), start = h.start ?? 60, rate = h.rate ?? -1, warn = h.warn ?? 10, stop = h.stopAt != null ? when(h.stopAt, null, t1) : t1;
-      const paint = (t) => {
-        const tt = Math.min(Math.max(t, t0), stop), x = Math.max(0, start + rate * (tt - t0)), m = Math.floor(x / 60), sec = Math.floor(x % 60);
-        v.textContent = m + ':' + String(sec).padStart(2, '0');
-        e.style.color = x <= 0.5 ? '#ff4d6d' : x <= warn ? '#ffc83d' : (h.color ? tone(h.color) : '#fff');
-      };
-      paint(0);
-      const o = { t: 0 };
-      tl.fromTo(o, { t: 0 }, { t: D, duration: D, ease: 'none', immediateRender: false, onUpdate: () => paint(o.t) }, 0);
-      show(e, t0, 0.2); if (t1 < D) hide(e, t1, 0.15);
-    } else if (h.kind === 'checklist' || h.kind === 'steps') {
-      const items = h.items || [];
-      const e = el('kp-hud ' + h.kind, items.map((x, i) => h.kind === 'steps' ? '<div class="it">' + esc(x) + '</div>' : '<div class="it"><span class="n">' + (i + 1) + '</span><span>' + esc(x) + '</span></div>').join(''));
-      if (h.kind === 'steps') { e.style.top = (h.y ?? 470) + 'px'; tl.set(e, { xPercent: -50, x: 0 }, 0); } else if (h.y != null) e.style.top = h.y + 'px';
-      const its = e.querySelectorAll('.it');
-      (h.checks || []).forEach((ref, i) => {
-        if (!its[i] || ref == null) return;
-        const t = when(ref, null, D + 1);
-        const n = its[i].querySelector('.n');
-        if (n) tl.set(n, { backgroundColor: '#3ccf91', color: '#08130d' }, t);
-        tl.set(its[i], h.kind === 'steps' ? { backgroundColor: '#3ccf91', color: '#08130d', boxShadow: '0 0 14px #3ccf91' } : { borderColor: '#3ccf91' }, t);
-        tl.fromTo(its[i], { scale: 1.18 }, { scale: 1, duration: 0.3, ease: 'back.out(2)', immediateRender: false }, t);
-      });
-      show(e, t0, 0.2); if (t1 < D) hide(e, t1, 0.15);
-    }
-  }
-
-  // ================= 4. CIERRE (CTA): "Envíaselo a…" / "Comenta…" =================
+  // ================= 3. CIERRE (CTA): "Envíaselo a…" / "Comenta…" =================
   if (P.cta) {
     const c = typeof P.cta === 'string' ? { text: P.cta } : P.cta;
     const t = when(c.at, null, Math.max(0, D - 3));

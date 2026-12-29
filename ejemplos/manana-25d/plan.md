@@ -45,8 +45,6 @@ Cielo del motor apagado: fondo casi negro azulado, sin nubes ni niebla. Luz `gol
 Tempo 92, tonalidad A. Curva: intriga (gancho) → asombro (no es flojera) → tensión (alarma) → juguetón (celular) → intriga (futuro) → juguetón (le deja el problema) → épico (1 de cada 5) → calma decidida (el truco) → asombro (Zeigarnik) → triunfal (cierre).
 
 ## Capa pro
-- `hud` counter **"PARA MAÑANA"** 📄: 0 → 1 (mañana) → 2 (celular) → 3 (deja) → 0 (terminarla).
-- `hud` timer **"SOLO 2 MIN"** desde "empieza": cuenta atrás desde 2:00 hasta el cierre.
 - Etiquetas: "ALARMA INTERNA · miedo o aburrimiento" (roja), "TU YO DEL FUTURO · para tu cerebro, un extraño" (azul).
 - Sellos: "No es flojera", "Alivio inmediato", "Sin culpa", "Efecto Zeigarnik".
 - Número: 0 → 20 % "de los adultos, todo el tiempo".

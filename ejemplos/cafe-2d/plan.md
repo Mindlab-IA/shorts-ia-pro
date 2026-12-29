@@ -24,7 +24,6 @@
 - Reloj: las agujas giran en 1,5 s para pasar horas; al "rebobinar" giran hacia atrás en 0,6 s.
 
 ## Capa pro
-- `hud` counter **"SUEÑO QUE NOTAS"** (solo en el cerebro): 0 % → 30 % (adenosina) → 60 % (más) → 100 % (más sueño) → 0 % (bloquea).
 - Etiquetas: "ADENOSINA · se acumula mientras estás despierto" (rojo), "CAFEÍNA · casi la misma forma" (dorado), "+5 horas" en el reloj.
 - Sellos: "MÁS ADENOSINA = MÁS SUEÑO", "CASI LA MISMA FORMA", "NO LO NOTA", "SIGUES DESPIERTO".
 - Número: 100 % → 50 % "de la cafeína sigue en tu cuerpo".

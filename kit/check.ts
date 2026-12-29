@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// shorts-ia-pro — valida la parte "pro" de scenes.json (look, hud, cta y callouts / chip / num / emph por escena).
+// shorts-ia-pro — valida la parte "pro" de scenes.json (look, cta y callouts / chip / num / emph por escena).
 //   uso: node kit-pro/kit/check.ts videos/<tema>      (DESPUÉS de node core/scenes.ts, que pone los tiempos)
 // Revisa que cada referencia de tiempo exista, que nada quede fuera de la zona segura y que el video tenga sus piezas de retención.
 import fs from 'node:fs';
@@ -39,20 +39,10 @@ for (const s of S) {
   if (s.num) { when(s.num.at, s, `${s.id}.num`); if (typeof s.num.to !== 'number') err.push(`${s.id}.num: "to" debe ser un número`); }
   if (s.highlight && E.look && !s.emph && !(s.title || '').toLowerCase().includes(String(s.highlight).toLowerCase())) warn.push(`${s.id}: highlight "${s.highlight}" no está en el título`);
 }
-const huds = [].concat(E.hud || []) as any[];
-for (const [i, h] of huds.entries()) {
-  const w = `hud[${i}]`;
-  if (!['counter', 'timer', 'checklist', 'steps'].includes(h.kind)) err.push(`${w}: kind "${h.kind}" no existe (counter, timer, checklist, steps)`);
-  when(h.from, null, w + '.from'); when(h.to, null, w + '.to');
-  for (const c of h.changes || []) when(c.at, null, w + '.changes');
-  for (const c of h.checks || []) if (c != null) when(c, null, w + '.checks');
-  if ((h.kind === 'checklist' || h.kind === 'steps') && !(h.items || []).length) err.push(`${w}: falta "items"`);
-  if (h.kind === 'steps' && (h.items || []).some((x: any) => String(x).length > 2)) warn.push(`${w}: "steps" es para letras o números cortos (E, F, M… o 1, 2, 3); para palabras usa "checklist"`);
-}
+if (E.hud) warn.push('"hud": el kit ya no pone marcadores fijos y no lo dibuja; quítalo de scenes.json');
 if (E.cta) when((E.cta as any).at, null, 'cta');
 // las piezas de retención que tienen TODOS los videos de referencia
 if (E.look) {
-  if (!huds.length) warn.push('sin "hud": los videos de referencia mantienen un marcador fijo (contador, timer, checklist o pasos). ¿Hay algo que se pueda contar?');
   if (!E.cta) warn.push('sin "cta": los videos de referencia cierran con "Envíaselo a…" o "Comenta…"');
   const W = (() => { try { const j = JSON.parse(fs.readFileSync(path.join(dir, 'words.json'), 'utf8')); return j.words || j; } catch { return [] as { t0: number }[]; } })();
   const bigAt = [].concat((E as any).big || []).map((b: any) => W[[].concat(b.w)[0]]?.t0).filter((t: any) => t != null) as number[];
@@ -61,4 +51,4 @@ if (E.look) {
 }
 for (const w of warn) console.log('  aviso ', w);
 if (err.length) { for (const e of err) console.log('  ERROR ', e); process.exit(1); }
-console.log(`kit ok: ${S.length} escenas, ${huds.length} marcador(es), ${S.reduce((n, s) => n + (s.callouts || []).length, 0)} etiquetas${E.cta ? ', cierre' : ''}`);
+console.log(`kit ok: ${S.length} escenas, ${S.reduce((n, s) => n + (s.callouts || []).length, 0)} etiquetas${E.cta ? ', cierre' : ''}`);

@@ -39,7 +39,6 @@ Naranja = acero / peso. Cian = agua / empuje. Blanco que brilla = aire. Anillo e
 Tempo 88, tonalidad E. Curva: intriga (gancho) → tensión (la bola se hunde) → épico (×8) → asombro (la caja flota) → intriga (Arquímedes) → calma (la explicación) → asombro (aire) → épico (200.000 t) → oscuro (se hunde) → triunfal (cierre).
 
 ## Capa pro
-- `hud` counter **"¿FLOTA?"**: — → NO (bola) → SÍ (caja) → SÍ (barco) → NO (se llena).
 - Números: ×8 (balanza), 2.000 años (Arquímedes), 200.000 t (portacontenedores).
 - Etiquetas: "ACERO", "AGUA APARTADA", "EMPUJE", "AIRE".
 - Sellos: "Mismo acero, otra forma", "Empuje = agua apartada", "Casi todo es aire".

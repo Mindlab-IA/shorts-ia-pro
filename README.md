@@ -13,7 +13,6 @@ Las mejoras salen de estudiar 10 videos de referencia propios, fotograma a fotog
 | Motor original | Con shorts-ia-pro |
 |---|---|
 | Título fijo arriba por escena | **Subtítulos karaoke** palabra por palabra, con la palabra clave en una caja de selección |
-| Sin marcador | **Marcador fijo (HUD):** contador, cronómetro, checklist o pasos que siguen el hilo del video |
 | Datos solo en escenas `stat` | **Etiquetas rojas** con flecha, **cifras que cuentan** y **píldoras**: un dato por idea |
 | Cierre sin llamada | **CTA** final ("Envíaselo a…") |
 | Cortes entre escenas | **La cámara es la transición**: viaja entre ideas |
@@ -82,7 +81,7 @@ shorts-ia-pro/
 │   ├── check.ts           valida la capa pro de un video
 │   ├── corrige.ts         corrige la transcripción con el guion
 │   ├── voz-windows.ps1    voz del sistema desde guion.txt
-│   └── overlay/           subtítulos, etiquetas, HUD, CTA (JS + CSS + fuente)
+│   └── overlay/           subtítulos, etiquetas, CTA (JS + CSS + fuente)
 ├── ejemplos/
 │   ├── cafe-2d/           video completo de ejemplo 2D (guion, plan, mundo, escenas, storyboard)
 │   ├── manana-25d/        video completo de ejemplo 2.5D (personaje ilustrado, yo del futuro, escenario)

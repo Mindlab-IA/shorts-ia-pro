@@ -11,33 +11,6 @@
   "hl": "select",
   "accent": "#4da3ff"
  },
- "hud": {
-  "kind": "counter",
-  "label": "SUEÑO QUE NOTAS",
-  "icon": "😴",
-  "start": "0 %",
-  "from": "adeno",
-  "to": "mitad",
-  "color": "pink",
-  "changes": [
-   {
-    "at": "adeno.adeno",
-    "value": "30 %"
-   },
-   {
-    "at": "mas.mas",
-    "value": "60 %"
-   },
-   {
-    "at": "mas.sueno",
-    "value": "100 %"
-   },
-   {
-    "at": "bloquea.bloquea",
-    "value": "0 %"
-   }
-  ]
- },
  "cta": {
   "text": "Envíaselo a quien toma café de noche",
   "at": "cta.envia"
@@ -188,7 +161,7 @@
    "emph": [
     "cansancio"
    ],
-   "visual": "la adenosina sigue flotando y brilla (el cansancio sigue ahí); el marcador ya dice 0 %",
+   "visual": "la adenosina sigue flotando y brilla (el cansancio sigue ahí)",
    "chip": {
     "text": "No lo nota",
     "at": "nota",

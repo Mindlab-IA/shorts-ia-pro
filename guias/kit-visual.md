@@ -1,4 +1,4 @@
-# La capa pro: subtítulos, etiquetas, marcadores y cierre
+# La capa pro: subtítulos, etiquetas, cifras y cierre
 
 `kit/overlay/` dibuja ENCIMA de cualquier estilo (2D, 2.5D, 3D) el lenguaje gráfico de los videos de referencia. Todo se controla desde `videos/<tema>/scenes.json` con campos extra que el motor ignora y la capa lee. Se enciende con `"look"`; sin `"look"` el video se ve como el motor original.
 
@@ -10,7 +10,7 @@ node kit-pro/kit/check.ts videos/<tema>
 ## Tiempos: cómo decir "cuándo"
 Todos los campos `at`, `until`, `from`, `to`, `changes[].at` y `checks[]` aceptan:
 - `"idDeTecla"` → una tecla (`keys`) de la MISMA escena (lo normal dentro de `callouts`, `chip`, `num`);
-- `"escena.tecla"` → una tecla de otra escena (lo normal en `hud` y `cta`);
+- `"escena.tecla"` → una tecla de otra escena (lo normal en `cta`);
 - `"escena"` → el inicio de esa escena;
 - un número → segundos absolutos del video; `"end"` → el final.
 
@@ -65,20 +65,6 @@ Lista de palabras extra a marcar en esa escena: `"emph": ["cafeína"]`.
 
 ## Nivel video
 
-### `hud` — el marcador fijo (uno o una lista)
-```json
-"hud": { "kind": "counter", "label": "MIRADAS", "icon": "👁", "start": "0", "from": "hook", "to": "end", "color": "pink",
-         "changes": [ { "at": "fiesta.mira", "value": "6" }, { "at": "fin.solo", "value": "0" } ] }
-```
-| `kind` | se ve como | campos |
-|---|---|---|
-| `counter` | píldora arriba a la izquierda "👁 MIRADAS 6" (videos 3, 9) | `label`, `icon`, `start`, `changes[{at, value}]`, `color`, `x`, `y` |
-| `timer` | cronómetro abajo "⏱ TIEMPO 0:58" (video 10) | `label`, `start` (s), `rate` (−1 = cuenta atrás), `warn` (s, se pone amarillo), `stopAt`, `y` |
-| `checklist` | rejilla 2 × 2 "1 CINTURÓN ✓" (video 10) | `items[]`, `checks[]` (cuándo se marca cada uno), `y` |
-| `steps` | fila de círculos "E F M A M J…" (video 9) | `items[]`, `checks[]`, `y` |
-
-`from` / `to`: cuándo aparece y desaparece (por defecto, todo el video). Puedes poner varios: `"hud": [ {...}, {...} ]`.
-
 ### `cta` — el cierre
 ```json
 "cta": { "text": "Envíaselo a quien…", "icon": "send", "at": "cierre.envia" }
@@ -86,13 +72,13 @@ Lista de palabras extra a marcar en esa escena: `"emph": ["cafeína"]`.
 `icon`: `send` ➤, `comment` 💬, `follow` ＋, `save` 🔖 o cualquier emoji. Por defecto aparece 3 s antes del final. `html` permite resaltar: `"html": "Comenta <b>IA</b> y te lo mando"`.
 
 ## Ejemplo completo
-`ejemplos/cafe-2d/scenes.json` usa todo menos `timer`, `checklist` y `steps`; `ejemplos/manana-25d/scenes.json` usa dos marcadores a la vez (`counter` arriba y `timer` abajo).
+`ejemplos/cafe-2d/scenes.json` usa casi todas las piezas.
 
 ## Cómo funciona por dentro (para Claude)
 `kit/install.ts` añade una línea a `styles/flat2d/adapter.ts` y `styles/3d/adapter.ts` (2.5D usa el de 3D): después de escribir `project/index.html` llama a `kitInject(PROJ)`, que copia `overlay.js`, `overlay.css` y la fuente Montserrat al proyecto y los enlaza. `overlay.js` corre después de que el motor registró `window.__timelines.main` y le añade sus animaciones al MISMO timeline de GSAP (tiempos absolutos), así que HyperFrames lo captura fotograma a fotograma igual que el resto. Oculta `.label`, `.title` y `.card` del motor, pero deja el HTML propio de cada escena (`w.titles`). Para cambiar el diseño: `kit/overlay/overlay.css`.
 
 ## Palabras grandes (`big`)
-En `scenes.json`, al nivel de `look` y `hud`:
+En `scenes.json`, al nivel de `look`:
 
 ```json
 "big": [

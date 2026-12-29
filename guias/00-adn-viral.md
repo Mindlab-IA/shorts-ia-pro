@@ -26,14 +26,14 @@ Claude lee esto ANTES de diseñar cualquier video, sea 2D, 2.5D o 3D. Sale de an
 | 18 diez errores | 2D | 97 s | escena nueva cada 4-5 s | gancho que adelanta el punto 6, número fijo en la esquina, un chiste visual y un color por punto |
 | 19 test de celos | 2D | 141 s | escena nueva cada 6-8 s | test para jugar, criatura que crece, reloj de 3 s y resultados que se actúan |
 
-Conclusión de los primeros 10: **cortan poco** (la cámara viaja de una idea a la siguiente) y **siempre hay un marcador fijo** que da una razón para seguir mirando.
+Conclusión de los primeros 10: **cortan poco** (la cámara viaja de una idea a la siguiente). Varios llevan un marcador fijo en una esquina: **eso no se copia** (regla 2).
 
 ## Las 9 reglas
 
 1. **Subtítulo karaoke arriba, palabra por palabra.** Bloques de 2-5 palabras (máx. 2 líneas) centrados arriba (y ≈ 300-460 de 1920). Lo que ya se dijo en blanco; lo que falta, en gris transparente. Una o dos palabras clave por escena se "seleccionan" justo cuando se dicen (caja azul marino con borde azul y dos puntitos, como texto seleccionado en un editor; o caja amarilla en estilos claros). Lo hace la capa `kit/overlay` sola: solo eliges las palabras (`highlight` y `emph`).
-2. **Un marcador fijo toda la pieza (HUD), si aporta.** Si el contador no cuenta algo que la persona quiera seguir, mejor no ponerlo (las personas a veces lo piden quitar). Contador ("MIRADAS 6"), cronómetro ("0:58"), checklist ("1 CINTURÓN ✓ 2 VENTANILLA…"), fila de pasos (meses E-F-M-A…), saldo ("MI CUENTA $300"). Cambia en los momentos clave y da un "¿y ahora qué?". Busca SIEMPRE qué se puede contar en la historia.
+2. **Nada fijo encima del video.** Ningún cuadrito con una frase, contador, cronómetro o lista que se quede en una esquina durante la pieza: estorba a la animación. Lo que haya que contar se ve dentro del dibujo o con una cifra que sale en su momento y se va. Las palabras grandes (`big`) que salen con su frase y se van sí se usan.
 3. **Un dato en pantalla en casi cada idea.** Etiqueta con barra roja que señala algo ("Dundee, Escocia · 1995"), sello inferior ("YA LO HA ELEGIDO OTRA"), número grande que cuenta ("1.000 copias", "×100", "$1.000.000.000"), calendario, reloj, termómetro, anillo de porcentaje. Las cifras **cuentan** hasta su valor; no aparecen de golpe.
-4. **La cámara es la transición.** Una escena nueva es una idea nueva, no un plano nuevo. Viajes de 0,6-1,3 s con easing (acercar, alejar para revelar, seguir al objeto, pasar a través de algo). Corte duro solo en saltos grandes (otro lugar/época) o en un golpe. Meta: ≤ 1 corte cada 6 s; los mejores tienen 0.
+4. **La cámara es la transición.** Una escena nueva es una idea nueva, no un plano nuevo. Viajes de 0,6-1,3 s con easing (acercar, alejar para revelar, seguir al objeto, pasar a través de algo). Corte duro solo en saltos grandes (otro lugar/época) o en un golpe. Meta: ≤ 1 corte cada 6 s; los mejores tienen 0. El fondo del lugar llena todo el cuadro en cualquier toma, también al alejarse en el cierre y en los latigazos: nunca se ve negro ni vacío.
 5. **Nada quieto.** Todo plano "respira": empuje lento de cámara, partículas, brillos que laten, luces de ambiente. Más de 1 s quieto se lee como congelado.
 6. **Un ancla.** El mismo personaje, objeto o lugar está presente casi todo el video (la familia en el sofá, el coche, la calle, el globo). Cambian los datos a su alrededor.
 7. **Color libre y luz con intención.** No hay colores fijos y ninguno está prohibido: la paleta y la luz salen de la historia (lugar, hora, clima, época, emoción) y cambian con cada lugar. La noche, el fondo oscuro y el foco de teatro, solo si la historia los pide. El sujeto siempre se separa del fondo y el texto se lee.
@@ -144,7 +144,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Subtítulo distinto:** letra gruesa con contorno y sin caja, a tres cuartos de la altura; la palabra que se dice cambia de color (11). Es otra opción además del subtítulo de arriba.
 - **Las palabras son cosas:** letras gordas que salen de la boca, tapan, se amontonan y se caen al piso (18).
 - **La misma señal en cada punto:** un objeto con el número entra colgando y anuncia el siguiente, así siempre se sabe en cuál va (13).
-- **Número siempre a la vista:** una ficha redonda en la esquina dice en qué punto va y cambia con cada uno (18).
+- **Número de cada punto:** en una lista, el número entra grande con su punto y se va; no se queda fijo en una esquina (18).
 - **Barra de avance:** puntitos que se llenan de verde a rojo y una línea fina arriba dicen cuánto falta (19).
 - **Un lugar que guía la lista:** los puntos viven como objetos numerados en un mismo camino; el video empieza ahí, sale a un mundo distinto por punto y regresa al final (13).
 
@@ -193,7 +193,7 @@ Lo que más cambia un video es cómo se cuenta, no solo cómo se ve. Escoge la f
 - 2.5D → `guias/estilo-2.5d.md`
 - 3D → `guias/estilo-3d.md`
 - Videos que explican o enseñan (pasos, tutoriales, cómo funciona), en cualquier formato → `guias/estilo-explicativo.md`: fondo claro neutro, interfaces dibujadas, títulos de paso numerados
-- La capa de subtítulos, etiquetas y marcadores (común a los tres) → `guias/kit-visual.md`
+- La capa de subtítulos, etiquetas y cierre (común a los tres) → `guias/kit-visual.md`
 
 ## Reglas fijas de Mindlab IA (para 2D, 2.5D y 3D)
 Salen de revisar videos hechos con este kit. Se suman a las 9 reglas y valen para los tres formatos.

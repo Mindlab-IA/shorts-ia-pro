@@ -11,44 +11,6 @@
   "hl": "select",
   "accent": "#4da3ff"
  },
- "hud": [
-  {
-   "kind": "counter",
-   "label": "PARA MAÑANA",
-   "icon": "📄",
-   "start": "0",
-   "from": "hook",
-   "to": "end",
-   "color": "orange",
-   "changes": [
-    {
-     "at": "hook.manana",
-     "value": "1"
-    },
-    {
-     "at": "celular.celular",
-     "value": "2"
-    },
-    {
-     "at": "deja.deja",
-     "value": "3"
-    },
-    {
-     "at": "zeig.empuja",
-     "value": "0"
-    }
-   ]
-  },
-  {
-   "kind": "timer",
-   "label": "SOLO 2 MIN",
-   "start": 120,
-   "rate": -1,
-   "from": "truco.empieza",
-   "to": "end",
-   "y": 1530
-  }
- ],
  "cta": {
   "text": "Envíaselo a quien dice «mañana lo hago»",
   "at": "cta.envia"

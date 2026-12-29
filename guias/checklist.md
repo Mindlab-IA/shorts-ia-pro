@@ -22,7 +22,7 @@ Repásalo con el `storyboard.png` delante (y la vista previa) antes de dar un vi
 ## Las 9 reglas del ADN
 
 - [ ] **Subtítulos karaoke** arriba, legibles en todos los paneles; la palabra clave de cada escena con su caja.
-- [ ] **Marcador fijo** (`hud`) que sigue el hilo y cambia cuando la historia avanza.
+- [ ] **Nada fijo encima del video:** ningún cuadrito con una frase, contador o cronómetro se queda en una esquina. Las palabras grandes salen con su frase y se van.
 - [ ] **Un dato por idea:** cada escena tiene etiqueta, cifra o píldora (o una buena razón para no tenerla).
 - [ ] **La cámara es la transición:** entre ideas la cámara viaja; no hay cortes secos sin motivo.
 - [ ] **Nada quieto:** en todos los paneles algo se mueve (cámara lenta, ambiente, partículas).
@@ -39,7 +39,7 @@ Repásalo con el `storyboard.png` delante (y la vista previa) antes de dar un vi
 - [ ] Los subtítulos y las palabras grandes no tapan caras, personajes, cifras, etiquetas ni el objeto que se está mostrando; las etiquetas no se tapan entre sí.
 - [ ] Aire arriba: en cada plano la franja y ≈ 250-560 queda libre para el texto (en primeros planos, aleja la cámara antes que subir el texto).
 - [ ] Revisa capturas cada 2-3 s de la vista previa (no solo el storyboard): ahí se ven los choques de texto con personajes y los textos que se cortan por los lados.
-- [ ] El marcador fijo no choca con nada del mundo.
+- [ ] **Cuadro lleno:** el fondo del lugar llega a las cuatro orillas en todas las tomas, sin partes negras o vacías. Mira el cierre completo (cuando la cámara se aleja para la tarjeta del perfil), detrás del subtítulo, y el cuadro antes, a la mitad y después de cada latigazo o cambio de toma.
 - [ ] Ningún personaje, logotipo o marca real (ni "parecido").
 
 ## Sonido

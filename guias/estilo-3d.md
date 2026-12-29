@@ -40,7 +40,7 @@ Léelo junto con `styles/3d/USAGE.md` (la técnica: Three.js + HyperFrames), `st
 
 ## La capa pro (encima de todo)
 - `"look": { "hl": "select" }`; en la piel minimalista `"hl": "box"`.
-- `hud`: `steps` o `counter` según la historia; en 3D funciona muy bien un `num` grande que cuenta en el inserto del dato.
+- En 3D funciona muy bien un `num` grande que cuenta en el inserto del dato.
 - `callouts` con `tone: "blue"` o `"white"` (estética de holograma) en vez del rojo.
 
 ## Errores típicos a evitar
@@ -62,8 +62,16 @@ Hazlo en tu función de cámara (`xxPlace`) para que valga en todo el video. Los
 ## El 9:16 es estrecho
 En vertical se ve a lo ancho poco más de la mitad que a lo alto: con `fov` 42 a 8 m caben unos ±1,8 m a cada lado. Junta las piezas de cada set en unos 3,5 m de ancho y sube o aleja la cámara.
 
+## El cuadro siempre lleno (cierre y latigazos)
+Nunca se ve negro ni vacío en ninguna orilla. Pasa sobre todo cuando la cámara se aleja o sube en el cierre para que quepa la tarjeta del perfil.
+- **Construye el lugar para su toma más abierta.** Pared, cielo y suelo siguen más allá del cuadro por arriba, por abajo y por los lados (al menos un 20 % de más). Si la toma del cierre mira más alto, la pared sube más o el set lleva techo o cielo.
+- **El color de fondo de la escena es el del lugar** (la pared, el cielo), nunca negro ni casi negro, por si queda una rendija. Si cambia el lugar, cambia con él.
+- **Si aun así no cabe,** no te alejes más: acomoda la tarjeta y a los personajes dentro del set.
+- **Latigazos entre sets:** la cámara no cruza el hueco entre un set y otro. Hazlo en dos mitades: gira dentro del primero, salta en el punto más rápido y termina de girar ya dentro del segundo.
+- **Compruébalo** con capturas del cierre completo y del cuadro justo antes, a la mitad y justo después de cada latigazo. Solo vale un fondo oscuro si es un lugar de la historia (la noche, el espacio).
+
 ## Escenarios en acción (ideas que funcionan)
-- **Varios sets en el mismo mundo**, separados 30 m en X (el cuarto, el día, la casa del amigo): la cámara "salta" con un latigazo de 0,4-0,6 s y un poco de giro (`roll`); el desenfoque del viaje esconde el salto.
+- **Varios sets en el mismo mundo**, separados 30 m en X (el cuarto, el día, la casa del amigo): la cámara "salta" con un latigazo de 0,4-0,6 s y un poco de giro (`roll`), sin cruzar el hueco entre ellos (ver «El cuadro siempre lleno»).
 - **Dioramas** para listas: una plataforma por elemento, en fila; cada uno aparece con rebote cuando se nombra y la cámara pasa al siguiente en 0,35 s.
 - **Personaje que se acuesta/levanta**: rota todo el grupo del personaje en X (−90° = acostado boca arriba) desde la cadera y anima ese giro; una manta que se aplana al sentarse.
 - **Ventana que cambia del día a la noche**: un plano con el cielo de día delante del de noche y su opacidad animada; un reloj de pared cuyas manecillas giran rápido marca el paso del tiempo.

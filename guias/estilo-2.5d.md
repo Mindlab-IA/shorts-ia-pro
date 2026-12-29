@@ -66,7 +66,6 @@ Sigue `styles/2.5d_cartoon/CAMERA.md`: una sola función `cam(t)` para todo el v
 ## La capa pro (encima de todo)
 - `"look": { "hl": "select" }` (caja azul marino con borde azul: videos 1, 2, 4) o `"pill"` en escenarios de colores claros (video 3).
 - `callouts` encima de los personajes con `tone: "red"` (nombre + subtítulo pequeño: "Sam Houser · hermano").
-- `hud` `counter` arriba a la izquierda para lo que se acumula ("MIRADAS 2 → 6 → 0").
 - `num` para porcentajes y cifras ("7 de cada 10", "20.000 personas").
 
 ## Errores típicos a evitar
@@ -80,6 +79,14 @@ Los subtítulos y las palabras grandes ocupan y ≈ 250-560. Encuadra para que l
 
 ## El 9:16 es estrecho
 En vertical la cámara ve a lo ancho poco más de la mitad de lo que ve a lo alto: con `fov` 40 a 8 m de distancia caben unos ±1,7 m a cada lado. Junta las piezas de un set (dos carriles, cuatro puertas, una cocina) en unos 3,5 m de ancho y aléjate o súbete, en vez de repartirlas como en un plano horizontal. Si una pieza no sale en la prueba del mundo, casi siempre es eso.
+
+## El cuadro siempre lleno (cierre y latigazos)
+Nunca se ve negro ni vacío en ninguna orilla. Pasa sobre todo cuando la cámara se aleja o sube en el cierre para que quepa la tarjeta del perfil.
+- **Construye el lugar para su toma más abierta.** Pared, cielo y suelo siguen más allá del cuadro por arriba, por abajo y por los lados (al menos un 20 % de más). Si la toma del cierre mira más alto, la pared sube más o el set lleva techo o cielo.
+- **El color de fondo de la escena es el del lugar** (la pared, el cielo), nunca negro ni casi negro, por si queda una rendija. Si cambia el lugar, cambia con él.
+- **Si aun así no cabe,** no te alejes más: acomoda la tarjeta y a los personajes dentro del set.
+- **Latigazos entre sets:** la cámara no cruza el hueco entre un set y otro. Hazlo en dos mitades: gira dentro del primero, salta en el punto más rápido y termina de girar ya dentro del segundo.
+- **Compruébalo** con capturas del cierre completo y del cuadro justo antes, a la mitad y justo después de cada latigazo. Solo vale un fondo oscuro si es un lugar de la historia (la noche, el espacio).
 
 ## Escenarios en acción
 - Más de un set: si la frase habla de otro lugar (el amigo, el trabajo, la calle), constrúyelo a unos metros del principal y viaja con un latigazo de cámara.

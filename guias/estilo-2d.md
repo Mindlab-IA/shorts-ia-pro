@@ -10,7 +10,7 @@ Léelo junto con `styles/flat2d/USAGE.md` (la técnica del motor: SVG + GSAP) y 
 | plano, sin degradados, sin contornos | **ilustración vectorial con volumen**: degradados suaves, sombras de un tono, brillos (glow) y contornos de neón |
 | fondo de color liso | **escenario nocturno con profundidad**: cielo en degradado, luna/sol enorme con halo, capas a distintas distancias (parallax) |
 | una composición por escena, corte en cada escena | **una sola cámara que viaja** por un mundo más grande que la pantalla (la calle de los dividendos avanza; el coche se hunde): 0 cortes |
-| título fijo arriba + tarjeta | subtítulo karaoke + **marcador fijo** (MI CUENTA $300 / cronómetro 0:58) + sellos y etiquetas de neón |
+| título fijo arriba + tarjeta | subtítulo karaoke + sellos y etiquetas de neón |
 
 La regla técnica del motor sigue igual (todo en el timeline, sin `Math.random`, sin relojes, zona segura x 80–1000 / y 160–1600). Lo que cambia es la dirección de arte. **En este repo los degradados, los filtros de brillo (`feGaussianBlur`) y los contornos SÍ están permitidos**: son la firma del estilo.
 
@@ -65,7 +65,6 @@ Fachadas con letrero luminoso (texto genérico o icono, **nunca un logotipo real
 ## La capa pro (encima de todo)
 En `scenes.json` (detalle en `guias/kit-visual.md`):
 - `"look": { "hl": "pill" }` si el fondo es claro, `"select"` si es noche (lo normal).
-- `hud`: `counter` (saldo, miradas), `timer` (cuenta atrás), `checklist` (pasos 1-4) o `steps` (meses E-F-M…).
 - `callouts` y `chip` con `tone` de neón (`green`, `gold`, `red`) y `"glow": true` en los sellos.
 
 ## Errores típicos a evitar
@@ -76,6 +75,14 @@ En `scenes.json` (detalle en `guias/kit-visual.md`):
 
 ## Encuadre con aire arriba (que el texto no tape)
 Los subtítulos y las palabras grandes ocupan y ≈ 250-560 del lienzo 1080×1920. Coloca personajes, tarjetas y cifras por debajo de y ≈ 600 (o arriba de 1600 nada). Si una escena necesita un dato arriba, usa `big` o `num` en vez de dibujarlo debajo del subtítulo.
+
+## El cuadro siempre lleno (cierre y cambios de toma)
+Nunca se ve negro ni vacío en ninguna orilla. Pasa sobre todo cuando la cámara se aleja en el cierre para que quepa la tarjeta del perfil.
+- **Dibuja el fondo para la toma más abierta.** Con la cámara a escala `s`, se ven 1080/`s` × 1920/`s` del dibujo: cada fondo mide eso, más un 20 % de margen y lo que se mueva por el paralaje.
+- **El color de fondo de la escena es el del lugar,** nunca negro ni casi negro, por si queda una rendija.
+- **Si aun así no cabe,** no te alejes más: acomoda la tarjeta y a los personajes dentro del dibujo.
+- **Barridos y latigazos:** el fondo del lugar nuevo ya cubre el cuadro cuando el anterior sale; entre los dos no queda hueco. Con giro de cámara, deja más margen para las esquinas.
+- **Compruébalo** con capturas del cierre completo y del cuadro justo antes, a la mitad y justo después de cada cambio. Solo vale un fondo oscuro si es un lugar de la historia (la noche, el espacio).
 
 ## Escenarios en acción
 - Cambia de fondo/escenario cuando la frase cambia de lugar o de momento (día/noche, casa/oficina), con un barrido o un zoom de 0,3-0,6 s.
