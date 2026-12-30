@@ -19,6 +19,7 @@ Claude los mira antes de diseñar cada video (lo pide `CLAUDE.md`) para clavar e
 | `Ejemplo19_sheet1.jpg` y `Ejemplo19_movimientos.jpg` (6 momentos de cerca) | 2D | Test para que la gente juegue: opciones con reloj, una emoción hecha criatura que va creciendo y resultados con escena propia |
 | `Ejemplo20_sheet1.jpg` y `Ejemplo20_movimientos.jpg` (6 momentos de cerca) | 2.5D | Plano técnico: puras líneas sobre cuadrícula, ver el recorrido por dentro, tachar la creencia, una multitud que se pinta según el dato y una lupa que abre otro mundo. Se borró el nombre de la cuenta |
 | `Ejemplo21_sheet1.jpg` y `Ejemplo21_movimientos.jpg` (6 momentos de cerca) | 2D | Fondo claro, una gráfica que se recorre como camino, relojes acelerados y dos personajes que se comparan haciendo lo mismo. Se recortó la franja de arriba: su etiqueta fija no se copia |
+| `Ejemplo22_sheet1.jpg` y `Ejemplo22_movimientos.jpg` (6 momentos de cerca) | 3D | Un solo lugar que nunca se detiene, acercamientos por grados, un objeto que actúa por la persona, luz en la zona clave y quitar una pieza para entender para qué sirve |
 | `Ejemplo6_movimientos.jpg` (6 momentos de cerca del ejemplo 6) | 3D | Lo invisible se vuelve visible, la cámara persigue al sujeto y se mete en otra escala sin corte |
 
 Son referencias **solo de estilo**: nunca copies su historia, personajes, escenas ni frases. Sirven para aprender a animar **cualquier tema**, no solo el del ejemplo. Lo aprendido está en `guias/00-adn-viral.md`, «Datos de animación de los ejemplos añadidos».
@@ -28,7 +29,7 @@ Son referencias **solo de estilo**: nunca copies su historia, personajes, escena
 Pon el video en esta carpeta (los `.mp4` no se suben, solo su hoja) y crea su hoja con ffmpeg: 4×4 fotogramas, uno cada 2 segundos.
 
 ```powershell
-ffmpeg -i Ejemplo22.mp4 -vf "fps=1/2,scale=270:-1,tile=4x4" -frames:v 1 Ejemplo22_sheet1.jpg
+ffmpeg -i Ejemplo23.mp4 -vf "fps=1/2,scale=270:-1,tile=4x4" -frames:v 1 Ejemplo23_sheet1.jpg
 ```
 
 O pídeselo a Claude: "añade este video a mis referencias".
