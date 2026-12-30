@@ -54,6 +54,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Algo de diario, visto de muy cerca:** abre pegado a una cosa que todos han usado y nadie ha mirado bien, ya en movimiento, mientras la voz pregunta por ella (22).
 - **Una molestia que todos conocen:** abre con algo que ya hizo enojar a quien mira, enorme y en movimiento, y la pregunta pone en palabras lo que siempre se preguntó (23).
 - **Una señal que todavía no se entiende:** abre pegado a una marca de color que crece; la cámara se aleja y entonces se ve dónde está y a quién le pasa (24).
+- **Una afirmación absurda sobre algo tuyo:** la primera frase dice algo exagerado de lo que quien mira tiene en casa, y la escena lo actúa en serio; el resto del video explica por qué tiene sentido (25).
 
 ### Cámara
 - **Una sola toma con mucha vida:** la cámara se acerca para enseñar un detalle, se aleja para revelar que hay más, y sube o baja para mostrar algo que entra (12).
@@ -71,6 +72,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Subir para ver el patrón:** de cerca se ve a uno solo; la cámara sube y, desde arriba, se entiende el dibujo que hacen todos juntos (23).
 - **Todo visto desde el techo:** la escena completa se ve desde arriba, como un plano; cualquier cambio de postura o de lugar se entiende de un vistazo (24).
 - **Cambiar de ángulo para contestar:** desde arriba se ve qué pasa y de lado se ve por qué; el ángulo cambia justo cuando la voz empieza a explicar (24).
+- **Rodear hasta encontrarse con la mirada:** la cámara gira alrededor de la escena y termina frente a unos ojos grandes que miran directo; ahí se queda un momento (25).
 
 ### Cambios de escena
 - **Cambios de escena mezclados:** barrido lateral rápido, corte directo, acercamiento dentro de la escena y destello blanco para saltar en el tiempo; escena nueva cada 3 o 4 segundos (11).
@@ -106,6 +108,8 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **El culpable y tú:** quien causó el problema y quien lo sufre tienen cada uno un color fijo; así se les sigue entre muchos parecidos (23).
 - **Manos que entran a ayudar:** solo entran los brazos por una orilla; la manga y el guante dicen quién es, sin presentar a otro personaje (24).
 - **Quieto por fuera, movido por dentro:** si el personaje duerme o espera, se mueven la cámara, las marcas, la luz y el reloj, para que la escena no se sienta parada (24).
+- **Un gesto chiquito es el momento fuerte:** todo se queda quieto y solo se abre un ojo o se mueve una pata; por eso ese gesto se nota y da risa (25).
+- **Caras de papel doblado:** cuerpos en 3D de caras planas, con ojos, pestañas y boca dibujados encima; se ven sencillos y aun así tienen expresión (25).
 
 ### Color, luz y acabado
 - **Color por escena:** cada lugar tiene su paleta y su hora del día (11).
@@ -130,6 +134,8 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **El contacto se ilumina:** donde dos cosas se tocan aparece un brillo corto, y así se ve algo que en la vida real apenas se siente (22).
 - **Textura de papel:** grano suave sobre todo el dibujo, línea oscura gruesa y sombras planas; se siente ilustración de libro (24).
 - **Mancha de calor:** anillos de amarillo a rojo que crecen con el tiempo donde hay presión, dolor o problema, y se borran cuando llega el alivio (24).
+- **Ver como lo ve el otro:** cuando la voz explica lo que piensa o percibe alguien, todo el lugar cambia a otra paleta; al volver a la realidad regresan los colores (25).
+- **Amanecer en una toma:** la cámara se queda en la ventana, la luz pasa de azul a dorado en dos segundos y pinta todo el cuarto; sirve de pausa y de cambio de parte (25).
 
 ### Metáforas y cosas que actúan
 - **Primero la fábula, luego la vida real:** la primera mitad cuenta un cuento y la segunda repite lo mismo con personas; el color y una forma del cuento pasan al mundo real para que se entienda la relación (17).
@@ -160,6 +166,8 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Corte por capas:** una ventana redonda enseña el interior en capas de colores; se queda abierta y ahí mismo se ve cómo se aplastan, cambian de color o se rompen (24).
 - **La consecuencia en algo vivo:** junto al mecanismo hay algo que lo necesita, como una planta, y se va apagando; nadie tiene que decir que está mal (24).
 - **La señal que no llega:** la misma escena se repite con dos personas: en una la alarma brilla y reacciona, en la otra sale gris y no pasa nada (24).
+- **Tomar la exageración en serio:** los objetos de la escena siguen la idea absurda hasta el final, aparecen uno por uno y nadie los explica (25).
+- **La señal sale de quien la hace:** aros de luz nacen del cuerpo que ronronea, late o vibra, o llegan de fuera hasta la oreja que los oye; se ve de dónde viene el sonido (25).
 
 ### Datos, números y tiempo
 - **Datos dentro del dibujo:** una cuenta que crece, un calendario, un letrero, en vez de un marcador encima (11).
@@ -222,6 +230,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **La palabra para comentar:** sale en pantalla el comentario ya escrito, recibe su palomita y enseguida se ve lo que gana quien lo escribe (21).
 - **Dejar algo para la próxima vez:** la última frase habla del momento en que a quien mira le va a pasar eso, y se repite el gesto del inicio, ahora con otro significado (22).
 - **El responsable ni se entera:** un corte corto enseña al culpable muy tranquilo en otro lugar y regresa a quien carga con las consecuencias; hace gracia y dan ganas de mandarlo (23).
+- **Corto y con remate:** una sola idea en unos 20 segundos: afirmación, porqué y remate; la última palabra cae junto con el efecto más grande y ahí termina (25).
 
 ### Formas de contar
 Lo que más cambia un video es cómo se cuenta, no solo cómo se ve. Escoge la forma que mejor le quede al tema y varía de un video a otro. Si el usuario pide una, gana esa.
