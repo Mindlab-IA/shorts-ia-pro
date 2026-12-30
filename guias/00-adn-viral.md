@@ -55,6 +55,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Una molestia que todos conocen:** abre con algo que ya hizo enojar a quien mira, enorme y en movimiento, y la pregunta pone en palabras lo que siempre se preguntó (23).
 - **Una señal que todavía no se entiende:** abre pegado a una marca de color que crece; la cámara se aleja y entonces se ve dónde está y a quién le pasa (24).
 - **Una afirmación absurda sobre algo tuyo:** la primera frase dice algo exagerado de lo que quien mira tiene en casa, y la escena lo actúa en serio; el resto del video explica por qué tiene sentido (25).
+- **Una silueta vacía que se llena:** el contorno punteado de una persona se va llenando de piezas de colores detrás de ella; se entiende que algo la conoce antes de terminar la frase (27).
 
 ### Cámara
 - **Una sola toma con mucha vida:** la cámara se acerca para enseñar un detalle, se aleja para revelar que hay más, y sube o baja para mostrar algo que entra (12).
@@ -86,6 +87,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Lupa que abre otro mundo:** una lupa se detiene en un detalle, de ella sale un círculo con lo mismo ampliado y ese círculo crece hasta llenar la pantalla (20).
 - **El lugar se redibuja:** el personaje se queda en su sitio y a su alrededor se borra un lugar y aparece otro, sin cortar (20).
 - **Mirar al cielo para cambiar de hora:** la cámara sube al cielo, los minutos corren hacia atrás, cambia la luz y al bajar ya es otro momento en el mismo lugar (23).
+- **El objeto pasa a la escena siguiente:** lo que acaba de salir en grande aparece después en chiquito dentro de una pantalla o un papel; así se siente la misma historia (27).
 
 ### Personajes y actuación
 - **Reparto variado (opcional):** si la historia tiene muchos personajes con nombre u oficio, cada uno se reconoce por silueta, ropa, edad, tamaño y actitud, con la misma mano de dibujo (11).
@@ -113,6 +115,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Lo de adentro del cuerpo tiene cara:** un órgano o una sustancia es un personaje sencillo con su color, su nombre abajo y su propio humor; así se entienden palabras difíciles (26).
 - **El aguafiestas:** cuando algo se acaba, entra un personaje serio con un letrero, se apagan las luces y los demás cambian de cara (26).
 - **La misma persona, cada vez peor:** se repite la pose en el mismo cuarto y en cada ronda cambian la cara, los hombros y el cansancio; el desgaste se ve sin explicarlo (26).
+- **Verse en el espejo:** el personaje sale de espaldas y su reflejo trae algo que él no lleva; sirve para hablar de engaños, dudas o de lo que uno no quiere ver (27).
 
 ### Color, luz y acabado
 - **Color por escena:** cada lugar tiene su paleta y su hora del día (11).
@@ -140,6 +143,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Ver como lo ve el otro:** cuando la voz explica lo que piensa o percibe alguien, todo el lugar cambia a otra paleta; al volver a la realidad regresan los colores (25).
 - **Amanecer en una toma:** la cámara se queda en la ventana, la luz pasa de azul a dorado en dos segundos y pinta todo el cuarto; sirve de pausa y de cambio de parte (25).
 - **De la fiesta al silencio:** luces de colores, confeti y movimiento, y de golpe un fondo liso con todo quieto; el contraste marca el cambio de la historia (26).
+- **Partículas y halo:** puntitos que flotan despacio y un círculo de luz suave detrás de lo importante dan vida a un fondo liso (27).
 
 ### Metáforas y cosas que actúan
 - **Primero la fábula, luego la vida real:** la primera mitad cuenta un cuento y la segunda repite lo mismo con personas; el color y una forma del cuento pasan al mundo real para que se entienda la relación (17).
@@ -175,6 +179,10 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Tema delicado, contado con cosas:** lo íntimo o incómodo se explica con baterías, tanques, gomas de borrar o fiestas; nunca se enseña, y así da risa y se puede compartir (26).
 - **La queja va subiendo:** el globo de voz crece con cada repetición, de «¡ay!» a «¡AAAY!», junto con el color y el tamaño de quien se queja (26).
 - **La consecuencia exagerada:** el cansancio termina en yeso, receta y reposo; un trámite serio para algo chistoso (26).
+- **Compuerta que se abre:** todo lo guardado se junta sobre una tapa y cae de golpe; para hablar de soltar, confesar o perder (27).
+- **Puntos que se conectan:** luces sueltas se unen con líneas hasta formar un dibujo; para hablar de patrones, ideas o de entender algo (27).
+- **Nudo que se endereza:** una maraña sobre la cabeza se vuelve una línea tranquila mientras la cara pasa de preocupada a contenta (27).
+- **Dos futuros:** primero se pintan dos cuadros en blanco y luego la pantalla se parte: lluvia y gris de un lado, sol y color del otro, con la misma persona (27).
 
 ### Datos, números y tiempo
 - **Datos dentro del dibujo:** una cuenta que crece, un calendario, un letrero, en vez de un marcador encima (11).
@@ -206,6 +214,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **El reloj es parte del cuarto:** las horas pasan en un reloj que ya estaba en la escena, no en un cartel encima (24).
 - **Barra de carga sobre la cabeza:** la energía de alguien se llena como un archivo; en la siguiente ronda arranca casi vacía, y así se ve que cada vez cuesta más (26).
 - **El estudio dice de dónde viene:** bajo la cifra va en chico cuánto duró, quién lo hizo y el año, solo con datos ya comprobados (26).
+- **Cartas que se voltean:** cada punto de la lista empieza boca abajo con su número y al girar enseña un icono; dan ganas de ver la que falta (27).
 
 ### Letras y guías en pantalla
 - **Subtítulo distinto:** letra gruesa con contorno y sin caja, a tres cuartos de la altura; la palabra que se dice cambia de color (11). Es otra opción además del subtítulo de arriba.
@@ -216,6 +225,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Un lugar que guía la lista:** los puntos viven como objetos numerados en un mismo camino; el video empieza ahí, sale a un mundo distinto por punto y regresa al final (13).
 - **Una palabra clave por frase:** subtítulo blanco y grueso de una a tres palabras; solo la más importante sale de otro color y un poco inclinada (20).
 - **Una palabra a la vez:** solo la palabra que se está diciendo, blanca con contorno y en el mismo lugar; no debe tapar lo que la escena enseña (24).
+- **Escribirlo en vivo:** si hay que copiar una frase, se escribe letra por letra en una ventana grande y sin marcas, al ritmo de la voz (27).
 
 ### Que la gente participe
 - **Que participe quien mira:** el video le pide hacer algo real mientras lo ve, y le dice cuándo empezar, seguir y parar (12).
@@ -226,6 +236,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Resultados que se actúan:** cada rango de puntos tiene su color, un nombre corto y una escena chistosa, de lo tranquilo a lo grave; el último se guarda la sorpresa (19).
 - **Lista para copiar:** el paso a paso sale con cantidades y descansos, y antes de cerrar se repite cómo empezar, para que alguien lo haga hoy mismo (21).
 - **Escoger a la vista:** un marco recorre varias opciones, duda y se detiene en la correcta (21).
+- **El paso que casi todos olvidan:** antes de cerrar, un dedo enseña en una pantalla sencilla qué hay que activar o revisar para que funcione (27).
 
 ### Finales
 - **Repaso con premio:** al final cada punto regresa con un icono y 1 a 3 palabras que dicen para qué sirve; la última toma enseña todo el camino desde arriba (13).
@@ -242,6 +253,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Corto y con remate:** una sola idea en unos 20 segundos: afirmación, porqué y remate; la última palabra cae junto con el efecto más grande y ahí termina (25).
 - **Lo bueno, después de lo malo:** a la mitad la escena sale a la luz del día y la voz da el lado bueno con un dato; así no queda como regaño (26).
 - **Para quién es este video:** el final enseña una ventana de enviar con varios nombres inventados y se ilumina uno, mientras la voz describe a ese amigo que todos tienen (26).
+- **El inicio, ya transformado:** regresa la primera escena con lo mismo en otro color y el personaje contento; el cambio se ve sin decirlo (27).
 
 ### Formas de contar
 Lo que más cambia un video es cómo se cuenta, no solo cómo se ve. Escoge la forma que mejor le quede al tema y varía de un video a otro. Si el usuario pide una, gana esa.
