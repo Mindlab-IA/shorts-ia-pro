@@ -91,6 +91,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Sin personajes también funciona:** los objetos actúan la historia (14).
 - **Etiqueta de quién es quién:** «TÚ» y otra palabra corta sobre cada personaje; así pueden cambiar las personas de una escena a otra y se sigue entendiendo (19).
 - **Una seña que lo distingue:** el protagonista lleva algo pequeño de un color que nadie más tiene; así se le encuentra hasta entre cientos iguales (20).
+- **La acción sigue mientras habla la voz:** el personaje repite el movimiento real, con esfuerzo en la cara, al mismo ritmo en que se cuenta; nunca se queda parado esperando (21).
 
 ### Color, luz y acabado
 - **Color por escena:** cada lugar tiene su paleta y su hora del día (11).
@@ -110,6 +111,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Un fondo de color vivo por punto:** morado, turquesa, verde, vino, azul, naranja; el cambio de color avisa que empezó otro (18).
 - **Plano técnico:** cuadrícula de fondo, contornos limpios, relleno rayado y piso en perspectiva, como el dibujo de un ingeniero; es una opción más, para cuando se explica cómo funciona algo (20).
 - **Pocos acentos con significado:** sobre una base tranquila, cada color quiere decir una cosa (lo que entra, el problema, la solución) y lo conserva todo el video (20).
+- **Fondo claro y limpio:** casi blanco, contorno grueso y pocos objetos de color; toda la mirada se va a la explicación. Los objetos se reparten para que no quede media pantalla vacía (21).
 
 ### Metáforas y cosas que actúan
 - **Primero la fábula, luego la vida real:** la primera mitad cuenta un cuento y la segunda repite lo mismo con personas; el color y una forma del cuento pasan al mundo real para que se entienda la relación (17).
@@ -149,6 +151,13 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Escáner que revela:** un aro de luz recorre el objeto y al pasar enseña qué es (6).
 - **Detalle por foto:** una lista rápida sale en fotos clavadas una por una; luego la cámara se aleja, se ven todas juntas y algo les pasa (13).
 - **El porcentaje se pinta en la multitud:** cientos de figuras iguales y cambian de color solo las que dice el dato; al subir la cifra, se pintan más (20).
+- **La gráfica es el camino:** las barras son escalones, una señal que dice «TÚ» salta de una a otra y cada escalón se pinta al lograrlo (21).
+- **Contar con puntitos:** cada acción suma uno al número y llena un punto, así se ve cuántas van y cuántas faltan (21).
+- **Tiempo comprimido:** un reloj de varios minutos baja en un segundo, o doce casillas de semanas se llenan seguidas; se siente la espera sin aburrir (21).
+- **Dos relojes a la vez:** cada lado hace lo suyo al mismo tiempo; el que acaba primero festeja mientras el otro sigue esperando y su reloj no para (21).
+- **Medir a la vista:** una cinta métrica rodea lo que creció y el número sube mientras aprieta (21).
+- **Pila conectada al personaje:** una línea punteada une el cuerpo con una pila que baja con cada esfuerzo y no alcanza a llenarse en el descanso (21).
+- **Dos tubos que se llenan juntos:** arrancan iguales, uno se detiene antes, y un sello dice la diferencia en una palabra (21).
 
 ### Letras y guías en pantalla
 - **Subtítulo distinto:** letra gruesa con contorno y sin caja, a tres cuartos de la altura; la palabra que se dice cambia de color (11). Es otra opción además del subtítulo de arriba.
@@ -166,6 +175,8 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Video que se juega:** un test donde quien mira se da puntos; primero la regla en una frase, luego situaciones cortas y al final qué significa su total (19).
 - **Pausa para contestar:** tras cada situación el fondo se desenfoca y se oscurece, salen las opciones y un reloj de 3 segundos; el sonido o un gesto cierra la pausa (19).
 - **Resultados que se actúan:** cada rango de puntos tiene su color, un nombre corto y una escena chistosa, de lo tranquilo a lo grave; el último se guarda la sorpresa (19).
+- **Lista para copiar:** el paso a paso sale con cantidades y descansos, y antes de cerrar se repite cómo empezar, para que alguien lo haga hoy mismo (21).
+- **Escoger a la vista:** un marco recorre varias opciones, duda y se detiene en la correcta (21).
 
 ### Finales
 - **Repaso con premio:** al final cada punto regresa con un icono y 1 a 3 palabras que dicen para qué sirve; la última toma enseña todo el camino desde arriba (13).
@@ -176,6 +187,7 @@ Los ejemplos son **datos de animación**: enseñan recursos que sirven para **cu
 - **Después de los errores, lo que sí funciona:** la última escena es la más cálida y da la respuesta en una frase (18).
 - **Cerrar con cuidado y con tarea:** una frase seria aclara lo que sí está bien y lo que no, y luego se pide comentar el número y mandarlo a alguien (19).
 - **La primera duda, ya resuelta:** al final regresa la escena del inicio, la idea equivocada se tacha en un segundo y se ve completa la respuesta correcta (20).
+- **La palabra para comentar:** sale en pantalla el comentario ya escrito, recibe su palomita y enseguida se ve lo que gana quien lo escribe (21).
 
 ### Formas de contar
 Lo que más cambia un video es cómo se cuenta, no solo cómo se ve. Escoge la forma que mejor le quede al tema y varía de un video a otro. Si el usuario pide una, gana esa.
