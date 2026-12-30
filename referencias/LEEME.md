@@ -25,6 +25,7 @@ Claude los mira antes de diseñar cada video (lo pide `CLAUDE.md`) para clavar e
 | `Ejemplo25_sheet1.jpg` y `Ejemplo25_movimientos.jpg` (6 momentos de cerca) | 3D | Video corto de humor (23 s) en un solo cuarto: caras de papel doblado, otra paleta para ver como lo ve el otro, amanecer en una toma y gestos chiquitos que dan risa |
 | `Ejemplo26_sheet1.jpg` y `Ejemplo26_movimientos.jpg` (6 momentos de cerca) | 2D | Tema delicado contado con humor: órganos y sustancias con cara, barra de carga, una fiesta que se apaga y rondas en las que el personaje se ve cada vez peor. Se borraron el nombre de la cuenta y un contador fijo de la esquina, que no se copia; las manchas borrosas son de ese borrado |
 | `Ejemplo27_sheet1.jpg` y `Ejemplo27_movimientos.jpg` (6 momentos de cerca) | 2D | Tutorial sin grabar la pantalla: una silueta que se llena, cartas que se voltean, texto que se escribe en vivo, puntos que se conectan y dos futuros lado a lado. Se borró el nombre de la cuenta |
+| `Ejemplo28_sheet1.jpg` y `Ejemplo28_movimientos.jpg` (6 momentos de cerca, uno por renglón) | 2D con volumen, horizontal | Hecho con este mismo kit: un objeto con cara es el protagonista y su cuerpo cambia, problemas con dientes, una comparación que se entiende en un solo cuadro y la solución que ya estaba en la escena |
 | `Ejemplo6_movimientos.jpg` (6 momentos de cerca del ejemplo 6) | 3D | Lo invisible se vuelve visible, la cámara persigue al sujeto y se mete en otra escala sin corte |
 
 Son referencias **solo de estilo**: nunca copies su historia, personajes, escenas ni frases. Sirven para aprender a animar **cualquier tema**, no solo el del ejemplo. Lo aprendido está en `guias/00-adn-viral.md`, «Datos de animación de los ejemplos añadidos».
@@ -34,7 +35,7 @@ Son referencias **solo de estilo**: nunca copies su historia, personajes, escena
 Pon el video en esta carpeta (los `.mp4` no se suben, solo su hoja) y crea su hoja con ffmpeg: 4×4 fotogramas, uno cada 2 segundos.
 
 ```powershell
-ffmpeg -i Ejemplo28.mp4 -vf "fps=1/2,scale=270:-1,tile=4x4" -frames:v 1 Ejemplo28_sheet1.jpg
+ffmpeg -i Ejemplo29.mp4 -vf "fps=1/2,scale=270:-1,tile=4x4" -frames:v 1 Ejemplo29_sheet1.jpg
 ```
 
 O pídeselo a Claude: "añade este video a mis referencias".
